@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f8fc">
+  <title>개인 공부 서재</title>
+  <link rel="stylesheet" href="./library.css">
+  <script src="./library.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <span class="library-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+    <div><h1>나의 기출 서재</h1><p>개인 공부 CBT</p></div>
+  </header>
+  <main id="library">
+    <div class="hero">
+      <p>오늘은 어떤 <br><em>과목을 풀까요?</em></p>
+      <div class="character" aria-hidden="true"></div>
+    </div>
+    <nav class="shelves" aria-label="과목 선택">
+      <section aria-labelledby="civil-heading">
+        <h2 id="civil-heading">9급 공무원</h2>
+        <div class="shelf">
+          <a class="book computer" href="?book=computer">
+            <img src="./books/computer/app-icon-sky.png" alt=""><strong>컴퓨터일반</strong>
+            <span class="cover-art" aria-hidden="true"></span><small>국가직 · 지방직 기출</small>
+          </a>
+          <a class="book security" href="?book=security">
+            <img src="./books/security/app-icon-green.png" alt=""><strong>정보보호론</strong>
+            <span class="cover-art" aria-hidden="true"></span><small>국가직 · 지방직 기출</small>
+          </a>
+          <a class="book english" href="?book=english">
+            <img src="./books/english/app-icon.svg" alt=""><strong>영어</strong>
+            <span class="cover-art" aria-hidden="true">Aa</span><small>기출 시험지 · 해설</small>
+          </a>
+          <a class="book korean" href="?book=korean">
+            <img src="./books/korean/app-icon.svg" alt=""><strong>국어</strong>
+            <span class="cover-art" aria-hidden="true">한</span><small>기출 지문 · 보기별 해설</small>
+          </a>
+        </div>
+      </section>
+      <div class="study-shelf">
+        <section aria-labelledby="exam-heading">
+          <h2 id="exam-heading">국가자격시험</h2>
+          <a class="book engineer study-book" href="?book=engineer"><span class="code-icon" aria-hidden="true">&lt;/&gt;</span>
+            <strong>정보처리기사 실기</strong><span class="cover-art" aria-hidden="true"></span>
+            <small>이론 · SQL · 프로그래밍 기출</small>
+          </a>
+        </section>
+        <section aria-labelledby="coding-heading">
+          <h2 id="coding-heading">코딩 학습</h2>
+          <a class="book algorithm study-book" href="?book=algorithm"><span class="code-icon" aria-hidden="true">{ }</span>
+            <strong>알고리즘</strong><span class="cover-art" aria-hidden="true">{ }</span>
+            <small>C · Python · Java · C#</small>
+          </a>
+        </section>
+      </div>
+    </nav>
+  </main>
+  <section id="reader" hidden>
+    <nav aria-label="서재 이동"><a href="./index.html">← 내 서재</a><span id="subject"></span></nav>
+    <iframe title="과목 CBT"></iframe>
+  </section>
+</body>
+</html>

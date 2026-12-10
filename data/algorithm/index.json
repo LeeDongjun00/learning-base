@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "sourcesFile": "sources.json",
+  "starter": {
+    "file": "questions.json",
+    "questionCount": 24
+  },
+  "banks": [
+    {
+      "language": "c",
+      "label": "C",
+      "file": "c.json",
+      "questionCount": 112,
+      "roundCount": 7
+    },
+    {
+      "language": "python",
+      "label": "Python",
+      "file": "python.json",
+      "questionCount": 112,
+      "roundCount": 7
+    },
+    {
+      "language": "java",
+      "label": "Java",
+      "file": "java.json",
+      "questionCount": 112,
+      "roundCount": 7
+    },
+    {
+      "language": "csharp",
+      "label": "C#",
+      "file": "csharp.json",
+      "questionCount": 112,
+      "roundCount": 7
+    }
+  ]
+}

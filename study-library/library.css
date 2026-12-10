@@ -1,0 +1,145 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+  background: #f5f8fc;
+  color: #132641;
+}
+* { box-sizing: border-box; }
+body, h1, h2, p { margin: 0; }
+[hidden] { display: none !important; }
+.masthead, #library { width: min(100%, 760px); margin-inline: auto; padding-inline: clamp(16px, 4vw, 32px); }
+.masthead { display: flex; gap: 11px; align-items: center; padding-block: 22px 16px; }
+.masthead h1 { font-size: 22px; line-height: 1.25; font-weight: 800; letter-spacing: -.065em; }
+.masthead p, .book small { color: #516780; font-size: 13px; line-height: 1.5; }
+.library-icon, .code-icon { display: flex; align-items: center; justify-content: center; border-radius: 13px; }
+.library-icon { width: 44px; height: 44px; gap: 2px; background: #2066d9; color: #fff; }
+.library-icon i { border: 1.6px solid currentColor; border-radius: 2px; width: 5px; height: 19px; }
+.library-icon i:nth-child(2) { height: 16px; align-self: center; margin-top: 3px; }
+.library-icon i:last-child { transform: rotate(-12deg); }
+#library { padding-bottom: 28px; }
+.hero {
+  isolation: isolate; position: relative; overflow: hidden; display: flex; align-items: center;
+  min-height: clamp(150px, 36vw, 184px); padding: 20px clamp(18px, 4vw, 32px); border-radius: 20px;
+  border: 1px solid #e5e1d6; background: linear-gradient(125deg, #e9f5ff, #fcf8ef 55%);
+}
+.hero p { position: relative; z-index: 1; font-size: clamp(22px, 5.6vw, 33px); line-height: 1.3; font-weight: 800; letter-spacing: -.065em; }
+.hero em { color: #195dc6; font-style: normal; }
+.character {
+  position: absolute; inset: 0 0 0 auto; height: 100%; aspect-ratio: .99; max-width: 49%;
+  background: url("./books/computer/home-hero-approved.png") 97% 53% / auto 126% no-repeat;
+  mask-image: linear-gradient(to right, transparent, black 16%);
+}
+h2 { font-size: 19px; line-height: 1.4; font-weight: 800; letter-spacing: -.05em; margin: 24px 0 10px; }
+.shelf { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.cover-art { display: none; }
+.book {
+  position: relative; display: flex; flex-direction: column; align-items: flex-start; justify-content: center;
+  min-height: 112px; padding: 14px 15px; gap: 2px; color: inherit; text-decoration: none; background: white;
+  border: 1px solid #dae3ef; border-radius: 17px; box-shadow: 0 3px 12px #24457206;
+}
+.book::after { content: ""; position: absolute; right: 16px; top: 18px; width: 6px; height: 6px; border: solid #8799ad; border-width: 1.6px 1.6px 0 0; transform: rotate(45deg); }
+.book img { width: 33px; height: 33px; border-radius: 10px; margin-bottom: 5px; }
+.book strong { display: block; font-size: 16px; line-height: 1.4; letter-spacing: -.045em; }
+.book small { display: block; font-size: 12px; }
+.book:hover, .book:focus-visible, .book:active { border-color: #5596ef; background: #f0f6ff; }
+a:focus-visible { outline: 3px solid #2563bb; outline-offset: 2px; }
+.study-book {
+  display: grid; grid-template-columns: 40px minmax(0, 1fr);
+  align-content: center; align-items: center; column-gap: 12px; min-height: 76px; padding-right: 30px;
+}
+.study-book::after { top: calc(50% - 4px); }
+.code-icon { grid-row: span 2; width: 40px; height: 40px; background: #efeafa; color: #6748a2; font: 700 16px monospace; }
+.algorithm .code-icon { background: #dff2ef; color: #1f605b; }
+#reader { height: 100vh; height: 100dvh; display: flex; flex-direction: column; }
+#reader nav { display: flex; gap: 16px; align-items: center; padding-inline: 16px; border-bottom: 1px solid #dae3ef; background: white; min-height: 44px; font-size: 13px; }
+#reader a { color: #195dc6; font-weight: 700; padding-block: 12px; text-decoration: none; }
+#subject { border-left: 1px solid #dae3ef; padding-left: 16px; }
+iframe { display: block; flex: 1; width: 100%; min-height: 0; border: 0; background: white; }
+/* A wide phone in landscape keeps the compact cards. */
+@media (min-width: 600px) and (min-height: 560px) {
+  :root { background: #f7f4ed; color: #282c27; }
+  .masthead, #library { width: min(100%, 1320px); padding-inline: clamp(28px, 5vw, 76px); }
+  .masthead { padding-block: clamp(20px, 4vh, 40px) 0; }
+  .masthead h1 { font: 700 clamp(28px, 3.6vw, 44px)/1.18 "Noto Serif CJK KR", Batang, Georgia, serif; letter-spacing: -.055em; }
+  .masthead p { color: #586256; }
+  .library-icon { background: #284e45; }
+  #library { padding-bottom: clamp(32px, 7vh, 78px); }
+  .hero { min-height: clamp(78px, 14vh, 136px); margin: 18px 0 26px; background: #f1eee4; }
+  .hero p { font-size: clamp(21px, 2.6vw, 32px); }
+  .hero br { display: none; }
+  .hero em { color: #315848; }
+  .shelves {
+    --cover-width: 208px;
+    --shelf-gap: clamp(9px, 1.5vw, 20px);
+    width: min(100%, calc(var(--cover-width) * 4 + var(--shelf-gap) * 3 + 16px));
+    margin-inline: auto;
+  }
+  .shelves h2 { font-size: clamp(20px, 2.3vw, 25px); margin: 0 0 10px; }
+  .study-shelf { margin-top: 26px; }
+  .shelf, .study-shelf {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--shelf-gap); padding-inline: 8px;
+    border-bottom: 10px solid #957657; border-radius: 0 0 3px 3px;
+    box-shadow: 0 8px 10px -5px #54443270;
+  }
+  .study-shelf { align-items: end; }
+  .study-shelf h2 { font-size: clamp(18px, 2vw, 22px); }
+  .book img, .code-icon { display: none; }
+  .shelves .book {
+    display: flex; flex-direction: column; align-items: stretch; justify-content: flex-start;
+    grid-column: auto; gap: 0; min-height: 0; min-width: 0; aspect-ratio: .67; container-type: inline-size;
+    padding: clamp(10px, 1.45vw, 20px); padding-left: clamp(16px, 1.75vw, 26px);
+    color: #fff8e9; background: var(--cover); border: 0; border-radius: 2px 8px 7px 2px;
+    box-shadow: 2px 3px 6px #46321e55, inset 5px 0 #0003, inset 7px 0 #fff3;
+    transition: transform .16s ease;
+  }
+  .shelves .book::after { display: none; }
+  .shelves .book:hover, .shelves .book:focus-visible { transform: translateY(-5px); }
+  .shelves .book strong {
+    font: 700 clamp(15px, 19cqi, 30px)/1.3 "Noto Serif CJK KR", Batang, Georgia, serif;
+    letter-spacing: -.065em; word-break: keep-all; overflow-wrap: anywhere;
+  }
+  .shelves .book small {
+    color: #fff8e9; font-size: clamp(10px, 9.5cqi, 14px); word-break: keep-all;
+    margin-top: auto; padding-top: 9px; border-top: 1px solid #fff6;
+  }
+  .cover-art { display: block; flex: 1; min-height: 0; margin: 12px 0; align-content: end; overflow: hidden; }
+  .computer { --cover: #254e4b; }
+  .computer .cover-art {
+    background: repeating-linear-gradient(0deg, transparent 0 12px, #b8cbbb 13px 14px),
+      repeating-linear-gradient(90deg, transparent 0 12px, #b8cbbb 13px 14px);
+    clip-path: polygon(0 65%, 30% 65%, 30% 33%, 62% 33%, 62% 0, 100% 0, 100% 100%, 0 100%);
+  }
+  .security { --cover: #953f34; }
+  .security .cover-art {
+    background: repeating-radial-gradient(ellipse, transparent 0 8px, #e7b697 9px 10px);
+    clip-path: polygon(50% 0, 97% 20%, 86% 74%, 50% 100%, 14% 74%, 3% 20%);
+  }
+  .english { --cover: #3c516e; }
+  .english .cover-art { color: #d3d8c7; font: italic clamp(40px, 65cqi, 110px)/.95 Georgia, serif; }
+  .korean { --cover: #80602f; }
+  .korean .cover-art { color: #ebd7a3; font: 700 clamp(38px, 60cqi, 100px)/.95 "Noto Serif CJK KR", Batang, serif; text-align: right; }
+  .engineer { --cover: #58435d; }
+  .shelves .engineer strong { font-size: clamp(14px, 16cqi, 27px); }
+  .engineer .cover-art {
+    background: repeating-linear-gradient(132deg, transparent 0 9px, #d4b2c0 10px 12px);
+    clip-path: polygon(0 80%, 46% 0, 65% 0, 20% 80%, 35% 80%, 80% 0, 100% 0, 45% 100%, 0 100%);
+  }
+  .algorithm { --cover: #235e73; }
+  .algorithm .cover-art { color: #c4e5eb; font: 500 clamp(32px, 45cqi, 80px)/1.05 monospace; }
+  #reader nav { background: #f7f4ed; }
+}
+@media (min-width: 600px) and (min-height: 560px) and (orientation: landscape) {
+  .masthead { padding-top: 14px; }
+  .masthead h1 { font-size: 28px; }
+  #library { padding-bottom: 14px; }
+  .hero { min-height: 56px; padding-block: 10px; margin-block: 10px 14px; }
+  .hero p { font-size: 22px; }
+  .shelves { --cover-width: clamp(100px, calc((100dvh - 254px) * .335), 206px); }
+  .shelves h2 { font-size: 20px; margin-bottom: 7px; }
+  .study-shelf { margin-top: 15px; }
+  .shelves .book { padding: 12px 11px 12px 17px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .shelves .book { transition: none; }
+}
