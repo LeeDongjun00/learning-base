@@ -1,0 +1,346 @@
+{
+  "schemaVersion": 1,
+  "id": "algorithm-01",
+  "title": "알고리즘 CBT 1회차",
+  "questions": [
+    {
+      "id": "ALG-001", "questionNumber": 1, "title": "경계 점수의 등급",
+      "primaryCategory": "조건·반복", "topic": "조건식의 경계값", "difficulty": "하", "type": "trace", "sourceId": "boj-9498",
+      "questionBlocks": [
+        {"kind":"text","content":"다음 코드가 출력하는 등급 순서는?"},
+        {"kind":"code","language":"python","content":"grades = []\nfor score in [69, 70, 79, 80]:\n    if score >= 80:\n        grades.append('B')\n    elif score >= 70:\n        grades.append('C')\n    else:\n        grades.append('D')\nprint(', '.join(grades))"}
+      ],
+      "options": [
+        {"number":1,"blocks":[{"kind":"text","content":"D, D, C, B"}]},
+        {"number":2,"blocks":[{"kind":"text","content":"D, C, C, B"}]},
+        {"number":3,"blocks":[{"kind":"text","content":"D, C, B, B"}]},
+        {"number":4,"blocks":[{"kind":"text","content":"C, C, C, B"}]}
+      ],
+      "answerNumbers": [2],
+      "explanationBlocks": [{"kind":"text","content":"69는 두 조건을 모두 통과하지 못한다. 70과 79는 두 번째 조건에서 C가 되고 80은 첫 조건에서 B가 된다. >=는 경계값을 포함한다."}]
+    },
+    {
+      "id": "ALG-002", "questionNumber": 2, "title": "음수 배열의 최댓값 찾기",
+      "primaryCategory": "조건·반복", "topic": "최댓값 초기화", "difficulty": "하", "type": "fill_blank", "sourceId": "boj-10818",
+      "questionBlocks": [
+        {"kind":"text","content":"values는 원소가 하나 이상인 정수 리스트다. 모든 원소가 음수여도 최댓값을 구하려면 빈칸에 무엇을 넣어야 하는가?"},
+        {"kind":"code","language":"python","content":"best = ____\nfor value in values:\n    if value > best:\n        best = value\nprint(best)"}
+      ],
+      "options": [
+        {"number":1,"blocks":[{"kind":"code","language":"python","content":"0"}]},
+        {"number":2,"blocks":[{"kind":"code","language":"python","content":"abs(values[0])"}]},
+        {"number":3,"blocks":[{"kind":"code","language":"python","content":"len(values)"}]},
+        {"number":4,"blocks":[{"kind":"code","language":"python","content":"values[0]"}]}
+      ],
+      "answerNumbers": [4],
+      "explanationBlocks": [{"kind":"text","content":"첫 원소를 기준으로 시작하면 실제 후보에서 최댓값을 고르게 된다. 0으로 시작하면 [-7, -12, -3]에서 어떤 값도 0을 넘지 않아 잘못된 0이 출력된다."}]
+    },
+    {
+      "id": "ALG-003", "questionNumber": 3, "title": "조건을 만족하는 값의 개수",
+      "primaryCategory": "조건·반복", "topic": "조건부 카운팅", "difficulty": "하", "type": "fill_blank", "sourceId": "pg-120583",
+      "questionBlocks": [
+        {"kind":"text","content":"target과 같은 값이 나올 때마다 한 번씩 세려고 한다. 빈칸에 들어갈 조건은?"},
+        {"kind":"code","language":"python","content":"def count_readings(values, target):\n    count = 0\n    for value in values:\n        if ____:\n            count += 1\n    return count"}
+      ],
+      "options": [
+        {"number":1,"blocks":[{"kind":"code","language":"python","content":"value == target"}]},
+        {"number":2,"blocks":[{"kind":"code","language":"python","content":"value < target"}]},
+        {"number":3,"blocks":[{"kind":"code","language":"python","content":"value != target"}]},
+        {"number":4,"blocks":[{"kind":"code","language":"python","content":"value >= target"}]}
+      ],
+      "answerNumbers": [1],
+      "explanationBlocks": [{"kind":"text","content":"==는 두 값이 같을 때만 참이다. [4, 1, 4, 6]에서 목표가 4라면 두 번 센다. >=를 쓰면 6까지 포함된다."}]
+    },
+    {
+      "id": "ALG-004", "questionNumber": 4, "title": "처음 나온 위치",
+      "primaryCategory": "문자열", "topic": "첫 등장 인덱스", "difficulty": "하", "type": "trace", "sourceId": "boj-10809",
+      "questionBlocks": [
+        {"kind":"text","content":"setdefault는 키가 있을 때 기존 값을 유지한다. 다음 코드의 출력은?"},
+        {"kind":"code","language":"python","content":"first = {}\nfor i, ch in enumerate('cacao'):\n    first.setdefault(ch, i)\nprint(first['a'], first['c'], first.get('z', -1))"}
+      ],
+      "options": [
+        {"number":1,"blocks":[{"kind":"text","content":"1 0 -1"}]},
+        {"number":2,"blocks":[{"kind":"text","content":"3 2 -1"}]},
+        {"number":3,"blocks":[{"kind":"text","content":"2 1 -1"}]},
+        {"number":4,"blocks":[{"kind":"text","content":"1 0 0"}]}
+      ],
+      "answerNumbers": [1],
+      "explanationBlocks": [{"kind":"text","content":"인덱스는 0부터 시작하므로 c는 0, a는 1에서 처음 나온다. z는 딕셔너리에 없어 get에 지정한 기본값 -1을 반환한다."}]
+    },
+    {
+      "id": "ALG-005", "questionNumber": 5, "title": "고정 길이 인증 코드",
+      "primaryCategory": "문자열", "topic": "길이와 문자 범위 검사", "difficulty": "하", "type": "apply_rules", "sourceId": "pg-12918",
+      "questionBlocks": [{"kind":"text","content":"인증 코드는 ASCII 숫자 0~9로만 이루어진 문자열 5글자다. 맨 앞에 0이 올 수 있다. 주어진 네 후보 00482, +7482, ８７６５４, 76204 중 통과하는 두 문자열은?"}],
+      "options": [
+        {"number":1,"blocks":[{"kind":"text","content":"00482, +7482"}]},
+        {"number":2,"blocks":[{"kind":"text","content":"８７６５４, 76204"}]},
+        {"number":3,"blocks":[{"kind":"text","content":"00482, 76204"}]},
+        {"number":4,"blocks":[{"kind":"text","content":"+7482, ８７６５４"}]}
+      ],
+      "answerNumbers": [3],
+      "explanationBlocks": [{"kind":"text","content":"+7482에는 +가 있고 ８７６５４는 전각 숫자다. 두 문자열은 글자 수 조건을 만족하지만 ASCII 0~9 조건에서 탈락한다. 00482의 첫 0은 허용된다."}]
+    },
+    {
+      "id": "ALG-006", "questionNumber": 6, "title": "공백 뒤의 글자 위치",
+      "primaryCategory": "문자열", "topic": "단어별 인덱스와 공백 보존", "difficulty": "중", "type": "apply_rules", "sourceId": "pg-12930",
+      "questionBlocks": [{"kind":"text","content":"각 단어 안에서 홀수 번째 글자는 대문자로, 짝수 번째 글자는 소문자로 바꾼다. 공백은 그대로 둔다. ␠가 공백 하나일 때 ab␠␠cdE를 바꾸면?"}],
+      "options": [
+        {"number":1,"blocks":[{"kind":"text","content":"Ab␠CdE"}]},
+        {"number":2,"blocks":[{"kind":"text","content":"Ab␠␠CdE"}]},
+        {"number":3,"blocks":[{"kind":"text","content":"aB␠␠cDe"}]},
+        {"number":4,"blocks":[{"kind":"text","content":"Ab␠␠Cde"}]}
+      ],
+      "answerNumbers": [2],
+      "explanationBlocks": [{"kind":"text","content":"ab는 Ab, cdE는 CdE가 된다. 새 단어에서는 첫 글자부터 다시 세고 두 공백을 모두 유지한다."}]
+    },
+    {
+      "id": "ALG-007", "questionNumber": 7, "title": "좌표의 두 가지 정렬 기준",
+      "primaryCategory": "정렬", "topic": "복합 정렬 키", "difficulty": "하", "type": "apply_rules", "sourceId": "boj-11651",
+      "questionBlocks": [{"kind":"text","content":"좌표 (x, y) 네 개 (2, 1), (1, 2), (-1, 1), (3, 0)을 정렬한다. y가 작은 좌표가 먼저 오고, y가 같으면 x가 작은 좌표가 먼저 온다. 정렬 결과는?"}],
+      "options": [
+        {"number":1,"blocks":[{"kind":"text","content":"(3, 0) → (-1, 1) → (2, 1) → (1, 2)"}]},
+        {"number":2,"blocks":[{"kind":"text","content":"(-1, 1) → (1, 2) → (2, 1) → (3, 0)"}]},
+        {"number":3,"blocks":[{"kind":"text","content":"(3, 0) → (2, 1) → (-1, 1) → (1, 2)"}]},
+        {"number":4,"blocks":[{"kind":"text","content":"(1, 2) → (-1, 1) → (2, 1) → (3, 0)"}]}
+      ],
+      "answerNumbers": [1],
+      "explanationBlocks": [{"kind":"text","content":"정렬 키를 (y, x)로 두면 y가 0인 (3, 0)이 먼저 온다. y가 1인 두 좌표 사이에서는 x가 -1인 좌표가 앞선다."}]
+    },
+    {
+      "id": "ALG-008", "questionNumber": 8, "title": "길이가 같은 단어의 순서",
+      "primaryCategory": "정렬", "topic": "중복 제거와 다중 기준 정렬", "difficulty": "하", "type": "apply_rules", "sourceId": "boj-1181",
+      "questionBlocks": [{"kind":"text","content":"sun, be, to, sun, at, tree를 중복 없이 정렬한다. 짧은 단어를 먼저 놓고 길이가 같으면 알파벳순으로 놓는다. 결과는?"}],
+      "options": [
+        {"number":1,"blocks":[{"kind":"text","content":"at, be, sun, to, tree"}]},
+        {"number":2,"blocks":[{"kind":"text","content":"be, to, at, sun, tree"}]},
+        {"number":3,"blocks":[{"kind":"text","content":"at, be, to, sun, sun, tree"}]},
+        {"number":4,"blocks":[{"kind":"text","content":"at, be, to, sun, tree"}]}
+      ],
+      "answerNumbers": [4],
+      "explanationBlocks": [{"kind":"text","content":"sun은 한 번만 남긴다. 길이 2인 at, be, to를 알파벳순으로 놓고 길이 3인 sun과 길이 4인 tree를 이어 붙인다."}]
+    },
+    {
+      "id": "ALG-009", "questionNumber": 9, "title": "부분 구간을 정렬한 결과",
+      "primaryCategory": "정렬", "topic": "리스트 슬라이스와 sorted", "difficulty": "중", "type": "trace", "sourceId": "pg-42748",
+      "questionBlocks": [
+        {"kind":"text","content":"다음 코드의 출력은?"},
+        {"kind":"code","language":"python","content":"values = [9, 7, 4, 4, 2, 1]\nsection = sorted(values[1:5])\nprint(section[2], values[1])"}
+      ],
+      "options": [
+        {"number":1,"blocks":[{"kind":"text","content":"4 2"}]},
+        {"number":2,"blocks":[{"kind":"text","content":"2 7"}]},
+        {"number":3,"blocks":[{"kind":"text","content":"4 7"}]},
+        {"number":4,"blocks":[{"kind":"text","content":"7 7"}]}
+      ],
+      "answerNumbers": [3],
+      "explanationBlocks": [{"kind":"text","content":"슬라이스 [1:5]는 인덱스 1부터 4까지만 가져온다. 정렬 결과 [2, 4, 4, 7]의 인덱스 2는 4다. 원본 values의 인덱스 1은 여전히 7이다."}]
+    },
+    {
+      "id": "ALG-010", "questionNumber": 10, "title": "번호와 이름을 두 방향으로 조회",
+      "primaryCategory": "해시·집합", "topic": "양방향 조회의 자료구조", "difficulty": "중", "type": "choose_strategy", "sourceId": "boj-1620",
+      "questionBlocks": [{"kind":"text","content":"서로 다른 이름 N개에 0부터 연속 번호를 붙였다. 추가·삭제 없이 번호로 이름을 찾거나 이름으로 번호를 찾는다. 두 방향 모두 평균 O(1) 조회를 지원하는 구성은?"}],
+      "options": [
+        {"number":1,"blocks":[{"kind":"text","content":"번호순 이름 리스트 하나에서 모두 조회"}]},
+        {"number":2,"blocks":[{"kind":"text","content":"번호순 이름 리스트와 이름 → 번호 해시 맵"}]},
+        {"number":3,"blocks":[{"kind":"text","content":"번호 → 이름 해시 맵 하나에서 모두 조회"}]},
+        {"number":4,"blocks":[{"kind":"text","content":"이름순 리스트에서 두 방향 모두 이진 탐색"}]}
+      ],
+      "answerNumbers": [2],
+      "explanationBlocks": [{"kind":"text","content":"번호는 연속이므로 리스트의 인덱스로 바로 조회한다. 반대 방향은 이름을 키로 둔 해시 맵에서 평균 O(1)에 찾는다. 리스트나 해시 맵의 값에서 거꾸로 찾으면 선형 검색이 필요할 수 있다."}]
+    },
+    {
+      "id": "ALG-011", "questionNumber": 11, "title": "동명이인이 있는 출입 기록",
+      "primaryCategory": "해시·집합", "topic": "집합과 빈도표의 차이", "difficulty": "중", "type": "apply_rules", "sourceId": "pg-42576",
+      "questionBlocks": [{"kind":"text","content":"입실 기록은 [나래, 나래, 다온, 서우], 퇴실 기록은 [나래, 서우, 다온]이다. 동명이인이 있다. 두 기록을 이름 집합으로 바꾼 뒤 구한 입실 − 퇴실의 결과와 아직 실내에 있는 사람의 이름은 각각?"}],
+      "options": [
+        {"number":1,"blocks":[{"kind":"text","content":"{나래} / 나래"}]},
+        {"number":2,"blocks":[{"kind":"text","content":"빈 집합 / 나래"}]},
+        {"number":3,"blocks":[{"kind":"text","content":"{나래} / 다온"}]},
+        {"number":4,"blocks":[{"kind":"text","content":"빈 집합 / 서우"}]}
+      ],
+      "answerNumbers": [2],
+      "explanationBlocks": [{"kind":"text","content":"이름 집합으로 바꾸면 양쪽에 나래, 다온, 서우가 모두 있어 차집합이 비어 있다. 이름별 횟수를 빼면 나래는 2 − 1 = 1명 남는다."}]
+    },
+    {
+      "id": "ALG-012", "questionNumber": 12, "title": "선택 가능한 태그의 최대 종류 수",
+      "primaryCategory": "해시·집합", "topic": "서로 다른 원소의 개수", "difficulty": "중", "type": "choose_strategy", "sourceId": "pg-1845",
+      "questionBlocks": [{"kind":"text","content":"태그가 하나씩 붙은 물품 N개에 서로 다른 태그가 u종 있다. 이 중 물품 k개를 골라 서로 다른 태그를 최대한 많이 담으려 한다. 1 ≤ k ≤ N일 때 최대 태그 종류 수는?"}],
+      "options": [
+        {"number":1,"blocks":[{"kind":"text","content":"max(k, u)"}]},
+        {"number":2,"blocks":[{"kind":"text","content":"항상 k"}]},
+        {"number":3,"blocks":[{"kind":"text","content":"항상 u"}]},
+        {"number":4,"blocks":[{"kind":"text","content":"min(k, u)"}]}
+      ],
+      "answerNumbers": [4],
+      "explanationBlocks": [{"kind":"text","content":"태그 종류 수는 고르는 물품 수 k와 전체 종류 수 u를 각각 넘을 수 없다. 서로 다른 태그부터 하나씩 고르면 두 수 중 작은 값에 도달한다."}]
+    },
+    {
+      "id": "ALG-013", "questionNumber": 13, "title": "스택에서 읽거나 꺼내는 순서",
+      "primaryCategory": "스택·큐", "topic": "LIFO와 스택 연산", "difficulty": "하", "type": "trace", "sourceId": "boj-10828",
+      "questionBlocks": [
+        {"kind":"text","content":"push는 값을 넣는다. top은 맨 위 값을 출력하고 유지한다. pop은 맨 위 값을 꺼내 출력한다. 빈 스택에서 아래 순서대로 실행한 출력은?"},
+        {"kind":"code","language":"text","content":"push 8\npush 3\npop\npush 5\ntop\npop\npop"}
+      ],
+      "options": [
+        {"number":1,"blocks":[{"kind":"text","content":"8, 5, 5, 3"}]},
+        {"number":2,"blocks":[{"kind":"text","content":"3, 5, 8, 5"}]},
+        {"number":3,"blocks":[{"kind":"text","content":"3, 5, 5, 8"}]},
+        {"number":4,"blocks":[{"kind":"text","content":"3, 8, 5, 8"}]}
+      ],
+      "answerNumbers": [3],
+      "explanationBlocks": [{"kind":"text","content":"처음 pop은 3을 꺼낸다. 이어서 넣은 5는 top에서 출력된 뒤 그대로 남으므로 다음 pop에서도 5가 나온다. 마지막에는 8을 꺼낸다."}]
+    },
+    {
+      "id": "ALG-014", "questionNumber": 14, "title": "큐 회전 후 남는 순서",
+      "primaryCategory": "스택·큐", "topic": "FIFO와 양끝 연산", "difficulty": "하", "type": "apply_rules", "sourceId": "boj-2164",
+      "questionBlocks": [{"kind":"text","content":"큐에 앞에서부터 2, 5, 7, 9가 있다. 맨 앞을 꺼내 뒤에 붙인 다음, 새 맨 앞을 버리면 한 라운드가 끝난다. 두 라운드 뒤 큐의 순서는?"}],
+      "options": [
+        {"number":1,"blocks":[{"kind":"text","content":"2, 7"}]},
+        {"number":2,"blocks":[{"kind":"text","content":"7, 2"}]},
+        {"number":3,"blocks":[{"kind":"text","content":"5, 9"}]},
+        {"number":4,"blocks":[{"kind":"text","content":"9, 5"}]}
+      ],
+      "answerNumbers": [1],
+      "explanationBlocks": [{"kind":"text","content":"1라운드에서 2를 뒤로 보내고 5를 버리면 [7, 9, 2]다. 2라운드에서 7을 뒤로 보내고 9를 버리면 [2, 7]이 남는다."}]
+    },
+    {
+      "id": "ALG-015", "questionNumber": 15, "title": "짝을 찾을 수 없는 닫는 괄호",
+      "primaryCategory": "스택·큐", "topic": "괄호의 접두 구간 검사", "difficulty": "중", "type": "apply_rules", "sourceId": "pg-12909",
+      "questionBlocks": [{"kind":"text","content":"다음 문자열의 여는 괄호 수와 닫는 괄호 수는 각각 같다. 왼쪽부터 읽을 때 짝지을 여는 괄호가 없는 닫는 괄호가 등장하는 문자열은?"}],
+      "options": [
+        {"number":1,"blocks":[{"kind":"text","content":"()(())"}]},
+        {"number":2,"blocks":[{"kind":"text","content":"(())()"}]},
+        {"number":3,"blocks":[{"kind":"text","content":"(()())"}]},
+        {"number":4,"blocks":[{"kind":"text","content":"())(()"}]}
+      ],
+      "answerNumbers": [4],
+      "explanationBlocks": [{"kind":"text","content":"())(()는 처음 세 글자에서 닫는 괄호가 두 개, 여는 괄호가 한 개다. 세 번째 괄호를 읽을 때 짝이 없으므로 전체 개수가 같아도 실패한다."}]
+    },
+    {
+      "id": "ALG-016", "questionNumber": 16, "title": "중복값의 첫 위치를 찾는 이진 탐색",
+      "primaryCategory": "완전탐색·이진 탐색", "topic": "하한 탐색", "difficulty": "상", "type": "trace", "sourceId": "boj-1920",
+      "questionBlocks": [
+        {"kind":"text","content":"정렬된 리스트에서 목표값 이상의 첫 위치를 찾는 코드다. 출력되는 인덱스는?"},
+        {"kind":"code","language":"python","content":"values = [1, 4, 4, 4, 9]\nleft, right = 0, len(values)\nwhile left < right:\n    mid = (left + right) // 2\n    if values[mid] < 4:\n        left = mid + 1\n    else:\n        right = mid\nprint(left)"}
+      ],
+      "options": [
+        {"number":1,"blocks":[{"kind":"text","content":"2"}]},
+        {"number":2,"blocks":[{"kind":"text","content":"1"}]},
+        {"number":3,"blocks":[{"kind":"text","content":"3"}]},
+        {"number":4,"blocks":[{"kind":"text","content":"4"}]}
+      ],
+      "answerNumbers": [2],
+      "explanationBlocks": [{"kind":"text","content":"mid는 2, 1, 0 순서다. 값이 4일 때도 right를 줄여 왼쪽을 더 탐색한다. 0의 값은 1이므로 left가 1이 되고 right와 만나 종료한다."}]
+    },
+    {
+      "id": "ALG-017", "questionNumber": 17, "title": "반복 패턴의 인덱스",
+      "primaryCategory": "완전탐색·이진 탐색", "topic": "나머지를 이용한 반복 패턴", "difficulty": "하", "type": "fill_blank", "sourceId": "pg-42840",
+      "questionBlocks": [
+        {"kind":"text","content":"신호가 A, B, C 순서로 반복된다. turn은 1부터 시작하며 1번째 신호는 A다. 양의 정수 turn 전체에서 올바르게 동작하는 식은?"},
+        {"kind":"code","language":"python","content":"pattern = ['A', 'B', 'C']\nsignal = pattern[____]"}
+      ],
+      "options": [
+        {"number":1,"blocks":[{"kind":"code","language":"python","content":"turn % len(pattern)"}]},
+        {"number":2,"blocks":[{"kind":"code","language":"python","content":"(turn - 1) // len(pattern)"}]},
+        {"number":3,"blocks":[{"kind":"code","language":"python","content":"(turn - 1) % len(pattern)"}]},
+        {"number":4,"blocks":[{"kind":"code","language":"python","content":"turn - 1"}]}
+      ],
+      "answerNumbers": [3],
+      "explanationBlocks": [{"kind":"text","content":"turn에서 1을 빼면 인덱스가 0부터 시작한다. 주기 길이로 나눈 나머지를 쓰면 인덱스 0, 1, 2가 반복되어 4번째 입력도 A가 된다."}]
+    },
+    {
+      "id": "ALG-018", "questionNumber": 18, "title": "배터리로 처리할 수 있는 작업 수",
+      "primaryCategory": "완전탐색·이진 탐색", "topic": "순서가 있는 완전탐색", "difficulty": "상", "type": "apply_rules", "sourceId": "pg-87946",
+      "questionBlocks": [{"kind":"text","content":"배터리 잔량 8로 작업을 시작한다. 각 작업의 (시작에 필요한 최소 잔량, 완료 후 차감량)은 A(8, 7), B(7, 3), C(5, 2), D(3, 1)이다. 작업은 한 번씩만 할 수 있다. 가능한 작업을 가장 많이 수행하는 순서는?"}],
+      "options": [
+        {"number":1,"blocks":[{"kind":"text","content":"A만 수행"}]},
+        {"number":2,"blocks":[{"kind":"text","content":"D → B → C"}]},
+        {"number":3,"blocks":[{"kind":"text","content":"C → D"}]},
+        {"number":4,"blocks":[{"kind":"text","content":"B → C → D"}]}
+      ],
+      "answerNumbers": [4],
+      "explanationBlocks": [{"kind":"text","content":"B → C → D를 따르면 잔량은 8 → 5 → 3 → 2다. D → B 뒤에는 잔량이 4라 C를 시작할 수 없다. A는 시작에 8이 필요해 처음에만 가능하고 A를 하면 1만 남는다. 따라서 네 작업을 모두 하는 순서는 없다."}]
+    },
+    {
+      "id": "ALG-019", "questionNumber": 19, "title": "시작점에서 도달할 수 있는 정점",
+      "primaryCategory": "그래프·DFS/BFS", "topic": "연결 요소와 방문 표시", "difficulty": "하", "type": "apply_rules", "sourceId": "boj-2606",
+      "questionBlocks": [{"kind":"text","content":"무방향 그래프의 간선은 A–B, A–C, B–C, C–D, E–F다. B에서 시작해 방문한 서로 다른 정점을 센다. 시작점 B를 포함한 방문 정점의 수는?"}],
+      "options": [
+        {"number":1,"blocks":[{"kind":"text","content":"4개"}]},
+        {"number":2,"blocks":[{"kind":"text","content":"3개"}]},
+        {"number":3,"blocks":[{"kind":"text","content":"5개"}]},
+        {"number":4,"blocks":[{"kind":"text","content":"6개"}]}
+      ],
+      "answerNumbers": [1],
+      "explanationBlocks": [{"kind":"text","content":"B에서 A와 C에 갈 수 있고 C를 거쳐 D에 간다. B, A, C, D가 같은 연결 요소에 속한다. 삼각형 안에서 이미 방문한 정점은 다시 세지 않는다."}]
+    },
+    {
+      "id": "ALG-020", "questionNumber": 20, "title": "격자에서 이동 횟수의 최솟값",
+      "primaryCategory": "그래프·DFS/BFS", "topic": "가중치 없는 그래프의 최단 거리", "difficulty": "중", "type": "choose_strategy", "sourceId": "boj-2178",
+      "questionBlocks": [{"kind":"text","content":"격자에서 막힌 칸을 피해 상하좌우로 움직인다. 모든 이동 비용은 1이다. 시작점부터 목적지까지 최소 이동 횟수를 구할 때, 방문한 칸을 한 번만 큐에 넣으면서 최단 거리를 보장하는 방법은?"}],
+      "options": [
+        {"number":1,"blocks":[{"kind":"text","content":"DFS가 처음 목적지에 도착한 경로 사용"}]},
+        {"number":2,"blocks":[{"kind":"text","content":"목적지와 직선거리가 가장 가까운 이웃만 선택"}]},
+        {"number":3,"blocks":[{"kind":"text","content":"BFS로 거리가 가까운 칸부터 탐색"}]},
+        {"number":4,"blocks":[{"kind":"text","content":"이동 가능한 이웃 중 행 번호가 가장 작은 한 칸만 선택"}]}
+      ],
+      "answerNumbers": [3],
+      "explanationBlocks": [{"kind":"text","content":"BFS의 큐에는 거리 1인 칸이 거리 2인 칸보다 앞에 들어간다. 방문 표시를 큐에 넣는 시점에 하면 각 칸을 한 번만 넣으면서 목적지의 첫 발견 거리를 최단 거리로 얻는다."}]
+    },
+    {
+      "id": "ALG-021", "questionNumber": 21, "title": "부호를 붙여 합을 만드는 방법",
+      "primaryCategory": "그래프·DFS/BFS", "topic": "DFS의 선택 분기", "difficulty": "중", "type": "apply_rules", "sourceId": "pg-43165",
+      "questionBlocks": [{"kind":"text","content":"[1, 2, 2, 3]의 각 위치에 + 또는 −를 붙인다. 두 2는 서로 다른 위치이므로 부호 배치가 다르면 별개로 센다. 합이 4가 되는 부호 배치는 몇 개인가?"}],
+      "options": [
+        {"number":1,"blocks":[{"kind":"text","content":"0개"}]},
+        {"number":2,"blocks":[{"kind":"text","content":"1개"}]},
+        {"number":3,"blocks":[{"kind":"text","content":"2개"}]},
+        {"number":4,"blocks":[{"kind":"text","content":"3개"}]}
+      ],
+      "answerNumbers": [3],
+      "explanationBlocks": [{"kind":"text","content":"전부 +이면 합이 8이다. x의 부호를 −로 바꾸면 합이 2x만큼 줄므로 −를 붙인 수의 합이 2여야 한다. 가능한 선택은 두 위치의 2 중 어느 하나에만 −를 붙이는 두 가지다."}]
+    },
+    {
+      "id": "ALG-022", "questionNumber": 22, "title": "작업 완료 시각의 합 줄이기",
+      "primaryCategory": "그리디·동적 계획법", "topic": "짧은 작업 우선과 누적 합", "difficulty": "중", "type": "apply_rules", "sourceId": "boj-11399",
+      "questionBlocks": [{"kind":"text","content":"시간 0에 시작할 수 있는 작업 세 개의 소요 시간은 6분, 2분, 4분이다. 한 번에 하나씩 쉬지 않고 처리한다. 각 작업이 끝나는 시각을 세 개 더했을 때 가능한 최솟값은?"}],
+      "options": [
+        {"number":1,"blocks":[{"kind":"text","content":"12분"}]},
+        {"number":2,"blocks":[{"kind":"text","content":"24분"}]},
+        {"number":3,"blocks":[{"kind":"text","content":"28분"}]},
+        {"number":4,"blocks":[{"kind":"text","content":"20분"}]}
+      ],
+      "answerNumbers": [4],
+      "explanationBlocks": [{"kind":"text","content":"먼저 실행한 작업의 소요 시간은 뒤 작업의 완료 시각에 모두 포함된다. 짧은 것부터 2, 4, 6분 순서로 처리하면 완료 시각은 2, 6, 12분이고 합은 20분이다."}]
+    },
+    {
+      "id": "ALG-023", "questionNumber": 23, "title": "인접 번호에 장비 배정하기",
+      "primaryCategory": "그리디·동적 계획법", "topic": "국소 선택이 다음 배정에 미치는 영향", "difficulty": "중", "type": "choose_strategy", "sourceId": "pg-42862",
+      "questionBlocks": [{"kind":"text","content":"3번과 5번이 장비를 빌려야 한다. 2번과 4번은 여분을 하나씩 가지고 있다. 번호 차이가 정확히 1인 사람에게만 빌려줄 수 있다. 두 사람 모두 장비를 받는 배정은?"}],
+      "options": [
+        {"number":1,"blocks":[{"kind":"text","content":"4 → 3, 2 → 5"}]},
+        {"number":2,"blocks":[{"kind":"text","content":"2 → 3, 4 → 5"}]},
+        {"number":3,"blocks":[{"kind":"text","content":"4 → 3, 4 → 5"}]},
+        {"number":4,"blocks":[{"kind":"text","content":"2 → 3만 배정"}]}
+      ],
+      "answerNumbers": [2],
+      "explanationBlocks": [{"kind":"text","content":"5번은 4번에게만 받을 수 있다. 3번이 2번에게 받으면 4번의 여분을 5번에게 줄 수 있다."}]
+    },
+    {
+      "id": "ALG-024", "questionNumber": 24, "title": "1칸 또는 3칸을 가는 경로 수",
+      "primaryCategory": "그리디·동적 계획법", "topic": "마지막 이동으로 나눈 점화식", "difficulty": "상", "type": "trace", "sourceId": "pg-12914",
+      "questionBlocks": [
+        {"kind":"text","content":"한 번에 1칸 또는 3칸을 간다. ways[i]는 정확히 i칸 가는 경로 수다. 다음 코드의 출력은?"},
+        {"kind":"code","language":"python","content":"ways = [1, 1, 1, 0, 0, 0]\nfor i in range(3, 6):\n    ways[i] = ways[i - 1] + ways[i - 3]\nprint(ways[3:6])"}
+      ],
+      "options": [
+        {"number":1,"blocks":[{"kind":"text","content":"[2, 3, 4]"}]},
+        {"number":2,"blocks":[{"kind":"text","content":"[1, 2, 3]"}]},
+        {"number":3,"blocks":[{"kind":"text","content":"[2, 3, 5]"}]},
+        {"number":4,"blocks":[{"kind":"text","content":"[3, 4, 5]"}]}
+      ],
+      "answerNumbers": [1],
+      "explanationBlocks": [{"kind":"text","content":"마지막 이동 직전 위치는 i−1 또는 i−3이다. 0칸의 빈 경로를 하나로 세므로 3칸은 1+1=2, 4칸은 2+1=3, 5칸은 3+1=4다."}]
+    }
+  ]
+}

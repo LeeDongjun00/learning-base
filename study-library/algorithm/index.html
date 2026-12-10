@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>알고리즘 CBT</title>
+  <link rel="stylesheet" href="./algorithm.css">
+  <script src="./algorithm.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>알고리즘 CBT</h1>
+    <p id="status" role="status">문제은행을 불러오는 중입니다.</p>
+    <section id="picker" class="panel" hidden>
+      <h2>문제은행</h2>
+      <div class="fields">
+        <label for="bank">학습 자료<select id="bank"></select></label>
+        <label for="round">회차<select id="round"></select></label>
+      </div>
+      <p id="scope"></p>
+      <div class="actions">
+        <button id="restart" type="button" hidden>새로 풀기</button>
+        <button id="start" class="primary" type="button">문제 풀기</button>
+      </div>
+    </section>
+    <section id="study" class="panel" hidden>
+      <header class="study-head">
+        <p id="progress"></p><button id="toc" type="button">목차</button>
+      </header>
+      <p id="topic"></p>
+      <h2 id="question-title" tabindex="-1"></h2>
+      <div id="prompt"></div>
+      <div id="choices" class="choices" aria-label="보기"></div>
+      <section id="explanation" class="explanation" aria-live="polite" hidden>
+        <h3 id="verdict"></h3>
+        <p id="answer"></p>
+        <div id="reason"></div>
+      </section>
+      <p id="source" hidden></p>
+      <div class="actions between">
+        <button id="previous" type="button">이전 문제</button>
+        <button id="next" class="primary" type="button">다음 문제</button>
+      </div>
+    </section>
+    <section id="result" class="panel" hidden>
+      <h2 id="result-title" tabindex="-1">학습 결과</h2>
+      <p id="score"></p>
+      <div class="actions">
+        <button id="review" type="button">문제 다시 보기</button>
+        <button id="finish" class="primary" type="button">목차</button>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
