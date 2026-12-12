@@ -1,0 +1,4 @@
+/* The surrounding reader bar provides the shared appearance picker. */
+.library-embedded .desktop-theme-toggle,
+.library-embedded [data-action="theme"],
+.library-embedded .settings-page div:has(> .label + div > .chip .lucide-sun) { display: none !important; }

@@ -8,7 +8,7 @@ const output = join(root, 'site');
 const staging = await mkdtemp(join(root, '.build-'));
 const subjects = { computer: '컴퓨터일반', security: '정보보호론', english: '영어', korean: '국어' };
 try {
-  for (const file of ['index.html', 'library.css', 'library.js']) {
+  for (const file of ['index.html', 'library.css', 'library.js', 'theme.js', 'embedded-theme.css', 'question-copy.js']) {
     await cp(join(root, file), join(staging, file));
   }
   for (const [slug, folder] of Object.entries(subjects)) {
@@ -49,8 +49,18 @@ try {
   await mkdir(engineer, { recursive: true });
   await cp(engineerSource, join(engineer, 'index.html'));
   const algorithm = join(staging, 'books', 'algorithm');
+  await cp(join(root, 'guides'), join(staging, 'guides'), { recursive: true });
   await cp(join(root, 'algorithm'), algorithm, { recursive: true });
   await cp(resolve(root, '../data/algorithm'), join(algorithm, 'data'), { recursive: true });
+  const readers = ['guides', ...[...Object.keys(subjects), 'engineer', 'algorithm'].map(slug => 'books/' + slug)];
+  for (const reader of readers) {
+    const file = join(staging, reader, 'index.html');
+    const prefix = reader === 'guides' ? '../' : '../../';
+    const copyScript = ['guides','books/algorithm','books/engineer'].includes(reader)
+      ? `<script src="${prefix}question-copy.js"></script>` : '';
+    const themeAssets = `<script data-reader src="${prefix}theme.js"></script><link rel="stylesheet" href="${prefix}embedded-theme.css">`;
+    await writeFile(file, (await readFile(file, 'utf8')).replace('<head>', '<head>' + themeAssets + copyScript));
+  }
   await rm(output, { recursive: true, force: true });
   await rename(staging, output);
 } finally {

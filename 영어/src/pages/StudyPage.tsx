@@ -1,3 +1,4 @@
+import '../../../study-library/question-copy.js';
 import { useRef, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { Bookmark, ChevronLeft, ChevronRight, Eye, EyeOff } from 'lucide-react';
@@ -128,7 +129,10 @@ export function StudyPage() {
       {revealed && selected !== undefined && <p role="status" className={`rounded-xl border p-3 text-sm font-bold ${question.noOfficialAnswer ? 'bg-slate-50 text-slate-700' : correct ? 'feedback-correct' : 'feedback-wrong'}`}>
         {question.noOfficialAnswer ? '공식 정답 없음 · 채점에서 제외합니다.' : correct ? `정답입니다. ${selected}번을 선택했습니다.` : `오답입니다. ${selected}번을 선택했습니다.`}
       </p>}
-      {revealed && <LearningDetails key={qid} question={question}/>}
+      {revealed && <>
+        <div ref={node => window.StudyCopy.mount(node, "영어", question, selected)} />
+        <LearningDetails key={qid} question={question}/>
+      </>}
     </section>
     <div className="card study-controls grid grid-cols-2 gap-2 p-3">
       <button type="button" className="btn btn-plain" disabled={busy || session.currentIndex === 0} onClick={() => move(session.currentIndex - 1)}><ChevronLeft size={18}/> 이전 문제</button>

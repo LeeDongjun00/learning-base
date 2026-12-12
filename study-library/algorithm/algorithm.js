@@ -108,6 +108,7 @@ function renderAnswer(question) {
   if (!answered) return;
   ui.verdict.textContent = question.answerNumbers.includes(selected) ? '정답입니다.' : '오답입니다.';
   ui.answer.textContent = '정답 ' + question.answerNumbers.map(n => n + '번').join(', ');
+  window.StudyCopy.mount(ui['copy-answer'], '알고리즘 · ' + ui.bank.selectedOptions[0].text, question, selected);
   renderBlocks(ui.reason, question.explanationBlocks);
 }
 

@@ -1,0 +1,870 @@
+{
+  "title": "영어 회화",
+  "lang": "en",
+  "chapters": [
+    {
+      "id": 1,
+      "title": "낯선 사람과 말문 열기",
+      "lesson": "같은 공간에서 대화를 시작할 때는 주변의 구체적인 일로 말을 건다. 자리·줄·행사의 상황을 묻고 상대가 짧게 대답할 여지를 남긴다.",
+      "tip": "What's up?은 친한 사이의 가벼운 인사다. 처음 본 사람에게 한발 가까이 다가갈 때는 Excuse me 뒤에 용건을 붙이면 자연스럽다.",
+      "examples": [
+        {
+          "marked": "[Is this seat taken]?",
+          "ko": "이 자리 누가 쓰나요?"
+        },
+        {
+          "marked": "Are you [in line]?",
+          "ko": "줄 서 계세요?"
+        },
+        {
+          "marked": "[First time here]?",
+          "ko": "여긴 처음이세요?"
+        },
+        {
+          "marked": "I don't think [we've met].",
+          "ko": "우리 아직 만난 적 없는 것 같아요."
+        },
+        {
+          "marked": "[Mind if I join you]?",
+          "ko": "같이 앉아도 될까요?"
+        },
+        {
+          "marked": "I'm new [around here].",
+          "ko": "저 이 근처는 처음이에요."
+        },
+        {
+          "marked": "[How do you know] Maya?",
+          "ko": "마야와는 어떻게 아는 사이예요?"
+        },
+        {
+          "marked": "[Good to meet you].",
+          "ko": "만나서 반가워요."
+        }
+      ],
+      "transfer": {
+        "prompt": "상영관 앞에서 서 있는 사람이 매표 줄의 끝인지 확인하려 한다. 가장 알맞은 첫마디는?",
+        "answer": "Excuse me, is this the end of the line?",
+        "alternatives": [
+          "Excuse me, is this the theater exit?",
+          "Excuse me, can I go ahead of you in line?"
+        ],
+        "why": "대기열 끝인지 가볍게 확인하고 상대가 예·아니오로 답할 수 있다."
+      },
+      "production": {
+        "prompt": "모임에서 상대 옆에 앉아도 되는지 묻고 자신을 처음 온 사람으로 소개하자.",
+        "model": "Mind if I sit here? It's my first time at this meetup.",
+        "criteria": "먼저 허락을 구했다 / 처음 온 이유나 상황을 덧붙였다."
+      },
+      "exam": {
+        "prompt": "“Mind if I sit here?”에 앉아도 된다는 뜻을 오해 없이 전달하려면?",
+        "answer": "Go ahead. It's free.",
+        "alternatives": [
+          "Actually, I'm saving it.",
+          "Sorry, someone's coming."
+        ],
+        "why": "Go ahead가 허락임을 명확히 하고 free가 자리가 비었음을 설명한다."
+      },
+      "examB": {
+        "prompt": "도서관에서 상대가 노트북을 치우며 “It's all yours.”라고 한다. 자연스러운 해석은?",
+        "answer": "이 자리를 써도 된다는 뜻",
+        "alternatives": [
+          "노트북을 주겠다는 뜻",
+          "같이 앉자는 부탁"
+        ],
+        "why": "자리를 비워 주는 행동이 가리키는 대상은 자리다. 소유권 이전으로 해석하지 않는다."
+      }
+    },
+    {
+      "id": 2,
+      "title": "못 들었을 때 되묻기",
+      "lesson": "대화 속도가 빠를 때 전체를 반복시키기보다 놓친 단어·시간·이름을 짚어 달라고 해 보자. “Did you say fifteen or fifty?”처럼 두 후보를 주면 확인이 빠르다.",
+      "tip": "What? 한마디는 놀라거나 따지는 말처럼 들릴 수 있다. 끝부분을 놓쳤다면 catch와 last part를 붙여 어디부터 반복할지 알려 준다.",
+      "examples": [
+        {
+          "marked": "I didn't [catch your name].",
+          "ko": "이름을 못 들었어요."
+        },
+        {
+          "marked": "Could you [say that again]?",
+          "ko": "다시 말해 주실래요?"
+        },
+        {
+          "marked": "[Did you say] Tuesday?",
+          "ko": "화요일이라고 하셨나요?"
+        },
+        {
+          "marked": "I missed [the last part].",
+          "ko": "마지막 부분을 놓쳤어요."
+        },
+        {
+          "marked": "What do you mean [by that]?",
+          "ko": "그게 무슨 뜻이에요?"
+        },
+        {
+          "marked": "How do you [spell it]?",
+          "ko": "철자가 어떻게 돼요?"
+        },
+        {
+          "marked": "[Let me get this straight].",
+          "ko": "제가 제대로 이해했는지 확인할게요."
+        },
+        {
+          "marked": "So we're meeting at six, [right]?",
+          "ko": "그러니까 우리 여섯 시에 만나는 거죠?"
+        }
+      ],
+      "transfer": {
+        "prompt": "통화에서 지명은 들었지만 철자를 모르겠다. 무엇을 물을까?",
+        "answer": "Could you spell the street name?",
+        "alternatives": [
+          "Could you repeat the house number?",
+          "Could you tell me which street it's on?"
+        ],
+        "why": "다시 발음하는 것만으로 해결되지 않는 철자 정보에 초점을 둔다."
+      },
+      "production": {
+        "prompt": "금요일인지 목요일인지 확인한 뒤 들은 일정을 되짚어 말하자.",
+        "model": "Did you say Thursday or Friday? Got it, Friday at noon.",
+        "criteria": "혼동한 두 요일을 제시했다 / 확인한 일정을 다시 말했다."
+      },
+      "exam": {
+        "prompt": "상대의 말은 들렸지만 “rain check”의 의미를 모른다. 적절한 반응은?",
+        "answer": "What does “rain check” mean here?",
+        "alternatives": [
+          "Can you turn up the volume?",
+          "Could you text me the time?"
+        ],
+        "why": "소리 문제가 아닌 표현의 의미를 질문한다."
+      },
+      "examB": {
+        "prompt": "“Did you say gate A or eight?”이 확인하려는 차이는?",
+        "answer": "알파벳과 숫자",
+        "alternatives": [
+          "시각과 소요 시간",
+          "입구와 출구"
+        ],
+        "why": "비슷하게 들리는 A와 eight 중 어느 표기인지 확인하는 말이다."
+      }
+    },
+    {
+      "id": 3,
+      "title": "부탁과 부담 낮추기",
+      "lesson": "부탁은 필요한 행동과 기한을 구체적으로 말한 뒤 거절할 여지를 남기면 부드럽다. Can you와 Could you는 모두 가능하며 관계와 부담에 따라 길이를 조절한다.",
+      "tip": "Could you give me a hand?는 손을 달라는 말이 아니라 도와 달라는 뜻이다. 한편 give me a minute은 잠깐 시간을 달라는 표현이다.",
+      "examples": [
+        {
+          "marked": "Could you [give me a hand]?",
+          "ko": "좀 도와줄래요?"
+        },
+        {
+          "marked": "Can you [hold the door]?",
+          "ko": "문 좀 잡아 줄래요?"
+        },
+        {
+          "marked": "Would you [mind moving over]?",
+          "ko": "조금 옆으로 옮겨 주시겠어요?"
+        },
+        {
+          "marked": "[When you get a chance], call me.",
+          "ko": "시간 될 때 전화해 줘."
+        },
+        {
+          "marked": "Could I [borrow your charger]?",
+          "ko": "충전기 좀 빌릴 수 있을까요?"
+        },
+        {
+          "marked": "[No rush] on the photos.",
+          "ko": "사진은 서두르지 않아도 돼."
+        },
+        {
+          "marked": "[Only if you're free].",
+          "ko": "시간 될 때만 해 줘."
+        },
+        {
+          "marked": "I [owe you one].",
+          "ko": "신세 졌어."
+        }
+      ],
+      "transfer": {
+        "prompt": "오늘 자정까지 필요한 작업에 No rush를 덧붙이면 기한이 흐려진다. 어떤 요청이 정확한가?",
+        "answer": "Could you send it by ten tonight?",
+        "alternatives": [
+          "Could you send it by noon tomorrow?",
+          "Could you start on it at midnight?"
+        ],
+        "why": "구체적 기한을 밝혀 상대가 가능한지 판단할 수 있다."
+      },
+      "production": {
+        "prompt": "친구에게 상자 옮기는 걸 부탁하되 시간이 없으면 괜찮다고 말하자.",
+        "model": "Could you help me move this box? No worries if you're busy.",
+        "criteria": "원하는 행동을 구체화했다 / 거절할 여지를 줬다."
+      },
+      "exam": {
+        "prompt": "상대가 무거운 문을 밀고 있다. 지금 바로 필요한 짧은 제안은?",
+        "answer": "Let me get the door.",
+        "alternatives": [
+          "Can you hold the door for me?",
+          "Could you bring my bags in?"
+        ],
+        "why": "get the door는 상황상 대신 문을 열거나 잡아 주겠다는 제안이다."
+      },
+      "examB": {
+        "prompt": "동료에게 초안 검토를 부탁하되 거절할 여지를 남기려면?",
+        "answer": "Could you look this over if you have time?",
+        "alternatives": [
+          "Can you promise to finish this by lunch?",
+          "Could you put everything else on hold?"
+        ],
+        "why": "if you have time이 가능할 때만 해 달라는 여지를 둔다."
+      }
+    },
+    {
+      "id": 4,
+      "title": "초대와 부드러운 거절",
+      "lesson": "친구끼리 계획을 잡을 때는 Are you up for…?로 의향을 묻고 시간과 장소를 제안한다. 거절하면서 다른 날을 제시하면 관계와 의도를 함께 전할 수 있다.",
+      "tip": "Maybe some other time만 말하면 대화가 끝날 수 있다. 진짜 다시 만나고 싶다면 How about Sunday?처럼 가능한 시간을 덧붙이자.",
+      "examples": [
+        {
+          "marked": "Are you [up for] a walk?",
+          "ko": "산책할 마음 있어?"
+        },
+        {
+          "marked": "Do you want to [grab a bite]?",
+          "ko": "뭐 좀 먹으러 갈래?"
+        },
+        {
+          "marked": "[I'm in].",
+          "ko": "나도 갈게."
+        },
+        {
+          "marked": "I can't [make it] tonight.",
+          "ko": "오늘 밤은 못 갈 것 같아."
+        },
+        {
+          "marked": "Can I take a [rain check]?",
+          "ko": "다음 기회로 미뤄도 될까?"
+        },
+        {
+          "marked": "[How about] Saturday instead?",
+          "ko": "그 대신 토요일은 어때?"
+        },
+        {
+          "marked": "That [works for me].",
+          "ko": "난 그거 괜찮아."
+        },
+        {
+          "marked": "Let's [play it by ear].",
+          "ko": "상황 봐서 정하자."
+        }
+      ],
+      "transfer": {
+        "prompt": "금요일 공연은 못 가지만 토요일 공연은 가고 싶다. 의도가 가장 분명한 말은?",
+        "answer": "I can't do Friday. Would Saturday work?",
+        "alternatives": [
+          "I can do Friday. Can we skip Saturday?",
+          "I can't make either show this week."
+        ],
+        "why": "불가능한 날과 가능한 대안을 함께 말한다."
+      },
+      "production": {
+        "prompt": "저녁 초대를 고맙게 거절하고 다음 주 점심을 제안하자.",
+        "model": "Thanks for asking. I can't make dinner, but how about lunch next week?",
+        "criteria": "감사나 호의를 표현했다 / 구체적인 대체 계획을 제시했다."
+      },
+      "exam": {
+        "prompt": "“We might finish late. Let's play it by ear.” 약속 상태는?",
+        "answer": "상황을 보고 결정한다",
+        "alternatives": [
+          "취소가 확정됐다",
+          "정확한 시간이 정해졌다"
+        ],
+        "why": "play it by ear는 여건에 따라 나중에 결정한다는 뜻이다."
+      },
+      "examB": {
+        "prompt": "“Dinner at eight?” “I wish I could. My sitter canceled.” 상대가 기대하는 반응은?",
+        "answer": "No worries. Another night, then.",
+        "alternatives": [
+          "Great. I'll book us a table for eight.",
+          "Perfect. See you in an hour."
+        ],
+        "why": "I wish I could 뒤에 못 가는 이유가 붙었다. 참석 확답이 아니다."
+      }
+    },
+    {
+      "id": 5,
+      "title": "주문을 바로잡는 장면",
+      "lesson": "카페나 식당에서 주문이 달라졌다면 기대했던 것과 받은 것을 구체적으로 비교한다. 단정적으로 상대를 탓하기 전에 사실과 원하는 해결을 말한다.",
+      "tip": "on the side는 소스 등을 따로 내 달라는 말, to go는 포장이다. 주문 내역에 실제로 적힌 옵션과 전달받은 음식을 비교해 보자.",
+      "examples": [
+        {
+          "marked": "Could I get this [to go]?",
+          "ko": "이거 포장해 주실 수 있나요?"
+        },
+        {
+          "marked": "Dressing [on the side], please.",
+          "ko": "드레싱은 따로 주세요."
+        },
+        {
+          "marked": "I ordered [decaf].",
+          "ko": "디카페인으로 주문했어요."
+        },
+        {
+          "marked": "This isn't [what I ordered].",
+          "ko": "이건 제가 주문한 것과 달라요."
+        },
+        {
+          "marked": "Could you [swap this out]?",
+          "ko": "이걸 바꿔 주실 수 있나요?"
+        },
+        {
+          "marked": "We're still [waiting on] our soup.",
+          "ko": "저희 수프를 아직 기다리는 중이에요."
+        },
+        {
+          "marked": "Could we [split the bill]?",
+          "ko": "계산을 나눠서 할 수 있을까요?"
+        },
+        {
+          "marked": "[That'll be all], thanks.",
+          "ko": "그게 전부예요, 감사합니다."
+        }
+      ],
+      "transfer": {
+        "prompt": "자료의 주문표를 보자. 손님이 따뜻한 음료를 받았다. 주문과 다른 한 가지를 정확히 말하면?",
+        "answer": "I ordered it iced.",
+        "alternatives": [
+          "I ordered it hot.",
+          "I wanted two drinks."
+        ],
+        "why": "주문표의 ICED가 온도를 지정한다. 우유는 oat이고 수량은 하나다."
+      },
+      "production": {
+        "prompt": "드레싱을 따로 주문했는데 이미 뿌려져 있다. 상황을 말하고 새 샐러드를 부탁하자.",
+        "model": "I asked for dressing on the side. Could I get a fresh salad, please?",
+        "criteria": "주문한 옵션을 설명했다 / 원하는 해결책을 정중히 말했다."
+      },
+      "exam": {
+        "prompt": "직원이 “For here or to go?”라고 한다. 매장에서 먹으려면?",
+        "answer": "For here, please.",
+        "alternatives": [
+          "On the side, please.",
+          "Separate checks, please."
+        ],
+        "why": "먹는 장소를 묻는 질문이므로 매장 식사를 지정한다."
+      },
+      "examB": {
+        "prompt": "“Is everything okay?” 감자튀김 대신 샐러드를 주문했다고 알리려면?",
+        "answer": "I asked for a salad instead of fries.",
+        "alternatives": [
+          "I wanted fries instead of a salad.",
+          "Could I have fries with my salad?"
+        ],
+        "why": "instead of 뒤는 대체되는 대상이다. with는 둘 다 원한다는 말이다."
+      }
+    },
+    {
+      "id": 6,
+      "title": "길을 잃은 두 사람",
+      "lesson": "방향 안내에서는 건물의 위치와 실제 움직임을 구별한다. across from은 맞은편의 정적인 위치, cross는 길을 건너는 행동이다.",
+      "tip": "영화 장면처럼 일행을 따라가다가 방향을 잃었다면 마지막으로 본 표지와 목적지를 함께 말한다. 모호한 over there보다 기준물을 붙인다.",
+      "examples": [
+        {
+          "marked": "I think [we're lost].",
+          "ko": "우리 길을 잃은 것 같아."
+        },
+        {
+          "marked": "Did we [miss the turn]?",
+          "ko": "우리가 돌아야 할 길을 지나쳤나?"
+        },
+        {
+          "marked": "It's [across from] the bakery.",
+          "ko": "빵집 맞은편이야."
+        },
+        {
+          "marked": "Go [past the bank].",
+          "ko": "은행을 지나가세요."
+        },
+        {
+          "marked": "Take [the second left].",
+          "ko": "두 번째 길에서 왼쪽으로 가세요."
+        },
+        {
+          "marked": "We're [heading the wrong way].",
+          "ko": "우리 반대 방향으로 가고 있어."
+        },
+        {
+          "marked": "Let's [double back].",
+          "ko": "왔던 길로 돌아가자."
+        },
+        {
+          "marked": "I'll [drop a pin].",
+          "ko": "지도에 위치를 표시해 보낼게."
+        }
+      ],
+      "transfer": {
+        "prompt": "안내가 “Go past the bank, then turn right.”라면 언제 돌아야 하나?",
+        "answer": "은행을 지난 뒤",
+        "alternatives": [
+          "은행을 지나기 직전",
+          "은행 입구에 도착할 때"
+        ],
+        "why": "past가 기준점을 지나치고 난 다음 순서를 만든다."
+      },
+      "production": {
+        "prompt": "역이 도서관 맞은편이라고 설명하고 길을 건너라고 알려 주자.",
+        "model": "The station is across from the library. Cross the street here.",
+        "criteria": "맞은편의 두 장소를 밝혔다 / 건너는 행동을 동사로 말했다."
+      },
+      "exam": {
+        "prompt": "친구가 “I'll drop a pin”이라고 했다. 기다릴 것은?",
+        "answer": "지도 위치 공유",
+        "alternatives": [
+          "안전핀 전달",
+          "약속 취소 문자"
+        ],
+        "why": "길을 찾는 맥락에서 pin은 지도 위 위치 표시다."
+      },
+      "examB": {
+        "prompt": "“Go two blocks. If you hit the river, you've gone too far.” 지금 강 앞이라면?",
+        "answer": "Walk back a little.",
+        "alternatives": [
+          "Cross to the other side.",
+          "Keep going past the river."
+        ],
+        "why": "gone too far는 목적지를 지나쳤다는 뜻이다."
+      }
+    },
+    {
+      "id": 7,
+      "title": "놀람과 공감",
+      "lesson": "상대의 소식이 좋은 일인지 힘든 일인지 먼저 듣는다. 같은 Really?도 놀람·기쁨·의심으로 들릴 수 있어 두 번째 문장으로 태도를 분명하게 한다.",
+      "tip": "I'm sorry to hear that은 잘못을 인정하는 사과가 아니라 어려운 소식에 대한 위로이기도 하다. 조언보다 감정을 먼저 받아 줄 때 쓰기 좋다.",
+      "examples": [
+        {
+          "marked": "[No way]! You got the part?",
+          "ko": "세상에! 그 배역을 땄어?"
+        },
+        {
+          "marked": "That's [such a relief].",
+          "ko": "정말 다행이다."
+        },
+        {
+          "marked": "[I'm here for you].",
+          "ko": "내가 곁에 있을게."
+        },
+        {
+          "marked": "That [sounds rough].",
+          "ko": "힘들었겠다."
+        },
+        {
+          "marked": "[You must be thrilled].",
+          "ko": "정말 기쁘겠다."
+        },
+        {
+          "marked": "I [didn't see that coming].",
+          "ko": "그건 전혀 예상 못 했어."
+        },
+        {
+          "marked": "[Take your time].",
+          "ko": "천천히 해."
+        },
+        {
+          "marked": "Do you [want to talk about it]?",
+          "ko": "그 얘기 좀 하고 싶어?"
+        }
+      ],
+      "transfer": {
+        "prompt": "친구가 오디션에서 떨어져 풀이 죽었다. 처음 건넬 말은?",
+        "answer": "That sounds disappointing. Want to talk?",
+        "alternatives": [
+          "You got the part! How should we celebrate?",
+          "That went well. When do rehearsals start?"
+        ],
+        "why": "실망한 감정을 인정하고 이야기할지 상대가 정하게 한다."
+      },
+      "production": {
+        "prompt": "친구가 잃어버린 반려묘를 찾았다. 안도와 기쁨을 한 문장씩 표현하자.",
+        "model": "What a relief! I'm so glad she's home.",
+        "criteria": "안도감을 표현했다 / 고양이가 돌아온 일에 기뻐했다."
+      },
+      "exam": {
+        "prompt": "동료가 발표를 잘 마쳐서 안도했다고 한다. 상황에 맞는 답은?",
+        "answer": "I'm glad it went well.",
+        "alternatives": [
+          "I'm sorry for your loss.",
+          "That sounds like a disaster."
+        ],
+        "why": "잘 끝난 결과에 공감하는 응답이다."
+      },
+      "examB": {
+        "prompt": "“I'm not looking for solutions. I just need to vent.” 가장 적절한 첫 반응은?",
+        "answer": "I'm listening. What happened?",
+        "alternatives": [
+          "I've got a plan. Try this first.",
+          "Let's call your boss right away."
+        ],
+        "why": "vent는 답답한 마음을 털어놓는 것이다. 우선 들어 달라는 요청이다."
+      }
+    },
+    {
+      "id": 8,
+      "title": "오해 풀기와 사과",
+      "lesson": "사과 장면은 사실 인정, 상대가 겪은 영향, 구체적인 수습 순으로 쓰면 설득력이 있다. I didn't mean to는 의도 설명이므로 이것만으로 사과를 대신하지 않는다.",
+      "tip": "My bad는 가벼운 실수를 인정하는 친근한 말이다. 중요한 약속을 어긴 경우에는 무엇을 잘못했는지 밝히고 다음 행동을 말한다.",
+      "examples": [
+        {
+          "marked": "[My mistake]. I read it wrong.",
+          "ko": "제 실수예요. 잘못 읽었어요."
+        },
+        {
+          "marked": "I [didn't mean to] interrupt.",
+          "ko": "끼어들려던 건 아니었어."
+        },
+        {
+          "marked": "That's [on me].",
+          "ko": "그건 내 책임이야."
+        },
+        {
+          "marked": "I [mixed up] the dates.",
+          "ko": "내가 날짜를 헷갈렸어."
+        },
+        {
+          "marked": "Let me [make it up to you].",
+          "ko": "내가 만회할게."
+        },
+        {
+          "marked": "I should've [called ahead].",
+          "ko": "미리 전화했어야 했어."
+        },
+        {
+          "marked": "[No hard feelings]?",
+          "ko": "우리 뒤끝 없는 거지?"
+        },
+        {
+          "marked": "Thanks for [owning up to it].",
+          "ko": "솔직히 인정해 줘서 고마워."
+        }
+      ],
+      "transfer": {
+        "prompt": "비 오는 날 친구를 한 시간 기다리게 했다. 기다리게 한 일과 미리 연락하지 못한 책임을 모두 인정하려면?",
+        "answer": "I'm sorry I kept you waiting. I should have called.",
+        "alternatives": [
+          "Sorry I'm late. I thought you were waiting inside.",
+          "I'm sorry you got wet. You should've called me."
+        ],
+        "why": "구체적 피해와 내가 취했어야 할 행동을 인정한다."
+      },
+      "production": {
+        "prompt": "회의 시간을 잘못 적어 늦었다고 사과하고 회의록을 정리하겠다고 하자.",
+        "model": "I'm sorry I'm late. I wrote down the wrong time. I'll put the notes together.",
+        "criteria": "내 실수와 결과를 밝혔다 / 실행할 수습 행동을 제시했다."
+      },
+      "exam": {
+        "prompt": "“That's on me”가 업무 실수 직후에 쓰였다. 의미는?",
+        "answer": "내가 책임지겠다",
+        "alternatives": [
+          "내 몸 위에 있다",
+          "네가 계산해라"
+        ],
+        "why": "실수의 원인을 논하는 상황에서 책임을 받아들이는 관용 표현이다."
+      },
+      "examB": {
+        "prompt": "“You sent it to the whole team?” 잘못을 인정하고 수습하려는 대사는?",
+        "answer": "I did. I'll send a correction now.",
+        "alternatives": [
+          "I did. Why didn't you stop me?",
+          "It was everyone else's idea."
+        ],
+        "why": "I did로 인정하고 바로 정정하겠다고 한다. 둘째 문장은 상대에게 책임을 돌린다."
+      }
+    },
+    {
+      "id": 9,
+      "title": "선 긋기와 의견 차이",
+      "lesson": "반대할 때 상대 입장을 이해했다는 신호를 먼저 준 뒤 동의하지 않는 범위를 좁힌다. 개인적인 경계는 모호한 변명보다 원하는 행동을 분명히 말한다.",
+      "tip": "I'd rather not은 선호를 이용한 정중한 거절이다. 명시적인 동의가 필요한 사진 공유 등에서는 “Please don't post it”처럼 요청을 구체화한다.",
+      "examples": [
+        {
+          "marked": "I [see your point].",
+          "ko": "무슨 말인지 알겠어."
+        },
+        {
+          "marked": "I'm [not convinced] yet.",
+          "ko": "아직 납득이 안 돼."
+        },
+        {
+          "marked": "I'd [rather not] discuss it.",
+          "ko": "그 얘기는 안 하고 싶어."
+        },
+        {
+          "marked": "Could we [keep this private]?",
+          "ko": "이건 우리끼리만 얘기할 수 있을까?"
+        },
+        {
+          "marked": "I need [a little space].",
+          "ko": "혼자 있을 시간이 조금 필요해."
+        },
+        {
+          "marked": "That's [not okay with me].",
+          "ko": "나는 그건 받아들이기 어려워."
+        },
+        {
+          "marked": "Let's [agree to disagree].",
+          "ko": "서로 의견이 다르다는 걸 인정하자."
+        },
+        {
+          "marked": "Can we [come back to this] later?",
+          "ko": "이 얘기는 나중에 다시 할까?"
+        }
+      ],
+      "transfer": {
+        "prompt": "친구가 단체 사진을 온라인에 올리려는데 내 얼굴을 공개하고 싶지 않다. 가장 분명한 말은?",
+        "answer": "Please don't post the photo with me in it.",
+        "alternatives": [
+          "Please tag me when you post the group photo.",
+          "Could you post the group photo after dinner?"
+        ],
+        "why": "원하지 않는 구체적인 행동을 직접 밝혀 오해를 줄인다."
+      },
+      "production": {
+        "prompt": "상대의 뜻을 이해하지만 집 주소를 공유하고 싶지 않다고 말하자.",
+        "model": "I see why you're asking, but I'd rather keep my address private.",
+        "criteria": "상대 의도를 인정했다 / 공개하지 않을 정보를 명시했다."
+      },
+      "exam": {
+        "prompt": "서로 이미 충분히 설명했지만 합의하지 못했다. 논쟁을 마치려는 말은?",
+        "answer": "Let's agree to disagree.",
+        "alternatives": [
+          "Let's settle this with a vote.",
+          "Let's talk until you agree."
+        ],
+        "why": "합의하지 못한 상태를 인정한 채 대화를 마무리한다."
+      },
+      "examB": {
+        "prompt": "“Can you stay late again?” 오늘은 안 되지만 내일은 가능하다고 하려면?",
+        "answer": "Tonight won't work. I can stay tomorrow.",
+        "alternatives": [
+          "I can't promise anything this week.",
+          "I can stay tonight but not tomorrow."
+        ],
+        "why": "won't work가 오늘의 불가능을, 두 번째 문장이 대안을 전달한다."
+      }
+    },
+    {
+      "id": 10,
+      "title": "전화·문자와 연결 문제",
+      "lesson": "전화에서는 누가 상대 말을 못 듣는지 주어를 정확히 말한다. You're breaking up은 상대 음성이 끊긴다는 뜻으로 연인 관계가 끝난다는 의미와 문맥이 다르다.",
+      "tip": "문자로 후속 연락을 약속할 때에는 내용과 시점을 함께 말한다. call back과 get back to someone은 각각 재통화와 더 넓은 의미의 회신이다.",
+      "examples": [
+        {
+          "marked": "You're [breaking up].",
+          "ko": "네 목소리가 끊겨."
+        },
+        {
+          "marked": "I can [barely hear you].",
+          "ko": "네 목소리가 거의 안 들려."
+        },
+        {
+          "marked": "I'll [call you back].",
+          "ko": "다시 전화할게."
+        },
+        {
+          "marked": "Can I [put you on speaker]?",
+          "ko": "스피커폰으로 바꿔도 돼?"
+        },
+        {
+          "marked": "I'll [text you the address].",
+          "ko": "주소를 문자로 보낼게."
+        },
+        {
+          "marked": "Sorry, I [missed your call].",
+          "ko": "미안, 전화 못 받았어."
+        },
+        {
+          "marked": "[Leave a message] after the tone.",
+          "ko": "신호음 뒤에 메시지를 남겨 주세요."
+        },
+        {
+          "marked": "I'll [get back to you] by noon.",
+          "ko": "정오까지 답을 줄게."
+        }
+      ],
+      "transfer": {
+        "prompt": "지하철에서 상대 말이 조각조각 들린다. 역에 도착한 뒤 전화하자고 하려면?",
+        "answer": "You're breaking up. I'll call you from the station.",
+        "alternatives": [
+          "I can hear you clearly. Let's finish this call now.",
+          "You're cutting out. Call me before I get off."
+        ],
+        "why": "연결 문제를 밝히고 통화 재개 방법을 제안한다."
+      },
+      "production": {
+        "prompt": "전화를 못 받아 미안하다고 하고 8시 이후 다시 전화하겠다고 문자하자.",
+        "model": "Sorry I missed your call. I'll call you back after eight.",
+        "criteria": "부재중 전화를 언급했다 / 다시 전화할 시간을 정했다."
+      },
+      "exam": {
+        "prompt": "“I'll get back to you with a quote tomorrow.” 약속한 내용은?",
+        "answer": "내일 견적을 회신한다",
+        "alternatives": [
+          "내일 반드시 방문한다",
+          "지금 바로 결제한다"
+        ],
+        "why": "get back to you는 회신이며 with a quote가 그 내용을 정한다."
+      },
+      "examB": {
+        "prompt": "“I'm going into a tunnel. If we get cut off, I'll ring you.” 통화가 끊기면 누가 다시 거는가?",
+        "answer": "터널에 들어가는 사람",
+        "alternatives": [
+          "전화를 듣는 상대방",
+          "둘 다 문자만 보낸다"
+        ],
+        "why": "I'll ring you의 주어 I가 다시 전화한다."
+      }
+    },
+    {
+      "id": 11,
+      "title": "기대감과 긴장 조절",
+      "lesson": "공연이나 발표를 앞둔 장면에서는 감정을 말한 뒤 필요한 도움을 구체화한다. nervous는 긴장, excited는 기대를 나타내며 두 감정이 동시에 있을 수 있다.",
+      "tip": "You've got this는 잘할 수 있다는 격려다. 상대가 당장 필요한 것이 연습 상대인지 조용한 시간인지 물으면 더 자연스러운 대화가 된다.",
+      "examples": [
+        {
+          "marked": "I've got [butterflies].",
+          "ko": "나 긴장돼서 속이 간질간질해."
+        },
+        {
+          "marked": "I'm [looking forward to] tonight.",
+          "ko": "오늘 밤이 기대돼."
+        },
+        {
+          "marked": "Can we [run through] my lines?",
+          "ko": "내 대사 한번 같이 맞춰 볼래?"
+        },
+        {
+          "marked": "I think I [blanked out].",
+          "ko": "나 순간 머리가 하얘진 것 같아."
+        },
+        {
+          "marked": "[You've got this].",
+          "ko": "넌 잘할 수 있어."
+        },
+        {
+          "marked": "Take [a deep breath].",
+          "ko": "숨을 깊이 쉬어."
+        },
+        {
+          "marked": "I'll be [right backstage].",
+          "ko": "내가 바로 무대 뒤에 있을게."
+        },
+        {
+          "marked": "[Wish me luck].",
+          "ko": "행운을 빌어 줘."
+        }
+      ],
+      "transfer": {
+        "prompt": "친구가 첫 대사를 계속 잊어버린다. 실제 연습을 도와주는 말은?",
+        "answer": "Want to go over the opening lines together?",
+        "alternatives": [
+          "Want me to check the lights before the show?",
+          "Shall we work on the closing scene instead?"
+        ],
+        "why": "문제인 첫 대사를 지금 함께 맞추자는 제안이다."
+      },
+      "production": {
+        "prompt": "발표가 기대되지만 긴장된다고 하고 첫 문장을 들어 달라고 부탁하자.",
+        "model": "I'm excited but nervous. Could you listen to my opening sentence?",
+        "criteria": "두 감정을 함께 말했다 / 구체적인 연습 도움을 요청했다."
+      },
+      "exam": {
+        "prompt": "공연 전 “Break a leg!”를 들었다. 이 상황에서 뜻은?",
+        "answer": "잘하고 오라는 응원",
+        "alternatives": [
+          "다리를 다쳤다는 소식",
+          "리허설을 중단하라는 지시"
+        ],
+        "why": "무대에 오르는 사람에게 하는 관용적인 격려다."
+      },
+      "examB": {
+        "prompt": "“What if I freeze on stage?” 친구가 걱정하는 일은?",
+        "answer": "긴장으로 말문이 막힘",
+        "alternatives": [
+          "공연장 난방 고장",
+          "공연 일정 무기한 연기"
+        ],
+        "why": "무대에서 freeze는 긴장으로 움직이거나 말을 못 하는 상태다."
+      }
+    },
+    {
+      "id": 12,
+      "title": "장면을 이어 가는 대화",
+      "lesson": "짧은 한마디를 이어서 장면 하나를 완성한다. 문제를 알리고, 상대의 반응을 확인하고, 함께 다음 행동을 정해 대화를 닫는다.",
+      "tip": "영화처럼 짧게 말해도 대명사가 무엇을 가리키는지 분명해야 한다. “I'll take care of it” 뒤에 실제 행동을 덧붙여 모호함을 없애 보자.",
+      "examples": [
+        {
+          "marked": "We're [running out of time].",
+          "ko": "우리 시간이 다 되어 가."
+        },
+        {
+          "marked": "What's [the backup plan]?",
+          "ko": "대안은 뭐야?"
+        },
+        {
+          "marked": "I'll [take care of it].",
+          "ko": "그건 내가 처리할게."
+        },
+        {
+          "marked": "You [handle the tickets].",
+          "ko": "표는 네가 맡아."
+        },
+        {
+          "marked": "Let's [meet halfway].",
+          "ko": "중간에서 만나자."
+        },
+        {
+          "marked": "I can [buy us some time].",
+          "ko": "내가 시간을 좀 벌 수 있어."
+        },
+        {
+          "marked": "Text me [when you're there].",
+          "ko": "도착하면 문자해."
+        },
+        {
+          "marked": "[See you on the other side].",
+          "ko": "건너편에서 보자."
+        }
+      ],
+      "transfer": {
+        "prompt": "극장이 문을 곧 닫고 둘이 따로 도착한다. 역할과 만날 곳이 모두 분명한 말은?",
+        "answer": "I'll get the tickets. Meet me by the lobby clock.",
+        "alternatives": [
+          "I'll get the tickets. Let's meet somewhere inside.",
+          "Let's meet by the clock. Who's getting the tickets?"
+        ],
+        "why": "표를 살 사람과 만날 기준물을 한꺼번에 지정한다."
+      },
+      "production": {
+        "prompt": "기차를 놓친 두 사람의 세 줄 대화를 쓰자. 문제, 대안, 역할 분담을 모두 넣자.",
+        "model": "We missed the train. Is there a bus? Yes. I'll check the times; you find the stop.",
+        "criteria": "문제와 가능한 대안을 말했다 / 두 사람의 다음 행동을 나눴다."
+      },
+      "exam": {
+        "prompt": "행사 중 “Can you buy us some time while I reconnect the projector?”의 요청은?",
+        "answer": "프로젝터를 연결할 동안 진행을 이어 달라",
+        "alternatives": [
+          "추가 이용 시간을 결제해 달라",
+          "행사를 바로 끝내 달라"
+        ],
+        "why": "기기 문제를 해결할 여유를 만들도록 도와 달라는 문맥이다."
+      },
+      "examB": {
+        "prompt": "“You distract the host. I'll sneak the cake in.” “How long do you need?” “Two minutes, tops.” 두 번째 화자가 맡은 일은?",
+        "answer": "최대 2분간 주의를 돌리기",
+        "alternatives": [
+          "최소 2분간 케이크 숨기기",
+          "2분 뒤 사회자에게 알리기"
+        ],
+        "why": "You distract가 상대 역할이고 tops는 최대한 길어도 그 정도라는 말이다."
+      }
+    }
+  ]
+}

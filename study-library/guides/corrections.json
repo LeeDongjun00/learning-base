@@ -1,0 +1,252 @@
+{
+  "japanese": [
+    {
+      "prompt": "おばさん을 ‘할머니’로 읽었다.",
+      "explanation": "할머니는 おばあさん이다. ば 뒤의 あ까지 두 박을 내고, おばさん과 번갈아 소리 내 보자."
+    },
+    {
+      "prompt": "“저는 준입니다”를 私はジュンさんです라고 했다.",
+      "explanation": "私はジュンです。자기 이름에서는 さん을 뺀다. 친구를 소개할 때는 こちらはジュンさんです라고 할 수 있다."
+    },
+    {
+      "prompt": "상대의 펜을 それペン이라고 불렀다.",
+      "explanation": "そのペン 또는 それ라고 한다. それ 자체에 ‘그것’이라는 명사 역할이 들어 있다."
+    },
+    {
+      "prompt": "“책상 아래에 강아지가 있어요”를 机の下で犬があります라고 썼다.",
+      "explanation": "机の下に犬がいます。존재 장소에는 に, 살아 있는 강아지에는 います를 쓴다."
+    },
+    {
+      "prompt": "“도서관에서 신문을 읽어요”를 図書館に新聞を読みます라고 썼다.",
+      "explanation": "図書館で新聞を読みます。앞에 이동 동사가 없어도 읽는 장소를 나타내려면 で가 필요하다."
+    },
+    {
+      "prompt": "“6시부터 8시까지”를 八時から六時まで라고 읽었다.",
+      "explanation": "六時から八時まで。시간순으로 숫자 두 개를 먼저 쓰고 시작에 から, 끝에 まで를 덧붙인다."
+    },
+    {
+      "prompt": "“예쁜 사진”을 きれい写真이라고 했다.",
+      "explanation": "きれいな写真。사진을 직접 꾸밀 때 な가 필요하다. 사진이 예쁘다고 끝맺으면 写真はきれいです다."
+    },
+    {
+      "prompt": "어제의 부재를 昨日はいません이라고 적었다.",
+      "explanation": "昨日はいませんでした。현재 상태 いません과 과거 상태 いませんでした를 오늘·어제에 각각 연결하자."
+    },
+    {
+      "prompt": "처음 만난 고객이 놀라운 소식을 전했는데 うそだ！라고 대답했다.",
+      "explanation": "本当ですか。그 말을 거짓으로 단정하는 인상을 줄 수 있다. 관계와 상대의 감정을 먼저 생각한다."
+    },
+    {
+      "prompt": "내가 문을 열고 싶은데 開けてください라고 했다.",
+      "explanation": "ドアを開けてもいいですか。상대에게 열어 달라는 부탁과 내가 열어도 되는지 묻는 허가는 행동 주체가 다르다."
+    },
+    {
+      "prompt": "같이 영화를 보자는 映画を見ませんか에 ‘영화를 보지 말자’라고 해석했다.",
+      "explanation": "함께 보지 않겠느냐는 초대다. 수락은 いいですね, 거절은 その日はちょっと……처럼 대답할 수 있다."
+    },
+    {
+      "prompt": "모르는 한자가 있다는 뜻으로 日本語がわかりません라고만 말했다.",
+      "explanation": "この漢字はどう読みますか。어떤 글자인지 가리키고 읽는 법을 물으면 필요한 도움을 받을 수 있다."
+    }
+  ],
+  "travel-ja": [
+    {
+      "prompt": "출국장으로 가야 하는데 到着라고 적힌 층을 골랐다.",
+      "explanation": "비행기를 타러 가는 출발은 出発이다. 마중 나온 사람이 도착하는 손님을 기다리는 곳은 到着口다."
+    },
+    {
+      "prompt": "표의 2号車를 보고 2번 승강장으로 갔다.",
+      "explanation": "호차는 열차 안 칸 번호다. 먼저 番線을 따라 승강장을 찾고, 그다음 号車 위치로 간다."
+    },
+    {
+      "prompt": "“그 역에서 내려요”를 その駅に乗ります라고 했다.",
+      "explanation": "その駅で降ります。乗る는 타고 降りる는 내리는 동사다. 어느 지점에서 내리는지는 で로 표시한다."
+    },
+    {
+      "prompt": "약국이 은행의 隣인데 길 건너편을 찾았다.",
+      "explanation": "隣은 같은 쪽의 바로 옆이다. 맞은편을 찾으라는 말은 向かい다."
+    },
+    {
+      "prompt": "손님이 자기 짐을 맡기려고 私が預かります라고 말했다.",
+      "explanation": "荷物を預けたいです。預かる는 상대 물건을 보관하는 사람 관점이어서 역할이 뒤집힌다."
+    },
+    {
+      "prompt": "둘이 각자 낼 때 お会計は一緒で라고 말했다.",
+      "explanation": "別々でお願いします。一緒는 함께, 別々는 각자이므로 결제 방식을 바꾸게 된다."
+    },
+    {
+      "prompt": "옷을 입어 보고 싶어 試食できますか라고 했다.",
+      "explanation": "試着できますか。着는 옷을 입는 일, 食은 음식을 먹는 일이다."
+    },
+    {
+      "prompt": "17시 50분에 閉館18時만 보고 17시 30분 마감인 전시 입장을 시도했다.",
+      "explanation": "最終入館 17:30이 새 관람객의 마감이다. 閉館 18:00은 이미 안에 있는 사람의 관람 종료 기준이다."
+    },
+    {
+      "prompt": "어디서 잃었는지 모르는데 電車にあります라고 단정했다.",
+      "explanation": "電車に忘れたかもしれません。추정과 확실한 사실을 구분하면 분실물 찾기에 도움이 된다."
+    },
+    {
+      "prompt": "フラッシュ禁止를 보고 사진은 무조건 찍어도 된다고 결론 냈다.",
+      "explanation": "이 문구가 확실히 금지한 것은 플래시다. 사진 자체의 허용 여부는 撮影可 같은 별도 표시나 직원에게 확인한다."
+    },
+    {
+      "prompt": "6시에서 8시로 바꾸려고 八時から六時に変更라고 했다.",
+      "explanation": "六時から八時に変更。から에는 기존 시간, に에는 새 시간이 온다."
+    },
+    {
+      "prompt": "친구의 あとで行くね를 듣고 지금 같이 출발하기로 했다고 생각했다.",
+      "explanation": "あとで는 나중에 간다는 뜻이다. 함께 출발하려면 今一緒に行こう처럼 시점을 다시 맞춘다."
+    }
+  ],
+  "jlpt-n5": [
+    {
+      "prompt": "고양이 둘을 猫が二本います라고 썼다.",
+      "explanation": "猫が二匹います。작은 동물은 匹, 길고 가는 물건은 本으로 센다."
+    },
+    {
+      "prompt": "1월 1일을 いちがついちにち라고 읽었다.",
+      "explanation": "いちがつついたち。달력 날짜의 一日와 기간 ‘하루’의 いちにち를 구별한다."
+    },
+    {
+      "prompt": "‘전철로 간다’를 電車に行きます라고 썼다.",
+      "explanation": "電車で行きます。전철은 목적지가 아니라 이동 수단이다."
+    },
+    {
+      "prompt": "“어느 공책?”을 どれノートですか라고 물었다.",
+      "explanation": "どのノートですか。명사 ノート가 뒤따르므로 どの를 고른다. 명사를 빼면 どれですか다."
+    },
+    {
+      "prompt": "어제 영화가 좋았다는 뜻으로 映画はいいかったです라고 적었다.",
+      "explanation": "映画はよかったです。いい의 과거는 예외 활용이다. よかった를 한 덩어리로 기억한다."
+    },
+    {
+      "prompt": "入る를 ます형으로 바꾸며 入ます라고 썼다.",
+      "explanation": "入ります。語尾 る가 り로 바뀌는 동사다. 食べる→食べます와 나란히 적어 비교한다."
+    },
+    {
+      "prompt": "“가서”를 行いて라고 적었다.",
+      "explanation": "行って。書く→書いて의 규칙을 行く에 적용하지 않는다."
+    },
+    {
+      "prompt": "“먹고 싶어요”를 食べるたいです라고 했다.",
+      "explanation": "食べたいです。食べます에서 ます를 떼고 たい를 붙인다."
+    },
+    {
+      "prompt": "弟より兄のほうが背が高い를 ‘동생이 더 크다’고 읽었다.",
+      "explanation": "형이 더 크다. 弟より는 기준이고 兄のほうが가 더 큰 사람을 표시한다."
+    },
+    {
+      "prompt": "金曜日までに를 보고 금요일부터 접수한다고 생각했다.",
+      "explanation": "금요일까지 완료해야 한다는 뜻이다. 금요일부터라면 金曜日から다."
+    },
+    {
+      "prompt": "친구가 まだ来ていない라고 했는데 ‘벌써 왔다’고 옮겼다.",
+      "explanation": "아직 오지 않았다. まだ 뒤의 부정형을 끝까지 듣고 もう来た와 비교한다."
+    },
+    {
+      "prompt": "연락에 場所だけ変わります라고 적혔는데 시간까지 바꿨다.",
+      "explanation": "바뀌는 항목은 장소뿐이다. だけ 바로 앞의 명사를 찾고 이전 시간은 유지한다."
+    }
+  ],
+  "toeic": [
+    {
+      "prompt": "A closed box is being opened를 ‘닫힌 상자가 보인다’만으로 골랐다.",
+      "explanation": "being opened는 누군가 여는 중이라는 동작이다. 닫혀 있는 상태의 그림은 A box is closed로 설명할 수 있다."
+    },
+    {
+      "prompt": "How soon can you start?에 For two hours라고 답했다.",
+      "explanation": "In about ten minutes처럼 지금부터 시작까지의 시간을 말한다. For two hours는 작업이 지속되는 길이다."
+    },
+    {
+      "prompt": "“We planned to fax it, but I'll bring it over.”의 다음 행동을 팩스 발송으로 골랐다.",
+      "explanation": "직접 가져간다. planned는 이전 계획이고 but 뒤의 will이 새 약속이다."
+    },
+    {
+      "prompt": "“Members can enter now. All other guests, wait outside.”를 듣고 모두 입장한다고 했다.",
+      "explanation": "즉시 입장할 대상은 회원이다. other guests는 별도 지시를 받는 집단이다."
+    },
+    {
+      "prompt": "방송이 “starts fifteen minutes earlier”라고 했는데 13:00에 15분을 더했다.",
+      "explanation": "12:45다. earlier는 앞당김이므로 표의 시작 시각에서 빼고, later면 더한다."
+    },
+    {
+      "prompt": "They handled the request efficient라고 썼다.",
+      "explanation": "They handled the request efficiently. handled의 처리 방식을 설명하는 부사가 필요하다."
+    },
+    {
+      "prompt": "We have shipped it last Monday라고 썼다.",
+      "explanation": "We shipped it last Monday. 끝난 특정 과거 시점을 직접 명시하면 이 문맥에서는 단순과거가 맞다."
+    },
+    {
+      "prompt": "Despite the bus was late, we arrived on time이라고 썼다.",
+      "explanation": "Although the bus was late 또는 Despite the delay가 맞다. 접속사에는 절, 전치사에는 명사구를 붙인다."
+    },
+    {
+      "prompt": "“Our phones are offline. For example, email us.”에서 연결이 어색한 이유는?",
+      "explanation": "이메일은 고장의 사례가 아니라 대안이다. Instead, email us.가 앞 문장의 문제를 해결한다."
+    },
+    {
+      "prompt": "“Review the quote today; payment is due next week.”를 보고 오늘 송금했다.",
+      "explanation": "오늘 할 일은 견적 검토다. payment is due의 기한은 다음 주다. 각 동사 옆에 목적물과 날짜를 적는다."
+    },
+    {
+      "prompt": "“$30 per pair”로 두 사람이 입장하면 $60라고 계산했다.",
+      "explanation": "한 쌍 단가이므로 두 사람이 한 쌍이면 $30다. per person과 단가의 기준이 다르다."
+    },
+    {
+      "prompt": "원 주문 42번이 의자 4개인데 메일 “Add two to order 42”를 보고 총 2개로 고쳤다.",
+      "explanation": "총 6개다. add two는 기존 수량에 더한다. change the quantity to two라면 총 2개다."
+    }
+  ],
+  "english-talk": [
+    {
+      "prompt": "빈자리를 찾으며 “Are you taken?”이라고 물었다.",
+      "explanation": "Is this seat taken? 사람을 주어로 쓰면 연인이 있는지 묻는 말로 들릴 수 있다."
+    },
+    {
+      "prompt": "소리는 잘 들렸는데 생소한 표현이라 “Louder, please”라고만 했다.",
+      "explanation": "What do you mean by that expression? 뜻이 어려울 때에는 볼륨보다 해당 표현의 의미를 물어야 한다."
+    },
+    {
+      "prompt": "내가 펜을 잠깐 빌리고 싶은데 “Can I lend your pen?”이라고 했다.",
+      "explanation": "Could I borrow your pen? 빌려 가는 사람이 borrow, 빌려주는 사람이 lend를 쓴다."
+    },
+    {
+      "prompt": "초대에 “I'm afraid I can't”라는 답을 듣고 상대가 무서워한다고 생각했다.",
+      "explanation": "이 장면의 I'm afraid는 아쉽거나 곤란한 소식을 부드럽게 꺼내는 말이다. 시간이 안 된다고 답한 것이다."
+    },
+    {
+      "prompt": "식당에서 “I'm still waiting for my change”라고 말하면 주문 변경을 재촉하는 걸까?",
+      "explanation": "계산 직후라면 보통 거스름돈을 기다린다는 뜻이다. 바꿔 주문한 음식이면 the replacement salad처럼 구체적으로 말한다."
+    },
+    {
+      "prompt": "“Go past the museum”을 듣고 박물관 안에 들어갔다.",
+      "explanation": "박물관을 지나쳐 가라는 말이다. 안으로 들어가려면 go into the museum이라고 한다."
+    },
+    {
+      "prompt": "친구가 반려동물을 잃었다는데 “I'm so relieved”라고 답했다.",
+      "explanation": "I'm sorry to hear that. 상황이 해결되었을 때에는 relieved가 어울리지만 아직은 걱정에 공감할 차례다."
+    },
+    {
+      "prompt": "내가 시간을 잘못 알려 주고 “Sorry you got confused”라고만 했다.",
+      "explanation": "I'm sorry I gave you the wrong time. 자신이 한 행동을 구체적으로 말하면 상대 탓처럼 들리는 일을 피할 수 있다."
+    },
+    {
+      "prompt": "사진 게시를 거절하면서 “Maybe”만 말했다.",
+      "explanation": "Please keep that photo private. 분명한 경계를 표현할 때에는 무엇을 하지 말아 달라는지 알려 준다."
+    },
+    {
+      "prompt": "통화가 끊길 때 “We broke up”이라고 문자했다.",
+      "explanation": "We got cut off. 관계가 끝났다는 뜻으로 오해될 수 있는 broke up 대신 연결이 끊겼다고 말한다."
+    },
+    {
+      "prompt": "첫 공연 전 “I look forward to perform”이라고 말했다.",
+      "explanation": "I'm looking forward to performing. 여기서 to는 전치사이므로 뒤에 동사원형이 아니라 -ing가 온다."
+    },
+    {
+      "prompt": "택시를 각자 부르기로 이해했는데 친구가 “Let's share a cab”이라고 했다.",
+      "explanation": "한 택시를 같이 타자는 뜻이다. 요금까지 반씩 내려면 Let's split the fare라고 별도로 확인할 수 있다."
+    }
+  ]
+}

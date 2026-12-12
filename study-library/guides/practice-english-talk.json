@@ -1,0 +1,722 @@
+[
+  {
+    "groups": [
+      {
+        "items": [
+          {"marked": "Excuse me, is the seat by the window [taken]?", "hint": "주인 있는 자리"},
+          {"marked": "Is this table [reserved]?", "hint": "예약된 테이블"},
+          {"marked": "Is the patio [open]?", "hint": "이용 가능한 야외석"}
+        ],
+        "criteria": ["빈자리인지 묻기", "잠깐만 앉겠다고 하기"],
+        "model": "Is anyone sitting here? I only need a minute."
+      },
+      {
+        "items": [
+          {"marked": "Are you [local] or just visiting?", "hint": "이 동네 사람"},
+          {"marked": "Are you [new] around here?", "hint": "처음 온 사람"},
+          {"marked": "Are you [next] in line?", "hint": "바로 다음 차례"}
+        ],
+        "criteria": ["이곳이 처음이라고 하기", "추천 메뉴 묻기"],
+        "model": "It's my first time here. What would you recommend?"
+      },
+      {
+        "items": [
+          {"marked": "Have we [met] before, maybe at the gym?", "hint": "만난 적 있다"},
+          {"marked": "I just [moved] in upstairs.", "hint": "이사 왔다"},
+          {"marked": "I [recognize] you from class.", "hint": "알아보다"}
+        ],
+        "criteria": ["이웃에게 이름 밝히기", "같은 층에 산다고 말하기"],
+        "model": "I'm Jo. I live on your floor."
+      },
+      {
+        "items": [
+          {"marked": "[Mind] if I join you for a round?", "hint": "허락 구하기"},
+          {"marked": "[Guess] we're both early.", "hint": "가벼운 추측"},
+          {"marked": "[Funny] how we keep meeting here.", "hint": "우연에 대한 감상"}
+        ],
+        "criteria": ["공통 상황 언급하기", "공연을 본 적 있는지 묻기"],
+        "model": "Long line, huh? Have you seen this show before?"
+      }
+    ],
+    "cases": [
+      {
+        "passage": "“First time at the club?” “As a player, yeah. My sister used to drag me here to watch.” “Then you know the drill.” “Only from the stands. Where do I sign in?”",
+        "questions": [
+          {"prompt": "이번에 달라진 역할?", "answer": "선수", "alternatives": ["관람객", "심판"], "why": "As a player가 범위를 한정"},
+          {"prompt": "예전에 데려온 사람?", "answer": "자매", "alternatives": ["코치", "동료"], "why": "my sister"},
+          {"prompt": "the drill의 의미?", "answer": "진행 절차", "alternatives": ["전동 공구", "좌석 번호"], "why": "처음 온 사람에게 절차를 안다고 추측"},
+          {"prompt": "마지막에 필요한 정보?", "answer": "등록 장소", "alternatives": ["관중석 위치", "경기 결과"], "why": "sign in은 출석 등록"}
+        ]
+      },
+      {
+        "passage": "“That's a great sketch. Is that the old station?” “It was, until I messed up the roof.” “I used to work there. The roof really was crooked.” “Well, then I nailed it.”",
+        "questions": [
+          {"prompt": "말을 건 계기?", "answer": "그림", "alternatives": ["건물 수리", "구직"], "why": "great sketch로 시작"},
+          {"prompt": "그린 사람이 걱정한 부분?", "answer": "지붕", "alternatives": ["창문", "기둥"], "why": "messed up 뒤의 대상"},
+          {"prompt": "상대가 실제 모습을 아는 이유?", "answer": "근무 경험", "alternatives": ["설계 담당", "근처 학교"], "why": "used to work there"},
+          {"prompt": "마지막 말의 뜻?", "answer": "제대로 그렸네", "alternatives": ["다시 고쳐야지", "못을 박았어"], "why": "실제 지붕도 기울어 있었다는 반전"}
+        ]
+      }
+    ]
+  },
+  {
+    "groups": [
+      {
+        "items": [
+          {"marked": "Did you [say] thirty or thirteen?", "hint": "들은 수 확인"},
+          {"marked": "Could you [spell] your surname?", "hint": "철자 요청"},
+          {"marked": "Can you [repeat] the last bit?", "hint": "반복 요청"}
+        ],
+        "criteria": ["15와 50 중 되묻기", "숫자를 한 자리씩 요청하기"],
+        "model": "Fifteen or fifty? Could you say it digit by digit?"
+      },
+      {
+        "items": [
+          {"marked": "I missed the [ending].", "hint": "끝부분"},
+          {"marked": "I caught the [gist].", "hint": "요지"},
+          {"marked": "I need the exact [wording].", "hint": "정확한 문구"}
+        ],
+        "criteria": ["요지는 이해했다고 하기", "마지막 조건 되묻기"],
+        "model": "I got the gist. What was the last condition again?"
+      },
+      {
+        "items": [
+          {"marked": "Could you slow [down] a little?", "hint": "속도 낮추기"},
+          {"marked": "Can you speak [up] a bit?", "hint": "소리 키우기"},
+          {"marked": "Can we go [over] that again?", "hint": "다시 검토하기"}
+        ],
+        "criteria": ["주변이 시끄럽다고 하기", "좀 크게 말해 달라고 하기"],
+        "model": "It's loud in here. Could you speak up?"
+      },
+      {
+        "items": [
+          {"marked": "[Sorry], which platform?", "hint": "공손한 되묻기"},
+          {"marked": "[Wait], did you say tonight?", "hint": "의외의 정보 확인"},
+          {"marked": "[Right], so we take the blue line.", "hint": "이해하고 정리"}
+        ],
+        "criteria": ["역 이름만 놓쳤다고 말하기", "문자로 부탁하기"],
+        "model": "I missed the station name. Could you text it to me?"
+      }
+    ],
+    "cases": [
+      {
+        "passage": "“Your code is B, eight, D.” “B as in Boston?” “Right. And the last one's D as in Denver.” “Got it. Do I type the cities too?” “No, just three characters.”",
+        "questions": [
+          {"prompt": "첫 글자?", "answer": "B", "alternatives": ["D", "P"], "why": "Boston의 첫 글자"},
+          {"prompt": "중간 기호?", "answer": "8", "alternatives": ["18", "A"], "why": "eight"},
+          {"prompt": "도시를 언급한 이유?", "answer": "철자 구별", "alternatives": ["목적지 선택", "지점 확인"], "why": "as in은 예시"},
+          {"prompt": "입력할 내용?", "answer": "B8D", "alternatives": ["D8B", "B80"], "why": "세 글자만 입력"}
+        ]
+      },
+      {
+        "passage": "“Meet me by the pier.” “The what? A truck just went by.” “The pier, where the boats tie up.” “Oh, the wooden one behind the hotel?” “Exactly. Not the stone one.”",
+        "questions": [
+          {"prompt": "못 들은 원인?", "answer": "차량 소음", "alternatives": ["배 경적", "통신 장애"], "why": "A truck just went by"},
+          {"prompt": "설명 방식?", "answer": "용도 풀이", "alternatives": ["철자 낭독", "지도 전송"], "why": "boats tie up으로 뜻을 설명"},
+          {"prompt": "확정한 재질?", "answer": "나무", "alternatives": ["돌", "철제"], "why": "wooden one에 동의"},
+          {"prompt": "호텔 기준 위치?", "answer": "뒤쪽", "alternatives": ["앞쪽", "내부"], "why": "behind"}
+        ]
+      }
+    ]
+  },
+  {
+    "groups": [
+      {
+        "items": [
+          {"marked": "Could you [cover] my shift?", "hint": "대신 근무"},
+          {"marked": "Could you [hold] my place?", "hint": "자리 맡기"},
+          {"marked": "Could you [watch] my bag?", "hint": "짐 봐주기"}
+        ],
+        "criteria": ["5분만 시간 요청하기", "가방 부탁하기"],
+        "model": "Do you have five minutes? Could you watch my bag?"
+      },
+      {
+        "items": [
+          {"marked": "Only if it's [convenient].", "hint": "편할 때에만"},
+          {"marked": "No [rush] at all.", "hint": "재촉하지 않음"},
+          {"marked": "No [pressure] to say yes.", "hint": "수락 부담 덜기"}
+        ],
+        "criteria": ["초안 읽기 부탁하기", "급하지 않다고 하기"],
+        "model": "Would you read my draft? There's no rush."
+      },
+      {
+        "items": [
+          {"marked": "Can I [borrow] your charger?", "hint": "빌리다"},
+          {"marked": "Could you [lend] me yours?", "hint": "빌려주다"},
+          {"marked": "I'll [return] it before lunch.", "hint": "돌려주다"}
+        ],
+        "criteria": ["펜 빌리기", "수업 후 돌려준다고 하기"],
+        "model": "Can I borrow a pen? I'll give it back after class."
+      },
+      {
+        "items": [
+          {"marked": "If you're [free], come by.", "hint": "시간이 나면"},
+          {"marked": "If you're [busy], it can wait.", "hint": "바쁘면"},
+          {"marked": "If you're [unsure], ask Kim.", "hint": "확신이 없으면"}
+        ],
+        "criteria": ["퇴근길에 우편물 부탁하기", "불가능해도 괜찮다고 하기"],
+        "model": "Could you pick up my mail on your way home? It's fine if you can't."
+      }
+    ],
+    "cases": [
+      {
+        "passage": "“Would you mind switching seats? My son gets sick in the back.” “Not at all. Let me grab my coat.” “Take your time. We don't leave for another ten minutes.”",
+        "questions": [
+          {"prompt": "요청한 행동?", "answer": "자리 바꾸기", "alternatives": ["짐 옮기기", "차 세우기"], "why": "switching seats"},
+          {"prompt": "요청 이유?", "answer": "아이 멀미", "alternatives": ["추운 자리", "늦은 출발"], "why": "gets sick in the back"},
+          {"prompt": "Not at all의 태도?", "answer": "수락", "alternatives": ["거절", "보류"], "why": "mind에 부정하면 꺼리지 않음"},
+          {"prompt": "출발까지 남은 시간?", "answer": "10분", "alternatives": ["20분", "이미 출발"], "why": "another ten minutes"}
+        ]
+      },
+      {
+        "passage": "“Any chance you could look at the budget by noon?” “All of it?” “Just the travel costs. If that's tight, I can ask Leo.” “Just travel? I can do that before eleven.”",
+        "questions": [
+          {"prompt": "초기 기한?", "answer": "정오", "alternatives": ["오전 11시", "오후 1시"], "why": "by noon"},
+          {"prompt": "실제 검토 범위?", "answer": "출장비", "alternatives": ["전체 예산", "숙박비만"], "why": "Just the travel costs"},
+          {"prompt": "레오의 역할?", "answer": "대체 담당 후보", "alternatives": ["이미 맡은 담당", "최종 승인자"], "why": "시간이 빠듯할 때 요청할 사람"},
+          {"prompt": "상대가 약속한 시간?", "answer": "11시 전", "alternatives": ["정오 이후", "오후 11시"], "why": "before eleven"}
+        ]
+      }
+    ]
+  },
+  {
+    "groups": [
+      {
+        "items": [
+          {"marked": "I'd love to, [but] I'm on call.", "hint": "아쉬운 거절 연결"},
+          {"marked": "I can come [if] we finish early.", "hint": "참석 조건"},
+          {"marked": "Let's eat [before] the movie.", "hint": "시간상 앞서기"}
+        ],
+        "criteria": ["초대에 감사하기", "근무 때문에 거절하기"],
+        "model": "Thanks for asking. I'm working that night."
+      },
+      {
+        "items": [
+          {"marked": "Could I take a [rain check] on tonight's dinner?", "hint": "다음 기회 요청"},
+          {"marked": "Can I bring a [plus-one]?", "hint": "동반자 문의"},
+          {"marked": "Can I get a [ride] home?", "hint": "귀가편 요청"}
+        ],
+        "criteria": ["오늘은 어렵다고 하기", "다음 주 점심 제안하기"],
+        "model": "I can't make it today. How about lunch next week?"
+      },
+      {
+        "items": [
+          {"marked": "I'm [tied up] till six.", "hint": "바쁨"},
+          {"marked": "I'm [up for] a walk.", "hint": "할 마음 있음"},
+          {"marked": "I'm [out of] town tomorrow.", "hint": "다른 지역에 있음"}
+        ],
+        "criteria": ["저녁 여섯 시까지 바쁘다고 하기", "일곱 시에 만나자고 하기"],
+        "model": "I'm tied up until six. Shall we meet at seven?"
+      },
+      {
+        "items": [
+          {"marked": "Count me [in] for dinner.", "hint": "참석"},
+          {"marked": "I'll sit this one [out].", "hint": "이번엔 빠짐"},
+          {"marked": "Can we put it [off] a day?", "hint": "연기"}
+        ],
+        "criteria": ["저녁 식사만 수락하기", "이후 영화는 거절하기"],
+        "model": "Count me in for dinner. I'll skip the movie."
+      }
+    ],
+    "cases": [
+      {
+        "passage": "“Rooftop party tonight. You in?” “I promised I'd help Dad pack.” “Bring him.” “We're moving at dawn. Coffee after we unload?” “Deal.”",
+        "questions": [
+          {"prompt": "첫 초대 장소?", "answer": "옥상", "alternatives": ["카페", "창고"], "why": "rooftop"},
+          {"prompt": "거절의 배경?", "answer": "이사 준비", "alternatives": ["이른 출근", "가족 파티"], "why": "pack과 moving"},
+          {"prompt": "데려오라고 한 사람?", "answer": "아버지", "alternatives": ["이삿짐 직원", "친구"], "why": "him은 Dad"},
+          {"prompt": "합의한 만남?", "answer": "짐 내린 뒤 커피", "alternatives": ["새벽 파티", "포장 전 식사"], "why": "Deal은 직전 대안 수락"}
+        ]
+      },
+      {
+        "passage": "“Still on for Friday?” “I can do the concert, but not dinner. My train gets in at seven.” “Doors open at eight. I'll leave your ticket at the desk.” “Perfect.”",
+        "questions": [
+          {"prompt": "기존 약속 요일?", "answer": "금요일", "alternatives": ["토요일", "목요일"], "why": "Still on for Friday"},
+          {"prompt": "빠지는 일정?", "answer": "저녁 식사", "alternatives": ["콘서트", "열차 이동"], "why": "but not dinner"},
+          {"prompt": "도착과 입장 개시 간격?", "answer": "한 시간", "alternatives": ["두 시간", "30분"], "why": "7시와 8시"},
+          {"prompt": "표를 찾을 곳?", "answer": "안내 데스크", "alternatives": ["역 창구", "식당"], "why": "leave your ticket at the desk"}
+        ]
+      }
+    ]
+  },
+  {
+    "groups": [
+      {
+        "items": [
+          {"marked": "I asked for [decaf].", "hint": "디카페인"},
+          {"marked": "Could I get [oat milk]?", "hint": "귀리 우유"},
+          {"marked": "I wanted [extra ice].", "hint": "얼음 추가"}
+        ],
+        "criteria": ["카페인 없는 걸 주문했다고 말하기", "다시 만들어 달라고 하기"],
+        "model": "I ordered decaf. Could you remake this?"
+      },
+      {
+        "items": [
+          {"marked": "There's a [charge] for soup.", "hint": "청구 항목"},
+          {"marked": "I still need a [receipt].", "hint": "영수증"},
+          {"marked": "I didn't get my [change].", "hint": "거스름돈"}
+        ],
+        "criteria": ["영수증 보여 주기", "이중 결제 지적하기"],
+        "model": "Here's my receipt. I was charged twice."
+      },
+      {
+        "items": [
+          {"marked": "Could you leave [out] the onions?", "hint": "빼기"},
+          {"marked": "Could you heat it [up]?", "hint": "데우기"},
+          {"marked": "Could you cut it [in] half?", "hint": "반으로 자르기"}
+        ],
+        "criteria": ["소스를 따로 요청하기", "양파도 빼 달라고 하기"],
+        "model": "Sauce on the side, please. Could you leave out the onions too?"
+      },
+      {
+        "items": [
+          {"marked": "Is this [mine] or hers?", "hint": "내 것"},
+          {"marked": "I think that's [yours], Ben.", "hint": "네 것"},
+          {"marked": "The last two are [ours].", "hint": "우리 것"}
+        ],
+        "criteria": ["다른 테이블 음식 같다고 말하기", "주문 번호 밝히기"],
+        "model": "I think that's for another table. We're order twelve."
+      }
+    ],
+    "cases": [
+      {
+        "passage": "“Two fish tacos for Sam.” “I'm Sam, but I ordered three.” “The third one's coming. You wanted that one without sauce, right?” “Right. Can I get a box for it?”",
+        "questions": [
+          {"prompt": "지금 나온 수량?", "answer": "2개", "alternatives": ["3개", "1개"], "why": "Two fish tacos"},
+          {"prompt": "원래 수량?", "answer": "3개", "alternatives": ["2개", "4개"], "why": "I ordered three"},
+          {"prompt": "늦는 음식의 조건?", "answer": "소스 제외", "alternatives": ["생선 제외", "소스 추가"], "why": "without sauce"},
+          {"prompt": "마지막 요청?", "answer": "포장 용기", "alternatives": ["추가 주문", "환불"], "why": "a box for it"}
+        ]
+      },
+      {
+        "passage": "“There's a cake on our bill. We only had tea.” “Sorry, that's table nine's. I'll take it off.” “Could we split what's left?” “Sure. Two cards?” “One card and cash.”",
+        "questions": [
+          {"prompt": "잘못 청구된 것?", "answer": "케이크", "alternatives": ["차", "커피"], "why": "cake on our bill"},
+          {"prompt": "실제 주문 테이블?", "answer": "9번", "alternatives": ["2번", "1번"], "why": "table nine's"},
+          {"prompt": "직원이 할 일?", "answer": "청구 항목 삭제", "alternatives": ["케이크 제공", "차 교환"], "why": "take it off는 계산에서 빼기"},
+          {"prompt": "결제 조합?", "answer": "카드와 현금", "alternatives": ["카드 두 장", "현금만"], "why": "마지막 발화로 정정"}
+        ]
+      }
+    ]
+  },
+  {
+    "groups": [
+      {
+        "items": [
+          {"marked": "We missed the [turn].", "hint": "꺾을 지점"},
+          {"marked": "We're on the wrong [side].", "hint": "반대쪽"},
+          {"marked": "We passed the same [sign] twice.", "hint": "표지판"}
+        ],
+        "criteria": ["길을 잘못 들었다고 하기", "되돌아가자고 하기"],
+        "model": "We took a wrong turn. Let's go back."
+      },
+      {
+        "items": [
+          {"marked": "Walk [past] the fountain.", "hint": "지나서"},
+          {"marked": "Go [through] the gate.", "hint": "통과해서"},
+          {"marked": "Head [toward] the tower.", "hint": "향해서"}
+        ],
+        "criteria": ["터널 통과 안내하기", "출구에서 좌회전 말하기"],
+        "model": "Go through the tunnel. Turn left at the exit."
+      },
+      {
+        "items": [
+          {"marked": "We're [lost] again.", "hint": "길을 잃은"},
+          {"marked": "The road is [closed].", "hint": "폐쇄된"},
+          {"marked": "My map is [outdated].", "hint": "오래된 정보"}
+        ],
+        "criteria": ["길이 막혔다고 말하기", "우회로 묻기"],
+        "model": "The road's closed. Is there a way around?"
+      },
+      {
+        "items": [
+          {"marked": "Let's [retrace] our steps.", "hint": "온 길 되짚기"},
+          {"marked": "Let's [follow] the crowd.", "hint": "따라가기"},
+          {"marked": "Let's [ask] a local.", "hint": "물어보기"}
+        ],
+        "criteria": ["현지인에게 말 걸기", "도보 거리인지 묻기"],
+        "model": "Excuse me. Is the museum within walking distance?"
+      }
+    ],
+    "cases": [
+      {
+        "passage": "“That's the same mural.” “Maybe they painted two.” “With my bike chained to both?” “Okay, we're going in circles. You lead.”",
+        "questions": [
+          {"prompt": "처음 알아본 표식?", "answer": "벽화", "alternatives": ["자전거점", "다리"], "why": "mural"},
+          {"prompt": "두 번째 화자의 첫 추측?", "answer": "벽화가 두 개", "alternatives": ["자전거가 두 대", "길이 막힘"], "why": "painted two"},
+          {"prompt": "반박에 쓴 단서?", "answer": "묶어 둔 자전거", "alternatives": ["지도 방향", "페인트 색"], "why": "my bike chained to both라는 반문"},
+          {"prompt": "마지막에 맡긴 역할?", "answer": "길 안내", "alternatives": ["자전거 수리", "그림 촬영"], "why": "You lead"}
+        ]
+      },
+      {
+        "passage": "“The app says cross the bridge.” “It's gone. See that little boat? It runs every fifteen minutes.” “We just missed it.” “Then we've got time for coffee, but let's stay by the dock.”",
+        "questions": [
+          {"prompt": "앱이 권한 경로?", "answer": "다리", "alternatives": ["선착장", "카페"], "why": "초기 안내"},
+          {"prompt": "실제 대안?", "answer": "배", "alternatives": ["버스", "터널"], "why": "little boat"},
+          {"prompt": "운항 간격?", "answer": "15분", "alternatives": ["50분", "5분"], "why": "every fifteen minutes"},
+          {"prompt": "머물기로 한 곳?", "answer": "선착장 근처", "alternatives": ["다리 건너편", "숙소"], "why": "stay by the dock"}
+        ]
+      }
+    ]
+  },
+  {
+    "groups": [
+      {
+        "items": [
+          {"marked": "You got the part? That's [huge]!", "hint": "큰 성과"},
+          {"marked": "You lost the file? That's [rough].", "hint": "힘든 상황"},
+          {"marked": "You found the dog? What a [relief].", "hint": "안도감"}
+        ],
+        "criteria": ["친구의 합격에 놀라기", "축하 한마디 붙이기"],
+        "model": "No way, you got in? Congratulations!"
+      },
+      {
+        "items": [
+          {"marked": "You must be [exhausted] after that trip.", "hint": "지침"},
+          {"marked": "You must be [proud] of your team.", "hint": "자랑스러움"},
+          {"marked": "You must be [worried] about the delay.", "hint": "걱정됨"}
+        ],
+        "criteria": ["야근한 친구 마음 헤아리기", "식사 제안하기"],
+        "model": "You must be exhausted. Want me to bring dinner?"
+      },
+      {
+        "items": [
+          {"marked": "I'm [here] if you need me.", "hint": "곁에 있음"},
+          {"marked": "I'm all [ears].", "hint": "기꺼이 듣기"},
+          {"marked": "I'm on your [side].", "hint": "네 편"}
+        ],
+        "criteria": ["조언과 경청 중 물어보기", "선택권 주기"],
+        "model": "Do you want advice or just someone to listen? It's up to you."
+      },
+      {
+        "items": [
+          {"marked": "That caught me [off guard].", "hint": "예상 밖"},
+          {"marked": "It took my [breath] away.", "hint": "숨이 멎을 듯한 감탄"},
+          {"marked": "It made my [day].", "hint": "하루가 기분 좋아짐"}
+        ],
+        "criteria": ["뜻밖의 선물에 놀라기", "기분이 좋아졌다고 하기"],
+        "model": "I wasn't expecting this. You made my day."
+      }
+    ],
+    "cases": [
+      {
+        "passage": "“I got the job.” “Why the long face?” “It's in another city. My kid just made friends here.” “Oh. Want to talk it through before you decide?”",
+        "questions": [
+          {"prompt": "이미 생긴 일?", "answer": "채용 제안", "alternatives": ["이사 완료", "전학 완료"], "why": "got the job"},
+          {"prompt": "long face의 의미?", "answer": "풀이 죽은 표정", "alternatives": ["피곤한 눈", "기쁜 얼굴"], "why": "좋은 소식과 대비"},
+          {"prompt": "망설이는 이유?", "answer": "아이의 교우 관계", "alternatives": ["낮은 급여", "긴 출장"], "why": "kid just made friends"},
+          {"prompt": "상대의 제안?", "answer": "함께 고민하기", "alternatives": ["즉시 수락하기", "아이 설득하기"], "why": "talk it through"}
+        ]
+      },
+      {
+        "passage": "“They cut my scene.” “After six nights in the rain?” “Yep. I don't need a pep talk.” “Okay. I'll put the kettle on. We can just sit.”",
+        "questions": [
+          {"prompt": "속상한 일?", "answer": "출연 장면 삭제", "alternatives": ["촬영 취소", "대사 추가"], "why": "cut my scene"},
+          {"prompt": "촬영 조건?", "answer": "비 오는 밤", "alternatives": ["더운 낮", "눈 내린 아침"], "why": "nights in the rain"},
+          {"prompt": "원치 않는 반응?", "answer": "격려 연설", "alternatives": ["조용한 동행", "차 대접"], "why": "don't need a pep talk"},
+          {"prompt": "상대의 배려?", "answer": "말없이 함께 있기", "alternatives": ["추가 촬영 잡기", "감독 부르기"], "why": "just sit"}
+        ]
+      }
+    ]
+  },
+  {
+    "groups": [
+      {
+        "items": [
+          {"marked": "I [assumed] you knew.", "hint": "지레짐작했다"},
+          {"marked": "I [misread] the date.", "hint": "잘못 읽었다"},
+          {"marked": "I [forgot] to reply.", "hint": "잊었다"}
+        ],
+        "criteria": ["날짜를 착각했다고 하기", "사과하기"],
+        "model": "I got the dates mixed up. I'm sorry."
+      },
+      {
+        "items": [
+          {"marked": "Sorry, I didn't mean to [interrupt] your call.", "hint": "말 끊기"},
+          {"marked": "I didn't mean to [offend] you.", "hint": "기분 상하게 하기"},
+          {"marked": "I didn't mean to [worry] anyone.", "hint": "걱정시키기"}
+        ],
+        "criteria": ["말을 끊은 점 인정하기", "계속 말해 달라고 하기"],
+        "model": "Sorry I cut you off. Please go on."
+      },
+      {
+        "items": [
+          {"marked": "I missed the deadline. That's [on me].", "hint": "내 책임"},
+          {"marked": "That's [behind us].", "hint": "이미 지나간 일"},
+          {"marked": "That's [not what I meant].", "hint": "의도 정정"}
+        ],
+        "criteria": ["실수 책임 인정하기", "직접 고치겠다고 하기"],
+        "model": "That's on me. I'll fix it myself."
+      },
+      {
+        "items": [
+          {"marked": "I'll [make it up] to you.", "hint": "보상하다"},
+          {"marked": "Let me [clear this up] first.", "hint": "오해 풀다"},
+          {"marked": "Let's [start over] after lunch.", "hint": "처음부터 다시"}
+        ],
+        "criteria": ["어제 발언 해명하기", "다시 시작하자고 하기"],
+        "model": "I meant the plan, not you. Can we start over?"
+      }
+    ],
+    "cases": [
+      {
+        "passage": "“I thought you said cancel the room.” “I said cancel the lunch. We still need the room.” “My mistake. I'll call them back.” “Ask for the same floor if it's gone.”",
+        "questions": [
+          {"prompt": "처음 취소한 대상?", "answer": "방", "alternatives": ["점심", "교통편"], "why": "cancel the room으로 이해"},
+          {"prompt": "원래 지시?", "answer": "점심 취소", "alternatives": ["층 변경", "모임 취소"], "why": "I said 뒤에서 정정"},
+          {"prompt": "다음 행동?", "answer": "다시 전화", "alternatives": ["직접 방문", "식사 예약"], "why": "call them back"},
+          {"prompt": "기존 방이 없으면 유지할 조건?", "answer": "층", "alternatives": ["객실 번호", "식사 메뉴"], "why": "same floor"}
+        ]
+      },
+      {
+        "passage": "“You told Nina?” “I thought she'd heard. She sent me flowers.” “For your birthday. The show's still a secret.” “Oh no. I'll ask her to keep it quiet.”",
+        "questions": [
+          {"prompt": "정보를 들은 사람?", "answer": "니나", "alternatives": ["공연 관객", "꽃집 직원"], "why": "You told Nina"},
+          {"prompt": "안다고 추정한 근거?", "answer": "꽃 선물", "alternatives": ["생일 카드", "공연 표"], "why": "sent me flowers"},
+          {"prompt": "꽃의 실제 이유?", "answer": "생일", "alternatives": ["공연 축하", "사과"], "why": "For your birthday"},
+          {"prompt": "수습 방법?", "answer": "비밀 유지 요청", "alternatives": ["표 취소", "꽃 반송"], "why": "keep it quiet"}
+        ]
+      }
+    ]
+  },
+  {
+    "groups": [
+      {
+        "items": [
+          {"marked": "I'd [rather] stay out of it.", "hint": "차라리 피하고 싶음"},
+          {"marked": "After that argument, I [need] some space.", "hint": "필요함"},
+          {"marked": "I [prefer] email to calls.", "hint": "더 선호함"}
+        ],
+        "criteria": ["당장은 혼자 있고 싶다고 하기", "저녁에 연락 약속하기"],
+        "model": "I need some time alone. I'll call tonight."
+      },
+      {
+        "items": [
+          {"marked": "I'm fine [with] a quick chat.", "hint": "괜찮다고 수용"},
+          {"marked": "I'm [against] sharing names.", "hint": "반대"},
+          {"marked": "I'm [for] giving it another try.", "hint": "찬성"}
+        ],
+        "criteria": ["목표에 동의하기", "방식에는 반대하기"],
+        "model": "I'm with you on the goal. I disagree with the approach."
+      },
+      {
+        "items": [
+          {"marked": "Please [ask] before you take it.", "hint": "먼저 묻기"},
+          {"marked": "Please [stop] bringing it up.", "hint": "그만하기"},
+          {"marked": "Please [keep] this between us.", "hint": "둘만의 비밀로 두기"}
+        ],
+        "criteria": ["물건 사용 전 허락 요청하기", "급할 때도 해당함을 밝히기"],
+        "model": "Please ask before using my laptop, even when you're in a rush."
+      },
+      {
+        "items": [
+          {"marked": "We can [compromise] on the date.", "hint": "절충하다"},
+          {"marked": "We can [postpone] the vote.", "hint": "연기하다"},
+          {"marked": "We can [disagree] and still be friends.", "hint": "의견이 다르다"}
+        ],
+        "criteria": ["서로 다른 의견 인정하기", "내일 다시 이야기 제안하기"],
+        "model": "We see it differently. Let's talk again tomorrow."
+      }
+    ],
+    "cases": [
+      {
+        "passage": "“Can I quote you?” “On the budget, sure. Leave my family out of it.” “Even the bit about your brother?” “Especially that.”",
+        "questions": [
+          {"prompt": "허락한 주제?", "answer": "예산", "alternatives": ["가족", "형제"], "why": "On the budget, sure"},
+          {"prompt": "요청한 제한?", "answer": "가족 제외", "alternatives": ["금액 제외", "익명 보도"], "why": "Leave my family out"},
+          {"prompt": "마지막 that의 지시 대상?", "answer": "형제 이야기", "alternatives": ["예산 규모", "인터뷰 장소"], "why": "직전 질문의 bit"},
+          {"prompt": "Especially의 효과?", "answer": "제한 강조", "alternatives": ["예외 인정", "판단 유보"], "why": "그 대목은 특히 빼 달라는 의미"}
+        ]
+      },
+      {
+        "passage": "“I can help Saturday morning.” “Great, I'll book the truck for two.” “Two in the afternoon? I need to be gone by noon.” “Nine it is, then. I'll get someone else for the second trip.”",
+        "questions": [
+          {"prompt": "돕기로 한 시간대?", "answer": "토요일 오전", "alternatives": ["토요일 오후", "일요일 오전"], "why": "Saturday morning"},
+          {"prompt": "첫 계획이 안 맞는 이유?", "answer": "정오까지 떠나야 함", "alternatives": ["트럭 크기 부족", "운전 불가"], "why": "gone by noon"},
+          {"prompt": "확정된 예약 시각?", "answer": "9시", "alternatives": ["2시", "12시"], "why": "Nine it is"},
+          {"prompt": "두 번째 운반 계획?", "answer": "다른 사람 섭외", "alternatives": ["혼자 운반", "일정 취소"], "why": "someone else"}
+        ]
+      }
+    ]
+  },
+  {
+    "groups": [
+      {
+        "items": [
+          {"marked": "You're [breaking up] again.", "hint": "소리가 끊김"},
+          {"marked": "You're [on mute], Dan.", "hint": "음소거 상태"},
+          {"marked": "You're [on speaker], by the way.", "hint": "스피커폰 상태"}
+        ],
+        "criteria": ["끊겨서 못 들었다고 하기", "마지막 문장 반복 요청하기"],
+        "model": "You're breaking up. Could you repeat that last sentence?"
+      },
+      {
+        "items": [
+          {"marked": "My phone [died] on the train.", "hint": "전원 꺼짐"},
+          {"marked": "The call [dropped] twice.", "hint": "통화 끊김"},
+          {"marked": "Your message [arrived] late.", "hint": "늦게 도착"}
+        ],
+        "criteria": ["배터리가 다 됐다고 하기", "이제 충전했다고 하기"],
+        "model": "My battery ran out. I've charged my phone now."
+      },
+      {
+        "items": [
+          {"marked": "Can you call me [back]?", "hint": "회신 전화"},
+          {"marked": "Can you put me [through] to Sam?", "hint": "통화 연결"},
+          {"marked": "Can you hang [on] a second?", "hint": "잠시 대기"}
+        ],
+        "criteria": ["상대에게 잠시 기다려 달라고 하기", "조용한 곳으로 이동한다고 하기"],
+        "model": "Hang on a second. I'll find somewhere quiet."
+      },
+      {
+        "items": [
+          {"marked": "Did you get my [voicemail]?", "hint": "음성 메시지"},
+          {"marked": "I sent a [screenshot].", "hint": "화면 캡처"},
+          {"marked": "Can you share your [location]?", "hint": "위치 정보"}
+        ],
+        "criteria": ["주소 문자 요청하기", "지도 링크도 부탁하기"],
+        "model": "Could you text me the address and send a map link too?"
+      }
+    ],
+    "cases": [
+      {
+        "passage": "“Hey, you're on speaker. Mom's in the car.” “Then don't say the price out loud. Did you get the ring?” “Yes. I'll text you the number when we park.”",
+        "questions": [
+          {"prompt": "함께 듣는 사람?", "answer": "어머니", "alternatives": ["판매원", "운전자 친구"], "why": "Mom's in the car"},
+          {"prompt": "소리 내 말하지 말 것?", "answer": "가격", "alternatives": ["이름", "장소"], "why": "the price"},
+          {"prompt": "이미 구한 물건?", "answer": "반지", "alternatives": ["차량", "전화기"], "why": "Did you get the ring에 Yes"},
+          {"prompt": "문자 보낼 시점?", "answer": "주차 후", "alternatives": ["주행 중", "구매 전"], "why": "when we park"}
+        ]
+      },
+      {
+        "passage": "“Your text just says ‘Don't’.” “The rest didn't send. Don't forget your keys.” “Too late. I'm outside.” “Stay there. The neighbor's got a spare.”",
+        "questions": [
+          {"prompt": "처음 받은 내용?", "answer": "한 단어", "alternatives": ["전체 문장", "빈 화면"], "why": "just says Don't"},
+          {"prompt": "원래 당부?", "answer": "열쇠 챙기기", "alternatives": ["절대 외출 금지", "문 잠그지 않기"], "why": "Don't forget"},
+          {"prompt": "현재 난감한 사람의 위치?", "answer": "집 밖", "alternatives": ["침실", "이웃집 안"], "why": "I'm outside"},
+          {"prompt": "해결에 도움 될 사람?", "answer": "이웃", "alternatives": ["배달원", "집주인"], "why": "has a spare는 여분 열쇠 보유"}
+        ]
+      }
+    ]
+  },
+  {
+    "groups": [
+      {
+        "items": [
+          {"marked": "I can't [wait] to see it.", "hint": "기대하다"},
+          {"marked": "I can't [sleep] before a game.", "hint": "잠을 못 자다"},
+          {"marked": "I can't [focus] with all this noise.", "hint": "집중 못 하다"}
+        ],
+        "criteria": ["첫 공연이 기대된다고 하기", "조금 떨린다고 덧붙이기"],
+        "model": "I can't wait for my first show. I'm a little nervous too."
+      },
+      {
+        "items": [
+          {"marked": "I've got [butterflies] in my stomach.", "hint": "긴장으로 울렁임"},
+          {"marked": "I've got [goosebumps] on my arms.", "hint": "소름"},
+          {"marked": "I've got [second thoughts] about going.", "hint": "다시 망설임"}
+        ],
+        "criteria": ["무대 직전 긴장 표현하기", "깊게 숨 쉬자고 하기"],
+        "model": "I've got butterflies. Let's take a deep breath."
+      },
+      {
+        "items": [
+          {"marked": "Let's [rehearse] the ending.", "hint": "연습하다"},
+          {"marked": "Let's [skip] the intro.", "hint": "건너뛰다"},
+          {"marked": "Let's [shorten] the speech.", "hint": "줄이다"}
+        ],
+        "criteria": ["인사말 같이 연습 제안하기", "한 번만 하자고 하기"],
+        "model": "Can we practice the greeting together just once?"
+      },
+      {
+        "items": [
+          {"marked": "One step at a [time].", "hint": "한 번에 하나씩"},
+          {"marked": "Take a breath, Jo. You've got [this].", "hint": "해낼 수 있다"},
+          {"marked": "Keep your [cool].", "hint": "침착을 유지하다"}
+        ],
+        "criteria": ["친구를 격려하기", "첫 단계 제시하기"],
+        "model": "You've got this. Start with your name."
+      }
+    ],
+    "cases": [
+      {
+        "passage": "“What if I forget my lines?” “Look at me in the front row. I'll have the script.” “You promised you wouldn't mouth every word.” “Only if you give me the signal.”",
+        "questions": [
+          {"prompt": "걱정거리?", "answer": "대사를 잊음", "alternatives": ["관객이 없음", "지각함"], "why": "forget my lines"},
+          {"prompt": "도와줄 사람 위치?", "answer": "맨 앞줄", "alternatives": ["무대 뒤", "마지막 줄"], "why": "front row"},
+          {"prompt": "준비한 자료?", "answer": "대본", "alternatives": ["포스터", "좌석표"], "why": "script"},
+          {"prompt": "도움이 시작될 조건?", "answer": "신호를 보냄", "alternatives": ["막이 오름", "모든 대사 시작"], "why": "Only if"}
+        ]
+      },
+      {
+        "passage": "“Tomorrow we open.” “We've sold six tickets.” “Six more than last year.” “We didn't have a theater last year.” “Exactly. Look how far we've come.”",
+        "questions": [
+          {"prompt": "공연 시작일?", "answer": "내일", "alternatives": ["오늘", "어제"], "why": "Tomorrow we open"},
+          {"prompt": "판매 수량?", "answer": "6장", "alternatives": ["12장", "0장"], "why": "sold six"},
+          {"prompt": "작년 상황?", "answer": "극장이 없었음", "alternatives": ["매진이었음", "극장이 두 곳"], "why": "didn't have a theater"},
+          {"prompt": "마지막 말의 의도?", "answer": "발전을 보며 격려", "alternatives": ["이동 거리 확인", "환불 권유"], "why": "how far는 발전 정도"}
+        ]
+      }
+    ]
+  },
+  {
+    "groups": [
+      {
+        "items": [
+          {"marked": "Here's the [deal].", "hint": "조건 제시"},
+          {"marked": "Here's the [catch].", "hint": "숨은 제약"},
+          {"marked": "Here's the [plan].", "hint": "진행 계획"}
+        ],
+        "criteria": ["제안을 꺼내기", "상대가 맡을 역할 정하기"],
+        "model": "Here's the deal. I'll cook if you clean."
+      },
+      {
+        "items": [
+          {"marked": "Are we [still] on for tonight?", "hint": "여전히 유효한지"},
+          {"marked": "Are we [almost] there?", "hint": "거의 다 왔는지"},
+          {"marked": "Are we [really] doing this?", "hint": "정말 할지"}
+        ],
+        "criteria": ["오늘 약속 재확인하기", "만날 장소 다시 묻기"],
+        "model": "Are we still on for today? Where are we meeting again?"
+      },
+      {
+        "items": [
+          {"marked": "I'll [handle] the tickets.", "hint": "맡다"},
+          {"marked": "I'll [split] the bill with you.", "hint": "나누다"},
+          {"marked": "I'll [save] you a seat.", "hint": "자리 확보하다"}
+        ],
+        "criteria": ["표 담당 자청하기", "상대에게 간식 부탁하기"],
+        "model": "I'll get the tickets. Could you grab snacks?"
+      },
+      {
+        "items": [
+          {"marked": "[Deal]. See you at noon.", "hint": "합의"},
+          {"marked": "[Actually], can we make it one?", "hint": "말을 꺼내 정정"},
+          {"marked": "[Otherwise], let's stay home.", "hint": "그렇지 않으면"}
+        ],
+        "criteria": ["한 시로 변경 제안하기", "안 되면 원래대로 하자고 하기"],
+        "model": "Could we meet at one? If not, let's stick to noon."
+      }
+    ],
+    "cases": [
+      {
+        "passage": "“Last train's gone.” “We could walk.” “In those shoes?” “Fair point. I'll find a cab if you call the hotel.” “Already done. They'll keep the room.”",
+        "questions": [
+          {"prompt": "처음 문제가 된 일?", "answer": "막차 놓침", "alternatives": ["예약 취소", "신발 분실"], "why": "Last train's gone"},
+          {"prompt": "도보에 대한 반론?", "answer": "신발", "alternatives": ["거리", "날씨"], "why": "In those shoes라는 반문"},
+          {"prompt": "새 이동 계획?", "answer": "택시", "alternatives": ["다음 열차", "호텔 차량"], "why": "find a cab"},
+          {"prompt": "이미 처리한 일?", "answer": "숙소 연락", "alternatives": ["택시 결제", "신발 교체"], "why": "They'll keep the room이 단서"}
+        ]
+      },
+      {
+        "passage": "“Is that my old guitar?” “Happy birthday. I fixed the neck.” “I thought you sold it.” “I sold the case. Now play something.” “Only if you sing.”",
+        "questions": [
+          {"prompt": "돌아온 물건?", "answer": "기타", "alternatives": ["케이스", "악보"], "why": "old guitar"},
+          {"prompt": "수리한 부분?", "answer": "넥", "alternatives": ["줄", "몸통"], "why": "fixed the neck"},
+          {"prompt": "실제 판 것?", "answer": "케이스", "alternatives": ["기타", "둘 다"], "why": "sold the case"},
+          {"prompt": "연주 수락 조건?", "answer": "상대가 노래함", "alternatives": ["새 악기 구입", "수리비 지급"], "why": "Only if you sing"}
+        ]
+      }
+    ]
+  }
+]
