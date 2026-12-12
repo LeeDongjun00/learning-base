@@ -1,3 +1,11 @@
+// Keep the installed desktop host alive while this window is using the library.
+if (location.origin === 'http://127.0.0.1:43871') {
+  let connection = new EventSource('/desktop-session');
+  window.addEventListener('pagehide', () => connection.close());
+  window.addEventListener('pageshow', event => {
+    if (event.persisted) connection = new EventSource('/desktop-session');
+  });
+}
 const selected = new URLSearchParams(location.search).get('book');
 const books = new Map([...document.querySelectorAll('.book')].map(link =>
   [new URL(link.href).searchParams.get('book'), link]
