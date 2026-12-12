@@ -3,24 +3,33 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f5f8fc">
-  <title>개인 공부 서재</title>
+  <meta name="theme-color" content="#f8f7f2">
+  <script src="./theme.js"></script>
+  <title>나의 기출 서재 · 러닝베이스</title>
   <link rel="stylesheet" href="./library.css">
   <script src="./library.js" defer></script>
 </head>
 <body>
   <header class="masthead">
     <span class="library-icon" aria-hidden="true"><i></i><i></i><i></i></span>
-    <div><h1>나의 기출 서재</h1><p>개인 공부 CBT</p></div>
+    <span class="brand">러닝베이스</span>
+    <span class="collection-size" id="collection-size"></span>
+    <label class="theme-picker">테마 <select id="global-theme" aria-label="전체 테마"><option value="system">시스템 설정</option><option value="light">라이트</option><option value="dark">다크</option></select></label>
   </header>
   <main id="library">
-    <div class="hero">
-      <p>오늘은 어떤 <br><em>과목을 풀까요?</em></p>
+    <header class="hero">
+      <div class="hero-content">
+        <h1>나의 기출 서재</h1>
+        <div class="hero-links">
+          <a class="hero-action" id="book-shortcut" href="#civil-heading">책 고르기 <span aria-hidden="true">↓</span></a>
+          <a class="guide-jump" href="#japanese-heading">어학 서가 ↓</a>
+        </div>
+      </div>
       <div class="character" aria-hidden="true"></div>
-    </div>
+    </header>
     <nav class="shelves" aria-label="과목 선택">
       <section aria-labelledby="civil-heading">
-        <h2 id="civil-heading">9급 공무원</h2>
+        <h2 id="civil-heading" tabindex="-1">9급 공무원</h2>
         <div class="shelf">
           <a class="book computer" href="?book=computer">
             <img src="./books/computer/app-icon-sky.png" alt=""><strong>컴퓨터일반</strong>
@@ -56,6 +65,36 @@
           </a>
         </section>
       </div>
+      <section class="guide-section" aria-labelledby="japanese-heading">
+        <h2 id="japanese-heading" tabindex="-1">일본어 학습</h2>
+        <div class="shelf">
+          <a class="book japanese" data-guide href="?book=japanese">
+            <span class="guide-symbol" aria-hidden="true">あ</span><strong>일본어 입문</strong>
+            <span class="cover-art" aria-hidden="true">あ</span><small>가나 · 일상과 애니 회화</small>
+          </a>
+          <a class="book travel-ja" data-guide href="?book=travel-ja">
+            <span class="guide-symbol" aria-hidden="true">旅</span><strong>일본 여행 회화</strong>
+            <span class="cover-art" aria-hidden="true">旅</span><small>길 찾기 · 주문 · 숙소</small>
+          </a>
+          <a class="book jlpt-n5" data-guide href="?book=jlpt-n5">
+            <span class="guide-symbol" aria-hidden="true">五</span><strong>JLPT N5 기초</strong>
+            <span class="cover-art" aria-hidden="true">五</span><small>문자 · 문법 · 독해</small>
+          </a>
+        </div>
+      </section>
+      <section class="guide-section" aria-labelledby="english-heading">
+        <h2 id="english-heading" tabindex="-1">영어 학습</h2>
+        <div class="shelf">
+          <a class="book toeic" data-guide href="?book=toeic">
+            <span class="guide-symbol" aria-hidden="true">LR</span><strong>토익 학습</strong>
+            <span class="cover-art" aria-hidden="true">LR</span><small>듣기 · 문법 · 독해</small>
+          </a>
+          <a class="book english-talk" data-guide href="?book=english-talk">
+            <span class="guide-symbol" aria-hidden="true">Hi</span><strong>영어 회화</strong>
+            <span class="cover-art" aria-hidden="true">Hi</span><small>영화·드라마식 일상 대화</small>
+          </a>
+        </div>
+      </section>
     </nav>
   </main>
   <section id="reader" hidden>

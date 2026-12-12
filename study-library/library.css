@@ -1,145 +1,130 @@
 :root {
   color-scheme: light;
   font-family: system-ui, "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
-  background: #f5f8fc;
-  color: #132641;
+  --ink: #193731;
+  --muted: #53695e;
+  --paper: #f8f7f2;
+  --line: #d8dfd5;
+  background: var(--paper);
+  color: var(--ink);
 }
 * { box-sizing: border-box; }
-body, h1, h2, p { margin: 0; }
+body, h1, h2 { margin: 0; }
 [hidden] { display: none !important; }
-.masthead, #library { width: min(100%, 760px); margin-inline: auto; padding-inline: clamp(16px, 4vw, 32px); }
-.masthead { display: flex; gap: 11px; align-items: center; padding-block: 22px 16px; }
-.masthead h1 { font-size: 22px; line-height: 1.25; font-weight: 800; letter-spacing: -.065em; }
-.masthead p, .book small { color: #516780; font-size: 13px; line-height: 1.5; }
-.library-icon, .code-icon { display: flex; align-items: center; justify-content: center; border-radius: 13px; }
-.library-icon { width: 44px; height: 44px; gap: 2px; background: #2066d9; color: #fff; }
-.library-icon i { border: 1.6px solid currentColor; border-radius: 2px; width: 5px; height: 19px; }
-.library-icon i:nth-child(2) { height: 16px; align-self: center; margin-top: 3px; }
-.library-icon i:last-child { transform: rotate(-12deg); }
-#library { padding-bottom: 28px; }
-.hero {
-  isolation: isolate; position: relative; overflow: hidden; display: flex; align-items: center;
-  min-height: clamp(150px, 36vw, 184px); padding: 20px clamp(18px, 4vw, 32px); border-radius: 20px;
-  border: 1px solid #e5e1d6; background: linear-gradient(125deg, #e9f5ff, #fcf8ef 55%);
-}
-.hero p { position: relative; z-index: 1; font-size: clamp(22px, 5.6vw, 33px); line-height: 1.3; font-weight: 800; letter-spacing: -.065em; }
-.hero em { color: #195dc6; font-style: normal; }
-.character {
-  position: absolute; inset: 0 0 0 auto; height: 100%; aspect-ratio: .99; max-width: 49%;
-  background: url("./books/computer/home-hero-approved.png") 97% 53% / auto 126% no-repeat;
-  mask-image: linear-gradient(to right, transparent, black 16%);
-}
-h2 { font-size: 19px; line-height: 1.4; font-weight: 800; letter-spacing: -.05em; margin: 24px 0 10px; }
+a { color: inherit; text-decoration: none; }
+a:focus-visible, h2:focus-visible { outline: 3px solid #166f72; outline-offset: 3px; }
+.masthead, #library { width: min(100%, 1440px); padding-inline: clamp(16px, 4vw, 64px); margin: auto; }
+.masthead { min-height: 60px; display: flex; gap: 9px; align-items: center; border-bottom: 1px solid var(--line); }
+.brand { font-size: 18px; font-weight: 800; letter-spacing: -.06em; }
+.collection-size { margin-left: auto; color: var(--muted); font-size: 13px; font-weight: 600; }
+.library-icon { width: 32px; height: 32px; border-radius: 9px; background: var(--ink); color: #faf0ce; display: flex; align-items: center; justify-content: center; gap: 2px; }
+.library-icon i { width: 4px; height: 16px; border: 1.4px solid; border-radius: 1px; }
+.library-icon i:nth-child(2) { height: 13px; transform: translateY(1px); }
+.library-icon i:last-child { transform: rotate(-13deg); }
+#library { padding-block: 16px 24px; }
+.hero { isolation: isolate; position: relative; overflow: hidden; border-radius: 16px; background: linear-gradient(115deg, #e7ede0, #f5f0e5 62%); border: 1px solid #dce1d1; }
+.hero-content { position: relative; z-index: 1; min-height: 146px; display: flex; flex-direction: column; justify-content: center; align-items: start; padding: 16px; gap: 13px; width: 66%; }
+h1 { font: 700 clamp(24px, 6vw, 42px)/1.18 "Noto Serif CJK KR", Batang, Georgia, serif; letter-spacing: -.07em; word-break: keep-all; }
+.hero-action { display: inline-flex; gap: 9px; align-items: center; min-height: 40px; padding: 8px 12px; border-radius: 8px; background: var(--ink); color: #fff9e8; font-size: 13px; font-weight: 700; word-break: keep-all; }
+.hero-action:hover { background: #285748; }
+.hero-links { display: flex; align-items: center; flex-wrap: wrap; gap: 2px 10px; }
+.guide-jump { padding-block: 10px; font-weight: 650; font-size: 13px; text-underline-offset: 3px; text-decoration: underline; }
+.character { position: absolute; right: 0; bottom: 0; height: 100%; aspect-ratio: .99; max-width: 47%; background: url("./books/computer/home-hero-approved.png") 97% 53% / auto 126% no-repeat; mask-image: linear-gradient(to right, transparent, black 17%); }
+h2 { display: flex; align-items: center; gap: 12px; font-size: 18px; line-height: 1.4; letter-spacing: -.045em; margin: 18px 0 9px; }
+h2::after { content: ""; height: 1px; flex: 1; background: var(--line); }
+.computer { --cover: #28544c; --tint: #e0ebe3; }
+.security { --cover: #873c36; --tint: #f4e4dd; }
+.english { --cover: #354c68; --tint: #e3e8ef; }
+.korean { --cover: #76552f; --tint: #f0e6d6; }
+.engineer { --cover: #56415d; --tint: #eee4ec; }
+.algorithm { --cover: #24596b; --tint: #dfecee; }
+.japanese { --cover: #933f51; --tint: #f7e4e8; }
+.travel-ja { --cover: #43654c; --tint: #e3ede2; }
+.jlpt-n5 { --cover: #4f4776; --tint: #e6e5f2; }
+.toeic { --cover: #7b4b2e; --tint: #f6e6d7; }
+.english-talk { --cover: #30566a; --tint: #e0ebf1; }
+.guide-symbol { display: grid; width: 28px; height: 28px; margin-bottom: 4px; place-items: center; border-radius: 7px; background: var(--tint); color: var(--cover); font-weight: 750; }
 .shelf { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.book { position: relative; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; min-width: 0; min-height: 102px; gap: 2px; padding: 12px 13px 12px 17px; background: linear-gradient(90deg, var(--cover) 0 4px, var(--tint) 4px 7px, #fffefa 7px); border: 1px solid #d9ddd4; border-radius: 4px 12px 12px 4px; box-shadow: 1px 3px 7px #3643360a; }
+.book::after { content: "↗"; position: absolute; right: 11px; top: 8px; color: var(--cover); font-size: 14px; }
+.book img { width: 28px; height: 28px; border-radius: 8px; margin-bottom: 4px; }
+.book strong { font-size: 16px; line-height: 1.4; letter-spacing: -.04em; }
+.book small { font-size: 12px; line-height: 1.45; color: var(--muted); }
+.book:hover { border-color: var(--cover); }
 .cover-art { display: none; }
-.book {
-  position: relative; display: flex; flex-direction: column; align-items: flex-start; justify-content: center;
-  min-height: 112px; padding: 14px 15px; gap: 2px; color: inherit; text-decoration: none; background: white;
-  border: 1px solid #dae3ef; border-radius: 17px; box-shadow: 0 3px 12px #24457206;
-}
-.book::after { content: ""; position: absolute; right: 16px; top: 18px; width: 6px; height: 6px; border: solid #8799ad; border-width: 1.6px 1.6px 0 0; transform: rotate(45deg); }
-.book img { width: 33px; height: 33px; border-radius: 10px; margin-bottom: 5px; }
-.book strong { display: block; font-size: 16px; line-height: 1.4; letter-spacing: -.045em; }
-.book small { display: block; font-size: 12px; }
-.book:hover, .book:focus-visible, .book:active { border-color: #5596ef; background: #f0f6ff; }
-a:focus-visible { outline: 3px solid #2563bb; outline-offset: 2px; }
-.study-book {
-  display: grid; grid-template-columns: 40px minmax(0, 1fr);
-  align-content: center; align-items: center; column-gap: 12px; min-height: 76px; padding-right: 30px;
-}
-.study-book::after { top: calc(50% - 4px); }
-.code-icon { grid-row: span 2; width: 40px; height: 40px; background: #efeafa; color: #6748a2; font: 700 16px monospace; }
-.algorithm .code-icon { background: #dff2ef; color: #1f605b; }
+.study-book { display: grid; grid-template-columns: 36px minmax(0, 1fr); align-content: center; align-items: center; column-gap: 12px; padding-right: 28px; min-height: 65px; }
+.study-book::after { top: calc(50% - 10px); }
+.code-icon { grid-row: span 2; height: 34px; display: grid; place-items: center; background: var(--tint); color: var(--cover); font: 700 15px monospace; border-radius: 9px; }
 #reader { height: 100vh; height: 100dvh; display: flex; flex-direction: column; }
-#reader nav { display: flex; gap: 16px; align-items: center; padding-inline: 16px; border-bottom: 1px solid #dae3ef; background: white; min-height: 44px; font-size: 13px; }
-#reader a { color: #195dc6; font-weight: 700; padding-block: 12px; text-decoration: none; }
-#subject { border-left: 1px solid #dae3ef; padding-left: 16px; }
+#reader nav { display: flex; align-items: center; gap: 16px; min-height: 44px; padding-inline: 16px; background: var(--paper); border-bottom: 1px solid var(--line); font-size: 13px; }
+#reader a { padding-block: 12px; font-weight: 700; }
+#subject { border-left: 1px solid var(--line); padding-left: 16px; }
 iframe { display: block; flex: 1; width: 100%; min-height: 0; border: 0; background: white; }
-/* A wide phone in landscape keeps the compact cards. */
+
 @media (min-width: 600px) and (min-height: 560px) {
-  :root { background: #f7f4ed; color: #282c27; }
-  .masthead, #library { width: min(100%, 1320px); padding-inline: clamp(28px, 5vw, 76px); }
-  .masthead { padding-block: clamp(20px, 4vh, 40px) 0; }
-  .masthead h1 { font: 700 clamp(28px, 3.6vw, 44px)/1.18 "Noto Serif CJK KR", Batang, Georgia, serif; letter-spacing: -.055em; }
-  .masthead p { color: #586256; }
-  .library-icon { background: #284e45; }
-  #library { padding-bottom: clamp(32px, 7vh, 78px); }
-  .hero { min-height: clamp(78px, 14vh, 136px); margin: 18px 0 26px; background: #f1eee4; }
-  .hero p { font-size: clamp(21px, 2.6vw, 32px); }
-  .hero br { display: none; }
-  .hero em { color: #315848; }
-  .shelves {
-    --cover-width: 208px;
-    --shelf-gap: clamp(9px, 1.5vw, 20px);
-    width: min(100%, calc(var(--cover-width) * 4 + var(--shelf-gap) * 3 + 16px));
-    margin-inline: auto;
-  }
-  .shelves h2 { font-size: clamp(20px, 2.3vw, 25px); margin: 0 0 10px; }
-  .study-shelf { margin-top: 26px; }
-  .shelf, .study-shelf {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--shelf-gap); padding-inline: 8px;
-    border-bottom: 10px solid #957657; border-radius: 0 0 3px 3px;
-    box-shadow: 0 8px 10px -5px #54443270;
-  }
+  .masthead { min-height: 64px; }
+  #library { padding-block: 24px 30px; }
+  .hero-content { min-height: clamp(150px, 19vh, 215px); padding: 26px; }
+  .shelves { --shelf-gap: clamp(10px, 1.4vw, 22px); max-width: 960px; margin: auto; }
+  .shelves h2 { font-size: clamp(19px, 2vw, 24px); margin: 22px 0 12px; }
+  .shelf, .study-shelf { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--shelf-gap); padding-inline: 6px; border-bottom: 8px solid #a68765; border-radius: 0 0 2px 2px; box-shadow: 0 6px 6px -5px #5f513d80; }
   .study-shelf { align-items: end; }
-  .study-shelf h2 { font-size: clamp(18px, 2vw, 22px); }
-  .book img, .code-icon { display: none; }
-  .shelves .book {
-    display: flex; flex-direction: column; align-items: stretch; justify-content: flex-start;
-    grid-column: auto; gap: 0; min-height: 0; min-width: 0; aspect-ratio: .67; container-type: inline-size;
-    padding: clamp(10px, 1.45vw, 20px); padding-left: clamp(16px, 1.75vw, 26px);
-    color: #fff8e9; background: var(--cover); border: 0; border-radius: 2px 8px 7px 2px;
-    box-shadow: 2px 3px 6px #46321e55, inset 5px 0 #0003, inset 7px 0 #fff3;
-    transition: transform .16s ease;
-  }
-  .shelves .book::after { display: none; }
-  .shelves .book:hover, .shelves .book:focus-visible { transform: translateY(-5px); }
-  .shelves .book strong {
-    font: 700 clamp(15px, 19cqi, 30px)/1.3 "Noto Serif CJK KR", Batang, Georgia, serif;
-    letter-spacing: -.065em; word-break: keep-all; overflow-wrap: anywhere;
-  }
-  .shelves .book small {
-    color: #fff8e9; font-size: clamp(10px, 9.5cqi, 14px); word-break: keep-all;
-    margin-top: auto; padding-top: 9px; border-top: 1px solid #fff6;
-  }
+  .study-shelf h2 { font-size: clamp(16px, 1.9vw, 22px); word-break: keep-all; }
+  .book img, .code-icon, .book::after { display: none; }
+  .guide-symbol { display: none; }
+  .guide-section .cover-art { color: var(--tint); font: italic clamp(38px, 54cqi, 92px)/1 Georgia, serif; text-align: right; }
+  .shelves .book { display: flex; aspect-ratio: .67; container-type: inline-size; flex-direction: column; align-items: stretch; justify-content: flex-start; gap: 0; min-height: 0; border: 0; padding: clamp(10px, 1.5vw, 23px); padding-left: clamp(16px, 1.9vw, 28px); border-radius: 2px 7px 7px 2px; color: #fff7e6; background: linear-gradient(90deg, #0003, transparent 4%, #ffffff24 5%, transparent 6.5%), linear-gradient(125deg, #ffffff0e, transparent 55%, #0001), var(--cover); box-shadow: 2px 3px 5px #44332044, inset -1px 0 #0002; transition: transform .18s ease; }
+  @media (hover: hover) { .shelves .book:hover { transform: translateY(-4px); } }
+  .shelves .book strong { font: 700 clamp(15px, 18.5cqi, 32px)/1.25 "Noto Serif CJK KR", Batang, Georgia, serif; letter-spacing: -.06em; word-break: keep-all; overflow-wrap: anywhere; }
+  .shelves .book small { color: #fff6e4; font-size: clamp(10px, 9cqi, 14px); word-break: keep-all; margin-top: auto; padding-top: 7px; border-top: 1px solid #fff6; }
   .cover-art { display: block; flex: 1; min-height: 0; margin: 12px 0; align-content: end; overflow: hidden; }
-  .computer { --cover: #254e4b; }
   .computer .cover-art {
     background: repeating-linear-gradient(0deg, transparent 0 12px, #b8cbbb 13px 14px),
       repeating-linear-gradient(90deg, transparent 0 12px, #b8cbbb 13px 14px);
     clip-path: polygon(0 65%, 30% 65%, 30% 33%, 62% 33%, 62% 0, 100% 0, 100% 100%, 0 100%);
   }
-  .security { --cover: #953f34; }
   .security .cover-art {
     background: repeating-radial-gradient(ellipse, transparent 0 8px, #e7b697 9px 10px);
     clip-path: polygon(50% 0, 97% 20%, 86% 74%, 50% 100%, 14% 74%, 3% 20%);
   }
-  .english { --cover: #3c516e; }
   .english .cover-art { color: #d3d8c7; font: italic clamp(40px, 65cqi, 110px)/.95 Georgia, serif; }
-  .korean { --cover: #80602f; }
   .korean .cover-art { color: #ebd7a3; font: 700 clamp(38px, 60cqi, 100px)/.95 "Noto Serif CJK KR", Batang, serif; text-align: right; }
-  .engineer { --cover: #58435d; }
   .shelves .engineer strong { font-size: clamp(14px, 16cqi, 27px); }
   .engineer .cover-art {
     background: repeating-linear-gradient(132deg, transparent 0 9px, #d4b2c0 10px 12px);
     clip-path: polygon(0 80%, 46% 0, 65% 0, 20% 80%, 35% 80%, 80% 0, 100% 0, 45% 100%, 0 100%);
   }
-  .algorithm { --cover: #235e73; }
   .algorithm .cover-art { color: #c4e5eb; font: 500 clamp(32px, 45cqi, 80px)/1.05 monospace; }
-  #reader nav { background: #f7f4ed; }
 }
 @media (min-width: 600px) and (min-height: 560px) and (orientation: landscape) {
-  .masthead { padding-top: 14px; }
-  .masthead h1 { font-size: 28px; }
-  #library { padding-bottom: 14px; }
-  .hero { min-height: 56px; padding-block: 10px; margin-block: 10px 14px; }
-  .hero p { font-size: 22px; }
-  .shelves { --cover-width: clamp(100px, calc((100dvh - 254px) * .335), 206px); }
-  .shelves h2 { font-size: 20px; margin-bottom: 7px; }
-  .study-shelf { margin-top: 15px; }
-  .shelves .book { padding: 12px 11px 12px 17px; }
+  .masthead { min-height: 55px; }
+  #library { display: grid; grid-template-columns: minmax(160px, 1fr) minmax(0, 2.25fr); align-items: stretch; gap: clamp(18px, 3vw, 48px); padding-block: 18px; }
+  .hero { position: sticky; top: 14px; height: calc(100dvh - 92px); align-self: start; background: linear-gradient(155deg, #d9e5d6, #f4eee1 78%); }
+  .hero-content { justify-content: flex-start; width: 100%; min-height: 0; padding: clamp(18px, 2.7vw, 42px); gap: 22px; }
+  .hero h1 { max-width: 6ch; font-size: clamp(30px, 4.4vw, 60px); }
+  .character { height: auto; width: 100%; max-width: 100%; mask-image: linear-gradient(to bottom, transparent, black 21%); }
+  .shelves { margin: 0 auto; width: 100%; max-width: calc((100dvh - 206px) * 1.34 + var(--shelf-gap) * 3 + 12px); }
+  .shelves > section:first-child > h2 { margin-top: 0; }
 }
-@media (prefers-reduced-motion: reduce) {
-  .shelves .book { transition: none; }
+@media (prefers-reduced-motion: reduce) { .shelves .book { transition: none; } }
+.theme-picker { display: inline-flex; align-items: center; gap: 5px; color: var(--muted); font-size: 12px; white-space: nowrap; }
+.theme-picker select { min-height: 40px; padding: 4px 6px; border: 1px solid var(--line); border-radius: 7px; color: var(--ink); background: var(--paper); font: inherit; }
+#reader .theme-picker { margin-left: auto; }
+#subject { min-width: 0; }
+@media (max-width: 460px) {
+  .masthead { display: grid; grid-template-columns: 32px 1fr auto; grid-template-rows: auto auto; align-content: center; gap: 0 9px; }
+  .masthead .library-icon { grid-row: span 2; }
+  .masthead .brand { grid-column: 2; grid-row: 1; line-height: 1.25; white-space: nowrap; }
+  .masthead .collection-size { grid-column: 2; grid-row: 2; margin: 0; font-size: 11px; }
+  .masthead .theme-picker { grid-column: 3; grid-row: 1 / 3; }
+}
+@media (max-width: 380px) { #reader nav { gap: 7px; padding-inline: 8px; } #subject { padding-left: 7px; } }
+:root[data-theme=dark] { --ink: #e4eee5; --muted: #b4c5b9; --paper: #151d1b; --line: #394a42; }
+[data-theme=dark] .library-icon, [data-theme=dark] .hero-action { color: #14231d; background: #c3ddc9; }
+[data-theme=dark] .hero { background: linear-gradient(135deg, #283c32, #202a24 75%); border-color: #405346; }
+[data-theme=dark] .character { filter: brightness(.76); }
+[data-theme=dark] iframe { background: var(--paper); }
+@media (max-width: 599px), (max-height: 559px) {
+  [data-theme=dark] .book { background: linear-gradient(90deg, var(--cover) 0 5px, #35473d 5px 7px, #212d28 7px); border-color: #3c4c43; }
+  [data-theme=dark] .book::after { color: var(--muted); }
 }

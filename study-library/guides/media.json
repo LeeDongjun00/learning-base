@@ -1,0 +1,63 @@
+{
+  "japanese": {
+    "4": {
+      "figure": "shelf",
+      "caption": "선반 정면도",
+      "alt": "한 선반의 왼쪽에 책 세 권, 오른쪽에 화분 하나가 있다."
+    }
+  },
+  "travel-ja": {
+    "2": {
+      "figure": "ticket",
+      "caption": "열차 승차권",
+      "alt": "京都 발 09:20, 奈良 착 10:05. 4番線, 2号車, 8番A席."
+    },
+    "4": {
+      "figure": "map",
+      "caption": "강변 마을 보행 지도",
+      "alt": "출발점에서 위쪽으로 직진하면 강을 지나는 다리가 있고, 건너편 첫 갈림길 왼쪽에 郵便局, 오른쪽에 銀行이 있다. 출발점 오른쪽에는 駅이 있다."
+    }
+  },
+  "jlpt-n5": {
+    "10": {
+      "figure": "hours",
+      "caption": "図書館 · 開館時間",
+      "alt": "平日 9:00–18:00, 土 10:00–16:00, 日 休館."
+    }
+  },
+  "toeic": {
+    "1": {
+      "audio": "toeic-1",
+      "transcript": "A. A box is on the chair. B. A box is under the table. C. Two boxes are on the table.",
+      "figure": "layout",
+      "caption": "창고 정면도",
+      "alt": "테이블 아래에 상자 한 개가 있다. 오른쪽 의자와 테이블 위는 비어 있다."
+    },
+    "2": {
+      "audio": "toeic-2",
+      "transcript": "How long will the elevator inspection take?"
+    },
+    "3": {
+      "audio": "toeic-3",
+      "transcript": "The courier won't arrive until tomorrow. Should I wait for the paper copy?\nNo, we only need your signature today. Could you email the signed page first?\nSure. I'll send it now."
+    },
+    "4": {
+      "audio": "toeic-4",
+      "transcript": "Welcome to Westbrook Gallery. Our main entrance is closed until noon while we replace a window. Morning visitors should use the garden entrance. The loading bay is for deliveries only."
+    },
+    "5": {
+      "audio": "toeic-5",
+      "transcript": "May I have your attention? Design Lab will begin thirty minutes later than the time printed on your program. The room has not changed. All other sessions will run as scheduled.",
+      "figure": "program",
+      "caption": "행사 프로그램",
+      "alt": "Design Lab 10:00 Cedar, Studio Visit 11:30 Pine, Lunch 12:30 Atrium."
+    }
+  },
+  "english-talk": {
+    "5": {
+      "figure": "order",
+      "caption": "카페 주문 전표",
+      "alt": "Ticket 07, 1 × ICED LATTE, OAT MILK, FOR HERE."
+    }
+  }
+}

@@ -7,8 +7,9 @@ import { fileURLToPath } from 'node:url';
 import { spawn } from 'node:child_process';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), 'site');
-const url = 'http://127.0.0.1:4186/';
-const types = { '.html':'text/html; charset=utf-8', '.js':'text/javascript', '.css':'text/css', '.json':'application/json', '.svg':'image/svg+xml', '.webp':'image/webp', '.png':'image/png', '.jpg':'image/jpeg' };
+const port = Number(process.env.LEARNING_BASE_PORT || 4186);
+const url = `http://127.0.0.1:${port}/`;
+const types = { '.html':'text/html; charset=utf-8', '.js':'text/javascript', '.css':'text/css', '.json':'application/json', '.svg':'image/svg+xml', '.wav':'audio/wav', '.webp':'image/webp', '.png':'image/png', '.jpg':'image/jpeg' };
 const server = createServer(async (req, res) => {
   try {
     const pathname = decodeURIComponent(new URL(req.url, url).pathname);
@@ -32,4 +33,4 @@ server.on('error', async error => {
   console.error(error.message);
   process.exitCode = 1;
 });
-server.listen(4186, '127.0.0.1', () => { console.log(url); open(); });
+server.listen(port, '127.0.0.1', () => { console.log(url); open(); });

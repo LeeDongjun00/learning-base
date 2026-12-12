@@ -1,0 +1,728 @@
+[
+  {
+    "groups": [
+      {
+        "items": [
+          {"marked": "A worker is [kneeling] beside a cabinet.", "hint": "무릎을 꿇고 있음"},
+          {"marked": "A clerk is [leaning] against a wall.", "hint": "기대고 있음"},
+          {"marked": "A passenger is [reaching] for a strap.", "hint": "손을 뻗고 있음"}
+        ],
+        "criteria": ["서 있는 사람 묘사", "옆에 놓인 카트 언급"],
+        "model": "A man is standing beside a cart."
+      },
+      {
+        "items": [
+          {"marked": "The chairs are [stacked] in a corner.", "hint": "포개진 상태"},
+          {"marked": "Plants are [arranged] in a row.", "hint": "나란히 배치"},
+          {"marked": "The door is [propped] open.", "hint": "받쳐서 열어 둠"}
+        ],
+        "criteria": ["책들이 탁자 위에 있음을 묘사", "더미 상태 표현"],
+        "model": "Books are stacked on a table."
+      },
+      {
+        "items": [
+          {"marked": "A van is parked [beneath] a bridge.", "hint": "아래"},
+          {"marked": "A fence runs [along] the path.", "hint": "따라서"},
+          {"marked": "A ladder rests [against] a tree.", "hint": "기대어"}
+        ],
+        "criteria": ["두 건물 사이 묘사", "자전거 한 대 언급"],
+        "model": "A bicycle is parked between two buildings."
+      },
+      {
+        "items": [
+          {"marked": "A woman is [pouring] tea.", "hint": "따르는 중"},
+          {"marked": "A chef is [slicing] fruit.", "hint": "얇게 써는 중"},
+          {"marked": "A server is [clearing] a table.", "hint": "식탁 치우는 중"}
+        ],
+        "criteria": ["작업 중인 직원 묘사", "상자에 물건 담는 동작"],
+        "model": "A worker is putting items into a box."
+      }
+    ],
+    "cases": [
+      {
+        "passage": "A man in an apron is arranging bread on a shelf. Two customers are waiting beside the register. A basket is on the floor, and the door behind the man is closed.",
+        "audio": "case-1",
+        "questions": [
+          {"prompt": "남자의 동작?", "answer": "빵 진열", "alternatives": ["빵 자르기", "계산 처리"], "why": "arranging은 배치 중"},
+          {"prompt": "손님 위치?", "answer": "계산대 옆", "alternatives": ["문 뒤", "진열대 안"], "why": "beside the register"},
+          {"prompt": "바닥에 있는 것?", "answer": "바구니", "alternatives": ["앞치마", "빵"], "why": "on the floor"},
+          {"prompt": "문 상태?", "answer": "닫혀 있음", "alternatives": ["열고 있음", "열려 있음"], "why": "is closed는 상태"}
+        ]
+      },
+      {
+        "passage": "Loading dock inspection. Three crates are lined up against the east wall. A truck is backing toward the ramp. Its rear doors are open. A driver in a reflective vest is signaling from the ground.",
+        "questions": [
+          {"prompt": "상자 배치?", "answer": "벽을 따라 한 줄", "alternatives": ["경사로에 포갬", "트럭 안에 쌓음"], "why": "lined up against"},
+          {"prompt": "차량 동작?", "answer": "후진 중", "alternatives": ["짐 싣는 중", "정차 중"], "why": "backing toward"},
+          {"prompt": "열려 있는 부분?", "answer": "뒷문", "alternatives": ["운전석 창", "앞문"], "why": "rear doors"},
+          {"prompt": "신호 보내는 사람 위치?", "answer": "지면", "alternatives": ["운전석", "적재함"], "why": "from the ground"}
+        ]
+      }
+    ]
+  },
+  {
+    "groups": [
+      {
+        "items": [
+          {"marked": "[When] will the lease expire?", "hint": "시점"},
+          {"marked": "[Where] did you file the lease?", "hint": "장소"},
+          {"marked": "[Who] signed the lease?", "hint": "사람"}
+        ],
+        "criteria": ["견적을 보낸 사람 묻기", "보낸 시점 묻기"],
+        "model": "Who sent the quote? When did they send it?"
+      },
+      {
+        "items": [
+          {"marked": "How [often] is the lab cleaned?", "hint": "빈도"},
+          {"marked": "How [long] will repairs take?", "hint": "소요 기간"},
+          {"marked": "How [much] does delivery cost?", "hint": "비용"}
+        ],
+        "criteria": ["운행 빈도 질문", "30분마다라고 답하기"],
+        "model": "How often does it run? Every thirty minutes."
+      },
+      {
+        "items": [
+          {"marked": "[Which] route should we take?", "hint": "대안 중 선택"},
+          {"marked": "[Why] was the route changed?", "hint": "이유"},
+          {"marked": "[Whose] map is this?", "hint": "소유자"}
+        ],
+        "criteria": ["노선 두 개 제시", "어느 쪽이 빠른지 묻기"],
+        "model": "Which route is faster, the red one or the blue one?"
+      },
+      {
+        "items": [
+          {"marked": "[Could] you email the invoice?", "hint": "정중한 부탁"},
+          {"marked": "[Did] you mail the check yesterday?", "hint": "과거 사실 확인"},
+          {"marked": "[Shall] we call the supplier?", "hint": "함께 할 일 제안"}
+        ],
+        "criteria": ["사본 요청하기", "내일까지 기한 말하기"],
+        "model": "Could you send me a copy by tomorrow?"
+      }
+    ],
+    "cases": [
+      {
+        "passage": "When does the orientation start? The trainer's flight was delayed, so we'll begin at eleven instead of nine. Where should we wait? The lounge across from reception has been reserved for us.",
+        "audio": "case-2",
+        "questions": [
+          {"prompt": "첫 질문이 요구한 정보?", "answer": "시작 시각", "alternatives": ["강사 이름", "이용 기간"], "why": "When does it start"},
+          {"prompt": "변경 원인?", "answer": "항공편 지연", "alternatives": ["강의실 공사", "인원 증가"], "why": "flight was delayed"},
+          {"prompt": "미뤄진 시간?", "answer": "2시간", "alternatives": ["1시간", "9시간"], "why": "9시에서 11시"},
+          {"prompt": "대기 장소?", "answer": "접수대 맞은편 라운지", "alternatives": ["접수대 뒤 사무실", "강의실 옆 라운지"], "why": "across from reception"}
+        ]
+      },
+      {
+        "passage": "“Who approved the new uniform?” “I was away, but Nadia chaired the meeting. Ask her.” “Do we order our own?” “Purchasing handles that. Just send your size to the manager by Friday.”",
+        "questions": [
+          {"prompt": "첫 질문에 대해 확실한 것?", "answer": "나디아가 회의 주재", "alternatives": ["나디아가 직접 승인", "승인이 취소됨"], "why": "chaired는 주재만 의미"},
+          {"prompt": "개인별 직접 주문 여부?", "answer": "구매부가 처리", "alternatives": ["각자 직접 처리", "관리자가 개별 구매"], "why": "Purchasing handles that"},
+          {"prompt": "직원이 보낼 정보?", "answer": "치수", "alternatives": ["수량", "예산"], "why": "your size"},
+          {"prompt": "금요일까지 받는 사람?", "answer": "관리자", "alternatives": ["구매부", "회의 참석자"], "why": "to the manager"}
+        ]
+      }
+    ]
+  },
+  {
+    "groups": [
+      {
+        "items": [
+          {"marked": "We need to [reschedule] the interview.", "hint": "일정 변경"},
+          {"marked": "Can we [confirm] the head count?", "hint": "최종 확인"},
+          {"marked": "Let's [cancel] the duplicate order.", "hint": "취소"}
+        ],
+        "criteria": ["회의 일정 변경 요청", "이유로 출장 언급"],
+        "model": "Could we reschedule the meeting? I'll be out of town."
+      },
+      {
+        "items": [
+          {"marked": "I'll [forward] the thread.", "hint": "메일 전달"},
+          {"marked": "I'll [attach] the receipt.", "hint": "파일 첨부"},
+          {"marked": "I'll [print] the agenda.", "hint": "종이 출력"}
+        ],
+        "criteria": ["사진을 첨부한다고 하기", "수신 확인 요청하기"],
+        "model": "I'll attach the photos. Please confirm receipt."
+      },
+      {
+        "items": [
+          {"marked": "The parts are [missing].", "hint": "누락됨"},
+          {"marked": "The seats are [occupied].", "hint": "사용 중"},
+          {"marked": "The files are [corrupted].", "hint": "데이터 손상"}
+        ],
+        "criteria": ["부품 두 개 누락 알리기", "교체품 요청하기"],
+        "model": "Two parts are missing. Could you send replacements?"
+      },
+      {
+        "items": [
+          {"marked": "[First], check the serial number.", "hint": "첫 단계"},
+          {"marked": "[Meanwhile], I'll call support.", "hint": "동시 행동"},
+          {"marked": "[Finally], restart the device.", "hint": "마지막 단계"}
+        ],
+        "criteria": ["상대가 재고 확인하게 하기", "그동안 내 행동 밝히기"],
+        "model": "Please check stock. Meanwhile, I'll contact the client."
+      }
+    ],
+    "cases": [
+      {
+        "passage": "Did the banners arrive? Yes, but the date on them is wrong. The print shop can redo them by four if we send the corrected file now. I'll do that. Could you arrange pickup? Sure, I'll call our driver.",
+        "audio": "case-3",
+        "questions": [
+          {"prompt": "문제점?", "answer": "잘못된 날짜", "alternatives": ["수량 부족", "배송 지연"], "why": "date on them is wrong"},
+          {"prompt": "재작업 조건?", "answer": "즉시 수정본 전송", "alternatives": ["4시에 주문", "직접 인쇄"], "why": "if we send it now"},
+          {"prompt": "인쇄소 완료 기한?", "answer": "4시까지", "alternatives": ["정오까지", "5시까지"], "why": "by four"},
+          {"prompt": "수거 담당자가 할 일?", "answer": "기사에게 연락", "alternatives": ["파일 수정", "직접 인쇄"], "why": "I'll call our driver"}
+        ]
+      },
+      {
+        "passage": "“Can we seat twelve on the terrace?” “Only eight, and rain is expected. The upstairs room fits fourteen.” “Great. Hold it until I hear from my client.” “I'll need a deposit to keep it past five.”",
+        "questions": [
+          {"prompt": "문의 인원?", "answer": "12명", "alternatives": ["8명", "14명"], "why": "seat twelve"},
+          {"prompt": "야외석의 수용 부족분?", "answer": "4명", "alternatives": ["2명", "6명"], "why": "12명과 8석의 차이"},
+          {"prompt": "임시 확보할 곳?", "answer": "위층 방", "alternatives": ["테라스", "아래층 홀"], "why": "Hold it은 직전 대안"},
+          {"prompt": "5시 이후 유지 조건?", "answer": "보증금", "alternatives": ["인원 축소", "메뉴 확정"], "why": "deposit to keep it"}
+        ]
+      }
+    ]
+  },
+  {
+    "groups": [
+      {
+        "items": [
+          {"marked": "[All] visitors must sign in.", "hint": "전원"},
+          {"marked": "[Only] members may vote.", "hint": "회원으로 한정"},
+          {"marked": "[Both] entrances will close.", "hint": "두 곳 모두"}
+        ],
+        "criteria": ["방문객 전원에게 알리기", "신분증 요청하기"],
+        "model": "All visitors must show identification."
+      },
+      {
+        "items": [
+          {"marked": "The lot is closed [except for] deliveries.", "hint": "예외"},
+          {"marked": "The lobby is closed [due to] repairs.", "hint": "원인"},
+          {"marked": "Use the stairs [instead of] the lift.", "hint": "대체"}
+        ],
+        "criteria": ["공사로 폐쇄 공지", "대체 출입구 지정"],
+        "model": "The gate is closed due to construction. Use the south entrance."
+      },
+      {
+        "items": [
+          {"marked": "[During] lunch, calls are recorded.", "hint": "기간 중"},
+          {"marked": "[Until] noon, the desk is staffed.", "hint": "시점까지 지속"},
+          {"marked": "[After] noon, use the kiosk.", "hint": "시점 이후"}
+        ],
+        "criteria": ["점검 중 이용 제한 알리기", "재개 시각 덧붙이기"],
+        "model": "The site is unavailable during maintenance. It reopens at six."
+      },
+      {
+        "items": [
+          {"marked": "[Temporary] badges expire tonight.", "hint": "임시"},
+          {"marked": "[Mandatory] training begins soon.", "hint": "의무"},
+          {"marked": "[Optional] tours follow lunch.", "hint": "선택"}
+        ],
+        "criteria": ["교육 의무 대상 지정", "예외 한 그룹 언급"],
+        "model": "Training is mandatory for everyone except supervisors."
+      }
+    ],
+    "cases": [
+      {
+        "passage": "Attention, museum guests. The west gallery will close at noon for a private event. School groups with yellow badges may stay until one. The café will remain open, but please use the courtyard entrance.",
+        "audio": "case-4",
+        "questions": [
+          {"prompt": "공지 대상?", "answer": "박물관 방문객", "alternatives": ["행사 업체", "카페 직원"], "why": "museum guests"},
+          {"prompt": "일반 관람 종료 구역?", "answer": "서쪽 전시실", "alternatives": ["안뜰", "카페"], "why": "west gallery"},
+          {"prompt": "1시까지 가능한 단체?", "answer": "노란 배지 학생단", "alternatives": ["모든 학교 단체", "노란 배지 직원"], "why": "School groups with yellow badges"},
+          {"prompt": "카페 출입 경로?", "answer": "안뜰", "alternatives": ["서쪽 전시실", "정문"], "why": "courtyard entrance"}
+        ]
+      },
+      {
+        "passage": "Staff memo — The shuttle normally stops at both campuses. On Monday, only the north campus will be served. South campus employees may claim taxi fares with a receipt. Contractors must arrange their own rides at their own expense.",
+        "questions": [
+          {"prompt": "평소 정류 범위?", "answer": "두 캠퍼스", "alternatives": ["북쪽만", "남쪽만"], "why": "normally와 both"},
+          {"prompt": "월요일 제외 지점?", "answer": "남쪽", "alternatives": ["북쪽", "두 곳 모두"], "why": "only the north"},
+          {"prompt": "직원 비용 청구 증빙?", "answer": "영수증", "alternatives": ["탑승권", "근무표"], "why": "with a receipt"},
+          {"prompt": "계약 인력 교통비 부담?", "answer": "본인", "alternatives": ["학교", "운송 업체"], "why": "at their own expense"}
+        ]
+      }
+    ]
+  },
+  {
+    "groups": [
+      {
+        "items": [
+          {"marked": "The talk has been moved [up] an hour.", "hint": "앞당김"},
+          {"marked": "The demo has been pushed [back] a day.", "hint": "연기"},
+          {"marked": "The final session has been called [off].", "hint": "취소"}
+        ],
+        "criteria": ["면담이 1시간 연기됐다고 하기", "새 시각 밝히기"],
+        "model": "The interview was pushed back an hour to three."
+      },
+      {
+        "items": [
+          {"marked": "The room remains [unchanged].", "hint": "변동 없음"},
+          {"marked": "The speaker is [unavailable].", "hint": "참석 불가"},
+          {"marked": "Every seat is [booked].", "hint": "예약 완료"}
+        ],
+        "criteria": ["발표자 변경 알리기", "장소는 그대로라고 하기"],
+        "model": "We have a new speaker. The venue remains unchanged."
+      },
+      {
+        "items": [
+          {"marked": "[Originally], lunch was at one.", "hint": "원래"},
+          {"marked": "[Currently], two rooms are free.", "hint": "현재"},
+          {"marked": "[Eventually], the queue cleared.", "hint": "결국"}
+        ],
+        "criteria": ["원래 출발 시각 알리기", "새 시각과 비교하기"],
+        "model": "We were originally scheduled to leave at eight. Now we leave at nine."
+      },
+      {
+        "items": [
+          {"marked": "A follows B [immediately].", "hint": "바로 이어짐"},
+          {"marked": "Two talks run [simultaneously].", "hint": "동시에"},
+          {"marked": "Groups enter [separately].", "hint": "각각 따로"}
+        ],
+        "criteria": ["두 강연이 겹친다고 말하기", "하나 고르도록 안내하기"],
+        "model": "The talks run simultaneously. Please choose one."
+      }
+    ],
+    "cases": [
+      {
+        "passage": "The design workshop will start thirty minutes later than printed. It will stay in its original room. The budget talk will move to Harbor Hall, taking the place of the canceled panel.",
+        "audio": "case-5",
+        "schedule": "10:00   Design workshop   ·   Lake\n11:00   Budget talk   ·   Hill\n11:00   Panel   ·   Harbor",
+        "questions": [
+          {"prompt": "디자인 시작?", "answer": "10시 반", "alternatives": ["10시", "11시"], "why": "인쇄된 10시에 30분 추가"},
+          {"prompt": "디자인 장소?", "answer": "Lake", "alternatives": ["Harbor", "Hill"], "why": "original room을 표에서 확인"},
+          {"prompt": "예산 강연이 갈 곳?", "answer": "Harbor", "alternatives": ["Lake", "Hill"], "why": "move to Harbor Hall"},
+          {"prompt": "취소된 행사?", "answer": "패널", "alternatives": ["디자인", "예산 강연"], "why": "canceled panel"}
+        ]
+      },
+      {
+        "passage": "Schedule — 1:00 Tour, East. 1:30 Demo, West. 2:00 Reception, Deck. Update — The tour and demo will exchange start times only. The reception will begin fifteen minutes early indoors in East.",
+        "questions": [
+          {"prompt": "투어의 새 시각?", "answer": "1시 반", "alternatives": ["1시", "2시"], "why": "시작 시각만 교환"},
+          {"prompt": "첫 행사의 장소?", "answer": "West", "alternatives": ["East", "Deck"], "why": "1시 시연의 원래 장소 유지"},
+          {"prompt": "리셉션 시작?", "answer": "1시 45분", "alternatives": ["2시 15분", "1시 반"], "why": "2시에서 15분 앞당김"},
+          {"prompt": "변경 후 두 행사가 열리는 곳?", "answer": "East", "alternatives": ["Deck", "West"], "why": "투어와 리셉션"}
+        ]
+      }
+    ]
+  },
+  {
+    "groups": [
+      {
+        "items": [
+          {"marked": "We await your [approval].", "hint": "소유격 뒤 명사"},
+          {"marked": "Please [approve] the draft.", "hint": "명령문 동사"},
+          {"marked": "Use the [approved] design.", "hint": "승인된 상태를 꾸밈"}
+        ],
+        "criteria": ["승인 요청 문장 쓰기", "명사 approval 사용"],
+        "model": "We need your approval by Monday."
+      },
+      {
+        "items": [
+          {"marked": "Sales grew [steadily].", "hint": "동사 수식"},
+          {"marked": "We saw [steady] growth.", "hint": "명사 수식"},
+          {"marked": "The [steadiness] of demand helped.", "hint": "주어 명사"}
+        ],
+        "criteria": ["급격한 하락을 형용사로 쓰기", "부사 문장으로 바꾸기"],
+        "model": "We saw a sharp decline. Sales declined sharply."
+      },
+      {
+        "items": [
+          {"marked": "We need a [reliable] supplier.", "hint": "신뢰할 만한"},
+          {"marked": "We [rely] on two vendors.", "hint": "의존하다"},
+          {"marked": "Product [reliability] matters.", "hint": "신뢰성"}
+        ],
+        "criteria": ["납품업체가 믿을 만하다고 쓰기", "부사로 납품 동작 설명하기"],
+        "model": "The supplier is reliable. It delivers reliably."
+      },
+      {
+        "items": [
+          {"marked": "Staff must [comply] with the rule.", "hint": "조동사 뒤 원형"},
+          {"marked": "The office checks [compliance].", "hint": "준수 여부 명사"},
+          {"marked": "Only [compliant] devices qualify.", "hint": "기준을 충족하는 형용사"}
+        ],
+        "criteria": ["must를 사용해 의무 쓰기", "정책 준수 언급하기"],
+        "model": "Employees must comply with the policy."
+      }
+    ],
+    "cases": [
+      {
+        "passage": "Please submit a complete application. Incomplete forms will be returned automatically. A reviewer will contact successful applicants directly within five working days.",
+        "questions": [
+          {"prompt": "complete가 꾸미는 말?", "answer": "application", "alternatives": ["submit", "reviewer"], "why": "관사와 명사 사이 형용사"},
+          {"prompt": "automatically의 수식 대상?", "answer": "반송 동작", "alternatives": ["양식 종류", "합격자"], "why": "will be returned를 수식"},
+          {"prompt": "연락받을 사람?", "answer": "통과한 지원자", "alternatives": ["모든 지원자", "검토자"], "why": "successful applicants"},
+          {"prompt": "연락 기한?", "answer": "영업일 5일 이내", "alternatives": ["달력상 닷새 후", "주말 포함 5일"], "why": "working days"}
+        ]
+      },
+      {
+        "passage": "Our expansion requires careful planning. We recently hired two planners. Their initial proposal is financially sound, but final approval depends on a cost review.",
+        "questions": [
+          {"prompt": "careful의 품사?", "answer": "형용사", "alternatives": ["부사", "명사"], "why": "planning 앞에서 성질 설명"},
+          {"prompt": "recently와 연결된 동작?", "answer": "채용", "alternatives": ["승인", "검토"], "why": "hired를 수식"},
+          {"prompt": "financially가 꾸미는 말?", "answer": "sound", "alternatives": ["proposal", "initial"], "why": "sound는 건전하다는 형용사"},
+          {"prompt": "승인 전 남은 일?", "answer": "비용 검토", "alternatives": ["계획자 채용", "초안 작성"], "why": "depends on 뒤의 조건"}
+        ]
+      }
+    ]
+  },
+  {
+    "groups": [
+      {
+        "items": [
+          {"marked": "The team [inspected] the site yesterday.", "hint": "과거 능동"},
+          {"marked": "The site [was inspected] last week.", "hint": "과거 수동"},
+          {"marked": "The site [will be inspected] tomorrow.", "hint": "미래 수동"}
+        ],
+        "criteria": ["어제 점검 완료를 능동으로 쓰기", "같은 뜻의 수동문 쓰기"],
+        "model": "We checked the lift yesterday. The lift was checked yesterday."
+      },
+      {
+        "items": [
+          {"marked": "We [have served] this area since May.", "hint": "현재까지 계속"},
+          {"marked": "We [had served] lunch before they arrived.", "hint": "과거보다 앞서 완료"},
+          {"marked": "We [will serve] dinner tonight.", "hint": "향후 계획"}
+        ],
+        "criteria": ["시작한 연도 쓰기", "지금까지 근무를 현재완료로 표현"],
+        "model": "I have worked here since 2021."
+      },
+      {
+        "items": [
+          {"marked": "Every ticket [includes] lunch.", "hint": "단수 주어"},
+          {"marked": "Both passes [include] parking.", "hint": "복수 주어"},
+          {"marked": "Shipping is [included] in the price.", "hint": "수동 분사"}
+        ],
+        "criteria": ["입장권 하나의 혜택 쓰기", "복수 주어로 바꾸기"],
+        "model": "Each ticket includes tea. All tickets include tea."
+      },
+      {
+        "items": [
+          {"marked": "The crew is [repairing] the roof.", "hint": "능동 진행"},
+          {"marked": "The roof is being [repaired].", "hint": "수동 진행의 분사"},
+          {"marked": "The crew must [repair] it soon.", "hint": "의무 뒤 원형"}
+        ],
+        "criteria": ["지금 진행 중인 작업 쓰기", "작업 대상을 주어로 바꾸기"],
+        "model": "Workers are painting the wall. The wall is being painted."
+      }
+    ],
+    "cases": [
+      {
+        "passage": "Two lifts were installed in April. One has been out of service since June. A technician is testing it today, and both lifts will be available on Friday if the test succeeds.",
+        "questions": [
+          {"prompt": "4월에 완료된 일?", "answer": "설치", "alternatives": ["점검", "운행 중지"], "why": "were installed"},
+          {"prompt": "6월부터 멈춘 대수?", "answer": "한 대", "alternatives": ["두 대", "없음"], "why": "One has been out"},
+          {"prompt": "현재 진행 동작의 주체?", "answer": "기술자", "alternatives": ["승객", "관리자"], "why": "is testing 앞 주어"},
+          {"prompt": "금요일 정상화 조건?", "answer": "시험 통과", "alternatives": ["추가 설치", "직원 채용"], "why": "if the test succeeds"}
+        ]
+      },
+      {
+        "passage": "By the time we discovered the error, 80 labels had already been printed. We discarded those labels and paused production. Printing will resume once the revised file is approved.",
+        "questions": [
+          {"prompt": "가장 먼저 발생한 일?", "answer": "라벨 인쇄", "alternatives": ["오류 발견", "생산 중단"], "why": "had already been printed"},
+          {"prompt": "those labels가 가리키는 것?", "answer": "기존 80장", "alternatives": ["수정 파일", "새 견본"], "why": "앞 문장의 인쇄물"},
+          {"prompt": "현재 공정 상태?", "answer": "일시 중단", "alternatives": ["재개 완료", "영구 종료"], "why": "paused production"},
+          {"prompt": "재개의 선행 조건?", "answer": "수정본 승인", "alternatives": ["원본 복원", "장비 교체"], "why": "once 뒤의 수동태"}
+        ]
+      }
+    ]
+  },
+  {
+    "groups": [
+      {
+        "items": [
+          {"marked": "[Although] demand rose, prices held.", "hint": "절을 이끄는 양보"},
+          {"marked": "[Despite] the rain, we opened.", "hint": "명사구 앞 양보"},
+          {"marked": "[Because] sales fell, costs were cut.", "hint": "원인 절"}
+        ],
+        "criteria": ["우천에도 행사 진행 쓰기", "although와 despite 두 표현 쓰기"],
+        "model": "Although it rained, we continued. Despite the rain, we continued."
+      },
+      {
+        "items": [
+          {"marked": "Stock ran low. [Therefore], we ordered more.", "hint": "결과"},
+          {"marked": "The fee is high. [However], meals are included.", "hint": "대조"},
+          {"marked": "Tea is free. [Additionally], we offer snacks.", "hint": "추가"}
+        ],
+        "criteria": ["비용 감소 언급", "결과로 가격 인하 연결하기"],
+        "model": "Costs fell. Therefore, we lowered prices."
+      },
+      {
+        "items": [
+          {"marked": "Register [before] the class starts.", "hint": "시작 전"},
+          {"marked": "Wait [until] the light turns green.", "hint": "시점까지 지속"},
+          {"marked": "Call us [once] you arrive.", "hint": "도착하는 대로"}
+        ],
+        "criteria": ["승인 전까지 기다리라고 쓰기", "받자마자 연락 요청하기"],
+        "model": "Wait until you get approval. Call me once you have it."
+      },
+      {
+        "items": [
+          {"marked": "Use a cart [if] the box is heavy.", "hint": "조건 충족"},
+          {"marked": "Do not enter [unless] invited.", "hint": "예외 조건"},
+          {"marked": "Speak clearly [so that] everyone can hear.", "hint": "목적"}
+        ],
+        "criteria": ["표가 없으면 입장 불가 쓰기", "unless 사용"],
+        "model": "You cannot enter unless you have a ticket."
+      }
+    ],
+    "cases": [
+      {
+        "passage": "Although online sales doubled, total revenue fell because two branches closed. The company will therefore delay its expansion. Meanwhile, existing stores will extend their hours.",
+        "questions": [
+          {"prompt": "기대와 달랐던 결과?", "answer": "총매출 감소", "alternatives": ["온라인 감소", "총매출 두 배"], "why": "Although의 주절"},
+          {"prompt": "직접 원인?", "answer": "지점 두 곳 폐점", "alternatives": ["영업 연장", "신규 입점"], "why": "because 뒤 이유"},
+          {"prompt": "따라서 내린 결정?", "answer": "확장 연기", "alternatives": ["온라인 중단", "매장 축소"], "why": "therefore 뒤 행동"},
+          {"prompt": "병행 조치?", "answer": "영업시간 연장", "alternatives": ["지점 개설", "정상 시간 복구"], "why": "Meanwhile"}
+        ]
+      },
+      {
+        "passage": "Unless you renew by May 1, your pass will expire. You can renew online or by mail. However, mailed applications must arrive by April 25 so that staff can process them in time.",
+        "questions": [
+          {"prompt": "미갱신 결과?", "answer": "이용권 만료", "alternatives": ["자동 연장", "요금 인상"], "why": "Unless는 하지 않으면"},
+          {"prompt": "온라인 최종 기한?", "answer": "5월 1일", "alternatives": ["4월 25일", "5월 2일"], "why": "renew by May 1"},
+          {"prompt": "우편 기준?", "answer": "도착일", "alternatives": ["발송일", "결제일"], "why": "must arrive"},
+          {"prompt": "기한 차이의 목적?", "answer": "처리 시간 확보", "alternatives": ["우편료 할인", "회원 수 제한"], "why": "so that으로 목적 연결"}
+        ]
+      }
+    ]
+  },
+  {
+    "groups": [
+      {
+        "items": [
+          {"marked": "We added a second bus. [This change] reduces waits.", "hint": "앞선 조치"},
+          {"marked": "We hired two aides. [They] start today.", "hint": "사람 복수"},
+          {"marked": "We opened a lab. [It] is upstairs.", "hint": "사물 단수"}
+        ],
+        "criteria": ["배송 횟수 증가 쓰기", "This change로 이점 연결"],
+        "model": "We now deliver twice daily. This change cuts delays."
+      },
+      {
+        "items": [
+          {"marked": "[For example], paper bags are accepted.", "hint": "예시"},
+          {"marked": "[In contrast], plastic bags are banned.", "hint": "대조"},
+          {"marked": "[In short], sort all waste.", "hint": "요약"}
+        ],
+        "criteria": ["새 규칙 소개하기", "구체적 예 하나 쓰기"],
+        "model": "Label all tools. For example, mark each drill with a number."
+      },
+      {
+        "items": [
+          {"marked": "[First], enter your email.", "hint": "최초 절차"},
+          {"marked": "[Next], check your inbox.", "hint": "다음 단계"},
+          {"marked": "[Finally], confirm your account.", "hint": "최종 단계"}
+        ],
+        "criteria": ["두 단계 가입 절차 쓰기", "순서 표현 두 개 사용"],
+        "model": "First, choose a name. Next, enter your email."
+      },
+      {
+        "items": [
+          {"marked": "A map is [attached] to this email.", "hint": "첨부됨"},
+          {"marked": "The link is [below] this paragraph.", "hint": "아래에"},
+          {"marked": "See the [previous] notice for dates.", "hint": "이전의"}
+        ],
+        "criteria": ["첨부물 이름 말하기", "독자에게 확인 요청하기"],
+        "model": "The price list is attached. Please review it."
+      }
+    ],
+    "cases": [
+      {
+        "passage": "Our lobby is being renovated. [A] Visitors should enter through the garage. [B] It will be staffed from eight to six. [C] Outside these hours, call security. Insert “A temporary desk will be set up there.”",
+        "questions": [
+          {"prompt": "삽입 위치?", "answer": "B", "alternatives": ["A", "C"], "why": "there는 차고를 받고 It에 명사 제공"},
+          {"prompt": "there가 가리키는 장소?", "answer": "차고", "alternatives": ["로비", "경비실"], "why": "through the garage"},
+          {"prompt": "삽입 후 It의 대상?", "answer": "임시 안내대", "alternatives": ["보안 전화", "방문객"], "why": "staffed는 인력을 배치한다는 뜻"},
+          {"prompt": "저녁 7시 방문 시?", "answer": "보안팀에 전화", "alternatives": ["로비 이용", "안내대 대기"], "why": "Outside these hours"}
+        ]
+      },
+      {
+        "passage": "We received your returned lamp on Tuesday. Our team found a crack in the base. As a result, we have approved a refund. It should appear on your card statement within a week. Please keep this message until then.",
+        "questions": [
+          {"prompt": "첫 문장 기능?", "answer": "반품 수령 확인", "alternatives": ["결제 요청", "제품 홍보"], "why": "received your returned lamp"},
+          {"prompt": "환불 결정 근거?", "answer": "받침 균열", "alternatives": ["배송 지연", "색상 오류"], "why": "As a result 앞의 원인"},
+          {"prompt": "It의 대상?", "answer": "환불 금액", "alternatives": ["램프", "균열"], "why": "명세에 표시될 대상"},
+          {"prompt": "메일 보관 종료 기준?", "answer": "명세 반영 시", "alternatives": ["화요일 수령 시", "반품 발송 시"], "why": "until then은 반영 시점"}
+        ]
+      }
+    ]
+  },
+  {
+    "groups": [
+      {
+        "items": [
+          {"marked": "Please [review] the terms.", "hint": "검토"},
+          {"marked": "Please [sign] the contract.", "hint": "서명"},
+          {"marked": "Please [return] both copies.", "hint": "반송"}
+        ],
+        "criteria": ["계약 검토 부탁하기", "금요일까지 서명 요청하기"],
+        "model": "Please review the contract and sign it by Friday."
+      },
+      {
+        "items": [
+          {"marked": "Reply [by] Tuesday at the latest.", "hint": "기한"},
+          {"marked": "The offer runs [through] June.", "hint": "6월 말까지 포함"},
+          {"marked": "The office opens [at] eight.", "hint": "정확한 시각"}
+        ],
+        "criteria": ["정오 기한 쓰기", "수신 확인 요청하기"],
+        "model": "Please confirm receipt by noon."
+      },
+      {
+        "items": [
+          {"marked": "[Regarding] your order, we need details.", "hint": "관련 화제"},
+          {"marked": "[Following] our call, I sent a quote.", "hint": "통화에 이어"},
+          {"marked": "[Pending] approval, the order is on hold.", "hint": "승인 대기 중"}
+        ],
+        "criteria": ["지난 회의 언급", "가격표 보낸다고 쓰기"],
+        "model": "Following our meeting, I'm sending the price list."
+      },
+      {
+        "items": [
+          {"marked": "Please [reply] to this message.", "hint": "회신"},
+          {"marked": "Please [copy] the manager on your email.", "hint": "참조에 넣기"},
+          {"marked": "Please [upload] the form to our portal.", "hint": "업로드"}
+        ],
+        "criteria": ["포털로 파일 제출 요청", "메일 첨부 금지 언급"],
+        "model": "Please upload the file to the portal. Do not email it."
+      }
+    ],
+    "cases": [
+      {
+        "passage": "To Jo — Thanks for the draft. Please replace the cover photo but leave the text as it is. Send the revised file to Mei by Wednesday noon and copy me. I'll present it Thursday. — Ana",
+        "questions": [
+          {"prompt": "바꿀 항목?", "answer": "표지 사진", "alternatives": ["본문", "발표일"], "why": "replace the cover photo"},
+          {"prompt": "직접 수신인?", "answer": "Mei", "alternatives": ["Ana", "Jo"], "why": "send to Mei"},
+          {"prompt": "수정본 마감?", "answer": "수요일 정오", "alternatives": ["목요일 정오", "수요일 자정"], "why": "Wednesday noon"},
+          {"prompt": "발표자?", "answer": "Ana", "alternatives": ["Mei", "Jo"], "why": "메일 작성자의 I"}
+        ]
+      },
+      {
+        "passage": "Subject — Venue request. Please hold the hall for June 8. We expect 45 people, including five speakers. By tomorrow, could you quote a lunch price for everyone except the speakers? We'll bring meals for the speakers.",
+        "questions": [
+          {"prompt": "행사일?", "answer": "6월 8일", "alternatives": ["내일", "6월 5일"], "why": "hold the hall for June 8"},
+          {"prompt": "견적 대상 인원?", "answer": "40명", "alternatives": ["45명", "50명"], "why": "전체에서 연사 5명 제외"},
+          {"prompt": "내일까지 요청한 일?", "answer": "가격 안내", "alternatives": ["음식 배달", "연사 확정"], "why": "quote a lunch price"},
+          {"prompt": "연사 식사 준비 주체?", "answer": "메일 발신 측", "alternatives": ["행사장 측", "연사 본인"], "why": "We'll bring meals"}
+        ]
+      }
+    ]
+  },
+  {
+    "groups": [
+      {
+        "items": [
+          {"marked": "The fee is [per] person.", "hint": "인당"},
+          {"marked": "Museum members may enter [free] of charge.", "hint": "무료"},
+          {"marked": "Dinner costs [extra].", "hint": "별도 요금"}
+        ],
+        "criteria": ["인당 가격 명시", "교재비 별도 알리기"],
+        "model": "It's $30 per person. Books cost extra."
+      },
+      {
+        "items": [
+          {"marked": "A [deposit] holds your seat.", "hint": "예약금"},
+          {"marked": "A [refund] follows cancellation.", "hint": "환불"},
+          {"marked": "A [discount] applies to groups.", "hint": "할인"}
+        ],
+        "criteria": ["예약금 액수 말하기", "환불 불가 알리기"],
+        "model": "A $20 deposit is required. It is nonrefundable."
+      },
+      {
+        "items": [
+          {"marked": "Save [up to] 30 percent.", "hint": "최대"},
+          {"marked": "Order [at least] ten copies.", "hint": "최소"},
+          {"marked": "Pay [exactly] five dollars.", "hint": "정확히"}
+        ],
+        "criteria": ["최소 주문 수량 제시", "최대 할인율 언급"],
+        "model": "Order at least ten to save up to 20 percent."
+      },
+      {
+        "items": [
+          {"marked": "The price [covers] materials.", "hint": "포함한다"},
+          {"marked": "The offer [expires] tonight.", "hint": "만료된다"},
+          {"marked": "The discount [applies] to members.", "hint": "적용된다"}
+        ],
+        "criteria": ["회원 전용 혜택 쓰기", "종료 시점 덧붙이기"],
+        "model": "Members get free shipping. The offer ends Friday."
+      }
+    ],
+    "cases": [
+      {
+        "passage": "Bike rental — $8 for the first hour, $5 per additional hour. Helmet included. Add a basket for $2 per rental. Members save $3 on the total. Return all bikes by 6 p.m.",
+        "questions": [
+          {"prompt": "비회원 3시간 기본료?", "answer": "$18", "alternatives": ["$24", "$15"], "why": "8에 5를 두 번 더함"},
+          {"prompt": "기본 제공품?", "answer": "헬멧", "alternatives": ["바구니", "자물쇠"], "why": "Helmet included"},
+          {"prompt": "회원이 바구니 포함 2시간 사용 시?", "answer": "$12", "alternatives": ["$13", "$15"], "why": "8 더하기 5와 2에서 3 차감"},
+          {"prompt": "반납 기한?", "answer": "오후 6시", "alternatives": ["오전 6시", "오후 8시"], "why": "by 6 p.m."}
+        ]
+      },
+      {
+        "passage": "Studio plan — Basic $40 monthly includes four sessions. Extra sessions $12 each. Plus $65 monthly includes eight sessions and a locker. Basic users can rent a locker for $6 monthly. No unused visits carry over.",
+        "questions": [
+          {"prompt": "기본형 6회 비용?", "answer": "$64", "alternatives": ["$52", "$72"], "why": "40에 추가 두 번 24 합산"},
+          {"prompt": "추가 비용 없이 사물함 제공?", "answer": "Plus", "alternatives": ["Basic", "두 상품 모두"], "why": "Plus includes a locker"},
+          {"prompt": "6회와 사물함 이용 시 더 싼 상품의 절약액?", "answer": "$5", "alternatives": ["$1", "$6"], "why": "Basic 70과 Plus 65 비교"},
+          {"prompt": "남은 회차 처리?", "answer": "소멸", "alternatives": ["다음 달 이월", "현금 환불"], "why": "No unused visits carry over"}
+        ]
+      }
+    ]
+  },
+  {
+    "groups": [
+      {
+        "items": [
+          {"marked": "Please [replace] blue with green.", "hint": "교체"},
+          {"marked": "Please [retain] the original size.", "hint": "유지"},
+          {"marked": "Please [remove] the last item.", "hint": "삭제"}
+        ],
+        "criteria": ["색상만 바꾸기", "수량은 유지하도록 쓰기"],
+        "model": "Change the color to red. Keep the quantity the same."
+      },
+      {
+        "items": [
+          {"marked": "The [original] quote was higher.", "hint": "최초의"},
+          {"marked": "The [revised] estimate is lower.", "hint": "수정된"},
+          {"marked": "The [final] invoice is due today.", "hint": "최종의"}
+        ],
+        "criteria": ["기존 견적 언급하기", "수정 견적이 더 비싸다고 쓰기"],
+        "model": "The original quote was $90. The revised one is higher."
+      },
+      {
+        "items": [
+          {"marked": "We agreed [in writing].", "hint": "서면으로"},
+          {"marked": "We met [in person].", "hint": "직접 만나서"},
+          {"marked": "We confirmed [by phone].", "hint": "전화로"}
+        ],
+        "criteria": ["전화로 합의했음을 밝히기", "서면 확인 요청하기"],
+        "model": "We agreed by phone. Please confirm in writing."
+      },
+      {
+        "items": [
+          {"marked": "The order was [split] into two shipments.", "hint": "분할"},
+          {"marked": "The boxes were [combined] into one load.", "hint": "통합"},
+          {"marked": "The parcel was [redirected] to York.", "hint": "목적지 변경"}
+        ],
+        "criteria": ["두 번 나눠 배송한다고 알리기", "첫 발송일 밝히기"],
+        "model": "We'll split the shipment in two. The first part ships Monday."
+      }
+    ],
+    "cases": [
+      {
+        "passage": "Order 71 — 30 notebooks at $4 each. Delivery Tuesday to HQ. • Email — Send ten to the branch instead. Keep the rest at HQ. • Reply — Branch delivery costs $6 extra and arrives a day later. Confirmed.",
+        "questions": [
+          {"prompt": "본사 수량?", "answer": "20권", "alternatives": ["30권", "10권"], "why": "30권에서 지점 몫 제외"},
+          {"prompt": "지점 도착일?", "answer": "수요일", "alternatives": ["화요일", "월요일"], "why": "화요일보다 하루 뒤"},
+          {"prompt": "배송료 포함 총액?", "answer": "$126", "alternatives": ["$120", "$86"], "why": "30권 값에 추가료 6 합산"},
+          {"prompt": "유지된 주문 조건?", "answer": "총수량", "alternatives": ["모든 배송지", "모든 도착일"], "why": "열 권은 추가 주문이 아닌 재배정"}
+        ]
+      },
+      {
+        "passage": "Agenda — Room A, 9:00 Lee, 10:00 Cruz. Room B, 9:00 Ito. • Email — Lee and Cruz will trade times. • Final notice — Room A is closed. All its sessions move to Room C without further time changes. Ito will join Lee as a guest after her own talk ends at 9:45.",
+        "questions": [
+          {"prompt": "최종 9시 C실 연사?", "answer": "Cruz", "alternatives": ["Lee", "Ito"], "why": "시각 교환 후 장소 이동"},
+          {"prompt": "Ito의 첫 발표실?", "answer": "B", "alternatives": ["A", "C"], "why": "폐쇄 대상은 A만"},
+          {"prompt": "Lee 발표에 합류하기까지 여유?", "answer": "15분", "alternatives": ["45분", "60분"], "why": "9시 45분부터 10시"},
+          {"prompt": "10시에 두 사람이 있는 곳?", "answer": "C실", "alternatives": ["B실", "A실"], "why": "Lee의 새 장소에 Ito 합류"}
+        ]
+      }
+    ]
+  }
+]

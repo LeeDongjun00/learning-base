@@ -38,8 +38,9 @@ for (const entry of [manifest.starter, ...manifest.banks]) {
       page.on('response', response => {
         if (response.status() >= 400 && !response.url().endsWith('/favicon.ico')) errors.push(response.url());
       });
-      await page.goto('http://127.0.0.1:4186/');
-      assert.equal(await page.locator('.book').count(), 6);
+      await page.goto('http://127.0.0.1:' + (process.env.LEARNING_BASE_PORT || 4186) + '/');
+      assert.equal(await page.locator('#book-shortcut').getAttribute('href'), '#civil-heading');
+      assert.equal(await page.locator('.book').count(), 11);
       assert.equal(await page.getByRole('region', { name: '9급 공무원' }).getByRole('link').count(), 4);
       assert.equal(await page.getByRole('region', { name: '국가자격시험' }).getByRole('link').count(), 1);
       assert.equal(await page.getByRole('region', { name: '코딩 학습' }).getByRole('link').count(), 1);
@@ -48,10 +49,10 @@ for (const entry of [manifest.starter, ...manifest.banks]) {
         const { y, height, width, bottom } = link.getBoundingClientRect();
         return { y: Math.round(y), height, width, bottom };
       }));
-      assert(books.every(book => book.bottom <= height));
+      assert(books.slice(0,6).every(book => book.bottom <= height));
       if (covers) {
         const rows = [...new Set(books.map(book => book.y))];
-        assert.deepEqual(rows.map(y => books.filter(book => book.y === y).length), [4, 2]);
+        assert.deepEqual(rows.map(y => books.filter(book => book.y === y).length), [4, 2, 3, 2]);
         assert(books.every(book => book.height >= 195 && Math.abs(book.width / book.height - .67) < .01));
       }
       await page.screenshot({ path: path.join(__dirname, 'library-' + name + '.png') });
@@ -72,6 +73,7 @@ for (const entry of [manifest.starter, ...manifest.banks]) {
         }
         await page.getByRole('link', { name: '내 서재' }).click();
         await page.locator('h1').waitFor();
+        assert.equal(new URL(await page.locator('#book-shortcut').getAttribute('href')).searchParams.get('book'), slug);
         console.log(name, slug, 'OK');
       }
       await page.locator('.algorithm').click();
@@ -86,7 +88,8 @@ for (const entry of [manifest.starter, ...manifest.banks]) {
       await algorithm.getByRole('button', { name: '다음 문제' }).click();
       await algorithm.getByText('입문 문제 · 2 / 24').waitFor();
       await page.getByRole('link', { name: '내 서재' }).click();
-      await page.locator('.algorithm').click();
+      await page.reload();
+      await page.getByRole('link', { name: '알고리즘 다시 열기' }).click();
       await algorithm.getByRole('button', { name: '이어서 풀기' }).click();
       await algorithm.getByText('입문 문제 · 2 / 24').waitFor();
       await algorithm.getByRole('button', { name: '이전 문제' }).click();

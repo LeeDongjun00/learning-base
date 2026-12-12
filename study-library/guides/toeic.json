@@ -1,0 +1,880 @@
+{
+  "title": "토익 학습",
+  "lang": "en",
+  "chapters": [
+    {
+      "id": 1,
+      "title": "사진 묘사 · 자세와 배치",
+      "lesson": "Part 1 연습에서는 사람의 동작, 사물의 상태, 공간 관계를 나누어 본다. be stacking은 쌓는 중이고 are stacked는 이미 쌓인 상태다. 교재의 도해는 배치 단서를 읽는 연습에 쓴다.",
+      "tip": "beside와 behind를 바꿔 말하면 물건 이름이 전부 맞아도 틀린 묘사다. 그림을 먼저 관찰한 뒤 음성 선택지를 듣자.",
+      "examples": [
+        {
+          "marked": "A clerk is [reaching for] a folder.",
+          "ko": "직원이 서류철을 집으려고 손을 뻗고 있다."
+        },
+        {
+          "marked": "Several crates are [stacked] near the door.",
+          "ko": "상자 여러 개가 문 근처에 쌓여 있다."
+        },
+        {
+          "marked": "A ladder is [leaning against] the wall.",
+          "ko": "사다리가 벽에 기대어 있다."
+        },
+        {
+          "marked": "Both chairs are [unoccupied].",
+          "ko": "두 의자가 모두 비어 있다."
+        },
+        {
+          "marked": "A cart is [parked beside] the counter.",
+          "ko": "수레가 카운터 옆에 세워져 있다."
+        },
+        {
+          "marked": "A sign is [suspended above] the aisle.",
+          "ko": "표지판이 통로 위에 매달려 있다."
+        },
+        {
+          "marked": "A worker is [wiping] a shelf.",
+          "ko": "작업자가 선반을 닦고 있다."
+        },
+        {
+          "marked": "The bins are arranged [in a row].",
+          "ko": "통들이 한 줄로 놓여 있다."
+        }
+      ],
+      "transfer": {
+        "prompt": "도해를 보고 음성 A–C 중 보이는 배치를 고르자.",
+        "answer": "B",
+        "alternatives": [
+          "A",
+          "C"
+        ],
+        "why": "B는 상자가 테이블 아래에 있다는 묘사다. 의자 위와 탁자 위는 그림과 다르다."
+      },
+      "production": {
+        "prompt": "빈 의자 옆에 수레가 멈춰 있는 장면을 영어 한 문장으로 묘사하자.",
+        "model": "A cart is parked beside an empty chair.",
+        "criteria": "수레가 정지한 상태를 표현했다 / 빈 의자와의 위치 관계를 말했다."
+      },
+      "exam": {
+        "prompt": "관리자가 작업을 마친 뒤 아무도 없는 창고에 상자가 쌓여 있다. 어떤 묘사가 맞나?",
+        "answer": "Boxes are stacked in the storage room.",
+        "alternatives": [
+          "A worker is stacking boxes.",
+          "Boxes are being carried outside."
+        ],
+        "why": "사람이 작업 중이라는 단서가 없으므로 결과 상태인 are stacked가 맞다."
+      },
+      "examB": {
+        "prompt": "방송에서 묘사한 쟁반의 상태와 맞는 문장은?",
+        "answer": "Some trays are on a counter.",
+        "alternatives": [
+          "A server is lifting a tray.",
+          "A customer is returning a tray."
+        ],
+        "why": "위치를 설명하는 are on과 진행 동작인 is lifting, is returning을 구별한다.",
+        "audio": "assessment-1",
+        "passage": "There are several trays on the counter by the window. No one is handling them at the moment."
+      }
+    },
+    {
+      "id": 2,
+      "title": "질의응답 · 의문사의 신호",
+      "lesson": "Part 2에서는 첫 단어로 답의 종류를 예측한다. When은 시점, how long은 기간, how often은 빈도다. 숫자가 들려도 단위를 확인한다.",
+      "tip": "질문에 나온 낱말을 되풀이한 응답이 정답이라고 가정하지 않는다. Where 질문에 장소를 아는 사람을 알려 주는 간접 답도 가능하다.",
+      "examples": [
+        {
+          "marked": "[How often] is the filter replaced?",
+          "ko": "필터는 얼마나 자주 교체하나요?"
+        },
+        {
+          "marked": "[How long] will the inspection take?",
+          "ko": "점검에 얼마나 걸리나요?"
+        },
+        {
+          "marked": "[By when] do you need the draft?",
+          "ko": "초안이 언제까지 필요한가요?"
+        },
+        {
+          "marked": "[Which entrance] should visitors use?",
+          "ko": "방문객은 어느 출입구를 써야 하나요?"
+        },
+        {
+          "marked": "[Who handles] international orders?",
+          "ko": "해외 주문은 누가 담당하나요?"
+        },
+        {
+          "marked": "It runs [every other day].",
+          "ko": "하루 걸러 한 번 운행합니다."
+        },
+        {
+          "marked": "Ask Mei; she [booked the room].",
+          "ko": "메이에게 물어보세요. 그분이 방을 예약했어요."
+        },
+        {
+          "marked": "[No later than] noon, please.",
+          "ko": "늦어도 정오까지 부탁해요."
+        }
+      ],
+      "transfer": {
+        "prompt": "음성 질문을 듣고 질문자가 원하는 정보에 답하자.",
+        "answer": "About forty minutes.",
+        "alternatives": [
+          "In Room 40.",
+          "Every Friday."
+        ],
+        "why": "How long은 지속 시간을 물으므로 약 40분이라는 답이 맞다."
+      },
+      "production": {
+        "prompt": "점검 빈도를 묻고 2주에 한 번이라고 답하는 두 줄을 쓰자.",
+        "model": "How often do you inspect the lift? Every two weeks.",
+        "criteria": "How often으로 빈도를 물었다 / 간격을 두 주로 답했다."
+      },
+      "exam": {
+        "prompt": "Which desk accepts returns?에 정보가 되는 간접 답변은?",
+        "answer": "The guard can point it out.",
+        "alternatives": [
+          "I left the package on my desk.",
+          "The desk closes at five today."
+        ],
+        "why": "직접 위치를 몰라도 경비원이 알려 줄 수 있다는 답은 질문 의도에 맞는다."
+      },
+      "examB": {
+        "prompt": "음성 속 질문에 가장 알맞은 간접 답은?",
+        "answer": "The label shows the destination.",
+        "alternatives": [
+          "The shipment arrived last night.",
+          "The crate weighs forty pounds."
+        ],
+        "why": "Where는 목적지를 묻는다. 목적지를 확인할 방법을 알려 주는 표지를 보라는 답이 맞다.",
+        "audio": "assessment-2",
+        "passage": "Where should I send this crate?"
+      }
+    },
+    {
+      "id": 3,
+      "title": "짧은 대화 · 목적과 다음 행동",
+      "lesson": "Part 3 대화에서는 문제 제기, 제안, 합의의 순서를 추적한다. 첫 화자의 바람과 두 사람이 합의한 조치를 분리해 메모한다.",
+      "tip": "I was going to는 이전 계획이다. 뒤의 but・instead・first가 계획을 바꿀 수 있다. 다음 행동을 묻는다면 마지막 합의와 주체를 확인한다.",
+      "examples": [
+        {
+          "marked": "The printer is [out of toner].",
+          "ko": "프린터의 토너가 떨어졌어요."
+        },
+        {
+          "marked": "I was [about to leave].",
+          "ko": "저는 막 떠나려던 참이었어요."
+        },
+        {
+          "marked": "Could we [switch rooms]?",
+          "ko": "방을 바꿀 수 있을까요?"
+        },
+        {
+          "marked": "The courier [hasn't arrived yet].",
+          "ko": "배송 기사가 아직 도착하지 않았어요."
+        },
+        {
+          "marked": "I'll [call the supplier] first.",
+          "ko": "제가 먼저 공급업체에 전화할게요."
+        },
+        {
+          "marked": "Let's [hold off on] printing.",
+          "ko": "인쇄를 잠시 보류합시다."
+        },
+        {
+          "marked": "Mina will [pick up] the samples.",
+          "ko": "미나가 샘플을 찾으러 갈 거예요."
+        },
+        {
+          "marked": "I'll [keep you posted].",
+          "ko": "진전이 있으면 계속 알려 드릴게요."
+        }
+      ],
+      "transfer": {
+        "prompt": "음성 대화에서 서명이 필요한 쪽을 가진 사람이 지금 하기로 한 일은?",
+        "answer": "Email the signed page.",
+        "alternatives": [
+          "Wait for the paper copy.",
+          "Send the file by courier."
+        ],
+        "why": "택배를 기다리는 대신 서명한 쪽을 이메일로 보내기로 한다."
+      },
+      "production": {
+        "prompt": "배송이 늦었다고 알리고 내가 먼저 창고에 전화하겠다고 말하자.",
+        "model": "The shipment is late. I'll call the warehouse first.",
+        "criteria": "문제를 밝혔다 / 누가 무엇을 먼저 할지 명시했다."
+      },
+      "exam": {
+        "prompt": "“I could book a taxi.” “Actually, the shuttle is here. Let's take that.” 결론은?",
+        "answer": "Use the shuttle.",
+        "alternatives": [
+          "Call a taxi instead.",
+          "Wait for a later ride."
+        ],
+        "why": "Actually 뒤에서 기존 제안을 수정하고 that은 셔틀을 가리킨다."
+      },
+      "examB": {
+        "prompt": "두 사람이 최종적으로 선택한 해결책은?",
+        "answer": "Borrow chairs from upstairs.",
+        "alternatives": [
+          "Move guests to another hall.",
+          "Order more seats for tomorrow."
+        ],
+        "why": "추가 의자가 있는 위층에서 빌리기로 했다. 방을 바꾸지는 않는다.",
+        "audio": "assessment-3",
+        "passage": "We're six chairs short. Should we change rooms? No, there are plenty of spare chairs upstairs. Let's borrow some. Good idea. I'll get them now."
+      }
+    },
+    {
+      "id": 4,
+      "title": "공지 듣기 · 대상과 예외",
+      "lesson": "Part 4 한 화자 담화에서는 첫 문장으로 청중과 목적을 파악하고 변경 시각·장소·예외를 적는다. 날짜가 여러 번 나오면 각 날짜에 동사를 붙인다.",
+      "tip": "until은 상태가 이어지는 끝, by는 행동을 마쳐야 하는 기한이다. ‘언제까지 닫혀 있는가’와 ‘언제까지 제출하는가’는 성격이 다르다.",
+      "examples": [
+        {
+          "marked": "The lobby will [remain closed] until noon.",
+          "ko": "로비는 정오까지 계속 닫힙니다."
+        },
+        {
+          "marked": "Please [use the side gate].",
+          "ko": "옆문을 이용해 주세요."
+        },
+        {
+          "marked": "The tour [resumes at] two.",
+          "ko": "견학은 두 시에 재개됩니다."
+        },
+        {
+          "marked": "This notice is [for exhibitors].",
+          "ko": "이 공지는 전시 참가업체 대상입니다."
+        },
+        {
+          "marked": "[Except for] staff, everyone must register.",
+          "ko": "직원을 제외한 모두가 등록해야 합니다."
+        },
+        {
+          "marked": "Please arrive [ahead of time].",
+          "ko": "미리 도착해 주세요."
+        },
+        {
+          "marked": "A replacement bus is [on its way].",
+          "ko": "대체 버스가 오는 중입니다."
+        },
+        {
+          "marked": "Keep your badge [visible].",
+          "ko": "명찰이 보이게 해 주세요."
+        }
+      ],
+      "transfer": {
+        "prompt": "방송을 듣고 오전에 오는 방문객이 이용할 입구를 고르자.",
+        "answer": "The garden entrance.",
+        "alternatives": [
+          "The main entrance.",
+          "The loading bay."
+        ],
+        "why": "정문은 정오까지 닫히고 방문객에게 정원 입구를 안내한다."
+      },
+      "production": {
+        "prompt": "전시장 B가 두 시까지 닫히며 그동안 A를 이용하라는 안내를 쓰자.",
+        "model": "Hall B is closed until two. Please use Hall A in the meantime.",
+        "criteria": "폐쇄 종료 시각을 제시했다 / 대체 장소를 안내했다."
+      },
+      "exam": {
+        "prompt": "“Please send requests by Tuesday. The desk stays open until Friday.” 요청 마감은?",
+        "answer": "Tuesday",
+        "alternatives": [
+          "Friday",
+          "The following Monday"
+        ],
+        "why": "send와 결합한 by Tuesday가 제출 기한이다."
+      },
+      "examB": {
+        "prompt": "방송을 들은 야간 근무자가 금요일에 할 일은?",
+        "answer": "Enter through the rear gate.",
+        "alternatives": [
+          "Use the front gate as usual.",
+          "Wait outside until Saturday."
+        ],
+        "why": "야간 근무자는 rear gate를 이용하고 주간 근무자는 평소와 같다.",
+        "audio": "assessment-4",
+        "passage": "On Friday the front gate will close at six in the evening. Day staff can enter as usual. Night shift employees should use the rear gate instead."
+      }
+    },
+    {
+      "id": 5,
+      "title": "듣기와 일정표 대조",
+      "lesson": "음성에서 행의 단서를 듣고 표에서 해당 행의 열을 찾는 두 단계 문제다. 원래 시간표와 방송의 변경 사항을 따로 적는다.",
+      "tip": "시간이 30분 밀려도 방은 그대로일 수 있다. 방송이 명시한 항목만 갱신하고 나머지는 표에서 읽는다.",
+      "examples": [
+        {
+          "marked": "The seminar [has been moved] to Friday.",
+          "ko": "세미나가 금요일로 옮겨졌습니다."
+        },
+        {
+          "marked": "Room numbers [remain unchanged].",
+          "ko": "호실 번호는 그대로입니다."
+        },
+        {
+          "marked": "The afternoon talk [starts later].",
+          "ko": "오후 강연이 더 늦게 시작합니다."
+        },
+        {
+          "marked": "Only the [opening session] is delayed.",
+          "ko": "개막 세션만 지연됩니다."
+        },
+        {
+          "marked": "Please check the [revised schedule].",
+          "ko": "수정된 시간표를 확인하세요."
+        },
+        {
+          "marked": "The workshop will [run twice].",
+          "ko": "워크숍은 두 차례 열립니다."
+        },
+        {
+          "marked": "Badges are available [at registration].",
+          "ko": "명찰은 등록처에서 받을 수 있습니다."
+        },
+        {
+          "marked": "Lunch is [included in] the fee.",
+          "ko": "점심이 요금에 포함돼 있습니다."
+        }
+      ],
+      "transfer": {
+        "prompt": "방송과 행사표를 함께 보고 변경 후 Design Lab의 시작 시각과 장소를 고르자.",
+        "answer": "10:30 · Cedar",
+        "alternatives": [
+          "10:00 · Cedar",
+          "11:30 · Pine"
+        ],
+        "why": "표의 10시에 방송의 30분 지연을 더한다. 호실 Cedar는 유지된다."
+      },
+      "production": {
+        "prompt": "10시 워크숍이 15분 늦춰지고 장소는 그대로라고 공지하자.",
+        "model": "The ten o'clock workshop will start at ten fifteen in the same room.",
+        "criteria": "새 시각을 정확히 계산했다 / 장소가 같다고 밝혔다."
+      },
+      "exam": {
+        "prompt": "표에 Talk 14:00 · Birch라고 적혔다. “Same time, but in Maple.” 최종 정보는?",
+        "answer": "14:00 · Maple",
+        "alternatives": [
+          "14:00 · Birch",
+          "15:00 · Maple"
+        ],
+        "why": "same time은 시간을 유지하고 but in Maple이 장소만 교체한다."
+      },
+      "examB": {
+        "prompt": "기존 표는 9:00 Train / 9:20 Bus / 9:45 Ferry 순이다. 안내 후 가장 먼저 출발하는 편은?",
+        "answer": "The bus.",
+        "alternatives": [
+          "The train.",
+          "The ferry."
+        ],
+        "why": "열차는 9시 30분, 버스는 9시 20분 그대로이고 배는 취소됐다.",
+        "audio": "assessment-5",
+        "passage": "The train will depart thirty minutes late. The bus will run on schedule. The ferry has been canceled."
+      }
+    },
+    {
+      "id": 6,
+      "title": "빈칸 문법 · 품사 자리",
+      "lesson": "Part 5에서는 번역 전에 빈칸의 자리를 본다. 관사와 명사 사이에는 형용사, 일반동사의 방식을 꾸미는 자리에는 부사가 흔하다.",
+      "tip": "형태가 비슷한 successful과 successfully를 바꿔 넣고 무엇을 꾸미는지 확인한다. be 뒤라도 수동·진행 여부에 따라 다른 형태가 온다.",
+      "examples": [
+        {
+          "marked": "We received a [written] estimate.",
+          "ko": "우리는 서면 견적을 받았습니다."
+        },
+        {
+          "marked": "The device works [reliably].",
+          "ko": "그 장치는 안정적으로 작동합니다."
+        },
+        {
+          "marked": "Her [proposal] was accepted.",
+          "ko": "그녀의 제안이 승인되었습니다."
+        },
+        {
+          "marked": "Please respond [promptly].",
+          "ko": "신속히 답해 주세요."
+        },
+        {
+          "marked": "The team was [successful].",
+          "ko": "팀은 성공을 거뒀습니다."
+        },
+        {
+          "marked": "The package was [carefully] sealed.",
+          "ko": "소포는 조심스럽게 밀봉됐습니다."
+        },
+        {
+          "marked": "We need a [detailed] report.",
+          "ko": "상세한 보고서가 필요합니다."
+        },
+        {
+          "marked": "[Attendance] is required.",
+          "ko": "참석은 필수입니다."
+        }
+      ],
+      "transfer": {
+        "prompt": "The technician checked the wiring（　）. 알맞은 형태는?",
+        "answer": "thoroughly",
+        "alternatives": [
+          "thorough",
+          "thoroughness"
+        ],
+        "why": "동사 checked가 어떻게 이루어졌는지 수식하므로 부사가 필요하다."
+      },
+      "production": {
+        "prompt": "efficient와 efficiently를 각각 한 번 사용해 팀과 작업 방식을 설명하자.",
+        "model": "Our team is efficient. We process orders efficiently.",
+        "criteria": "형용사로 팀의 성질을 설명했다 / 부사로 처리 방식을 설명했다."
+      },
+      "exam": {
+        "prompt": "The board approved the（　）of a new branch. 빈칸은?",
+        "answer": "opening",
+        "alternatives": [
+          "openly",
+          "opened"
+        ],
+        "why": "the 뒤에서 of구를 이끄는 명사 역할의 opening이 맞다."
+      },
+      "examB": {
+        "prompt": "The committee found the proposal unusually (　).",
+        "answer": "persuasive",
+        "alternatives": [
+          "persuasion",
+          "persuasively"
+        ],
+        "why": "find의 목적격 보어로 형용사가 필요하다. unusually가 그 정도를 수식한다."
+      }
+    },
+    {
+      "id": 7,
+      "title": "동사 · 태와 시점",
+      "lesson": "주어가 행동을 하는지 받는지 확인해 능동과 수동을 가른다. 완료 여부를 표시하는 already, since와 과거의 특정 시점 yesterday를 따로 본다.",
+      "tip": "since는 시작점, for는 기간이다. 현재완료의 계속 의미를 연습할 때 시작일을 기간으로 바꿔 같은 사실을 다시 표현해 보자.",
+      "examples": [
+        {
+          "marked": "The invoice [was sent] yesterday.",
+          "ko": "청구서는 어제 발송됐습니다."
+        },
+        {
+          "marked": "We [have used] this system since May.",
+          "ko": "우리는 5월부터 이 시스템을 써 왔습니다."
+        },
+        {
+          "marked": "The team [launched] the app last week.",
+          "ko": "팀은 지난주 앱을 출시했습니다."
+        },
+        {
+          "marked": "All orders [are checked] twice.",
+          "ko": "모든 주문은 두 번 확인됩니다."
+        },
+        {
+          "marked": "The lift [is being repaired].",
+          "ko": "승강기는 수리 중입니다."
+        },
+        {
+          "marked": "Sales [have increased] this quarter.",
+          "ko": "이번 분기에 매출이 증가했습니다."
+        },
+        {
+          "marked": "The store [will reopen] tomorrow.",
+          "ko": "매장은 내일 다시 엽니다."
+        },
+        {
+          "marked": "The guests [had left] before noon that day.",
+          "ko": "그날 정오 전에는 손님들이 이미 떠난 상태였습니다."
+        }
+      ],
+      "transfer": {
+        "prompt": "The keys（　）to reception yesterday. 알맞은 동사는?",
+        "answer": "were returned",
+        "alternatives": [
+          "have returned",
+          "are returning"
+        ],
+        "why": "열쇠는 반환된 대상이고 yesterday가 과거를 지정한다."
+      },
+      "production": {
+        "prompt": "기계가 현재 점검 중이며 내일 다시 가동될 것이라고 쓰자.",
+        "model": "The machine is being inspected. It will operate again tomorrow.",
+        "criteria": "현재 진행 중인 수동을 표현했다 / 미래 가동을 언급했다."
+      },
+      "exam": {
+        "prompt": "We have rented this room（　）three years. 기간을 이끄는 말은?",
+        "answer": "for",
+        "alternatives": [
+          "since",
+          "during the"
+        ],
+        "why": "three years는 길이이므로 for와 결합한다."
+      },
+      "examB": {
+        "prompt": "By the time the doors opened, all tickets (　).",
+        "answer": "had been sold",
+        "alternatives": [
+          "have been selling",
+          "will be sold"
+        ],
+        "why": "과거의 개장보다 앞서 판매가 끝났고 표가 팔린 대상이므로 과거완료 수동태다."
+      }
+    },
+    {
+      "id": 8,
+      "title": "연결어와 논리",
+      "lesson": "절을 이끄는 because·although 뒤에는 주어와 동사가 온다. 전치사인 because of·despite 뒤에는 명사구가 온다.",
+      "tip": "같은 형태의 빈칸이라도 원인인지 양보인지 읽어야 한다. ‘지연 때문에 늦음’과 ‘지연에도 제시간’은 논리가 반대다.",
+      "examples": [
+        {
+          "marked": "[Despite] the rain, we left on time.",
+          "ko": "비가 왔는데도 정시에 출발했습니다."
+        },
+        {
+          "marked": "[Because of] fog, the flight was delayed.",
+          "ko": "안개 때문에 비행기가 지연됐습니다."
+        },
+        {
+          "marked": "[Although] the room was small, it was bright.",
+          "ko": "방은 작았지만 밝았습니다."
+        },
+        {
+          "marked": "[Unless] you register, you cannot enter.",
+          "ko": "등록하지 않으면 들어갈 수 없습니다."
+        },
+        {
+          "marked": "Call us [before] you travel.",
+          "ko": "출발하기 전에 전화하세요."
+        },
+        {
+          "marked": "Sales rose; [however], costs rose too.",
+          "ko": "매출은 증가했지만 비용도 늘었습니다."
+        },
+        {
+          "marked": "The item was damaged, [so] we replaced it.",
+          "ko": "상품이 손상되어 교체했습니다."
+        },
+        {
+          "marked": "[During] the break, coffee was served.",
+          "ko": "휴식 시간에 커피가 제공됐습니다."
+        }
+      ],
+      "transfer": {
+        "prompt": "（　）the short notice, all guests attended. 논리와 문법이 맞는 말은?",
+        "answer": "Despite",
+        "alternatives": [
+          "Although",
+          "Because"
+        ],
+        "why": "뒤가 명사구이고 촉박한 공지에도 전원 참석했다는 양보 관계다."
+      },
+      "production": {
+        "prompt": "because 절을 because of 명사구로 바꿔 폭설로 가게가 닫혔다고 두 번 쓰자.",
+        "model": "The store closed because it snowed heavily. The store closed because of heavy snow.",
+        "criteria": "because 뒤에 절을 썼다 / because of 뒤에 명사구를 썼다."
+      },
+      "exam": {
+        "prompt": "（　）the manager approves it, we cannot issue a refund. 승인 없이는 환불 불가라면?",
+        "answer": "Unless",
+        "alternatives": [
+          "Because of",
+          "Despite"
+        ],
+        "why": "승인이 이루어지는 경우를 제외한다는 조건을 절로 나타낸다."
+      },
+      "examB": {
+        "prompt": "The permit is valid (　) the holder remains employed here.",
+        "answer": "as long as",
+        "alternatives": [
+          "in spite of",
+          "due to"
+        ],
+        "why": "완전한 절을 받아 유효 조건을 나타내는 표현은 as long as다."
+      }
+    },
+    {
+      "id": 9,
+      "title": "문단 완성 · 지시와 흐름",
+      "lesson": "Part 6에서는 빈칸 앞뒤 문장과 문서 목적을 함께 읽는다. This change가 가리킬 변경 사실이 앞에 있어야 한다. 문장 삽입은 앞 문장과 다음 문장을 모두 연결해야 한다.",
+      "tip": "first・then은 순서, instead는 대체다. 대안이 제시될 때는 앞에 실행하기 어려워진 원래 계획이 있는지 확인한다.",
+      "examples": [
+        {
+          "marked": "[This change] takes effect on Monday.",
+          "ko": "이 변경은 월요일에 시행됩니다."
+        },
+        {
+          "marked": "[In addition], staff receive a discount.",
+          "ko": "추가로 직원은 할인을 받습니다."
+        },
+        {
+          "marked": "[Instead], send the form by mail.",
+          "ko": "그 대신 양식을 우편으로 보내세요."
+        },
+        {
+          "marked": "[For example], receipts may be scanned.",
+          "ko": "예를 들어 영수증을 스캔할 수 있습니다."
+        },
+        {
+          "marked": "[As a result], delivery took longer.",
+          "ko": "그 결과 배송에 더 오래 걸렸습니다."
+        },
+        {
+          "marked": "[Meanwhile], the shop will remain open.",
+          "ko": "그동안 가게는 계속 엽니다."
+        },
+        {
+          "marked": "[Once approved], the design goes to print.",
+          "ko": "승인되면 디자인이 인쇄에 들어갑니다."
+        },
+        {
+          "marked": "Thank you for your [patience].",
+          "ko": "기다려 주셔서 감사합니다."
+        }
+      ],
+      "transfer": {
+        "prompt": "“Our booking site is offline.（　）Our team will confirm your request by phone.” 빈칸 문장은?",
+        "answer": "Please call the desk to reserve a seat.",
+        "alternatives": [
+          "Check our website to confirm your booking.",
+          "Please bring a ticket to collect your seat number."
+        ],
+        "why": "사이트 장애를 해결할 대체 예약 방식이 필요하고 다음 문장의 전화 확인과 연결된다."
+      },
+      "production": {
+        "prompt": "새 출입구 사용을 알리고 This change로 시행일을 연결하자.",
+        "model": "Please use the east entrance. This change takes effect on Friday.",
+        "criteria": "변경 행동을 먼저 제시했다 / This change가 가리키는 내용과 시행일이 분명하다."
+      },
+      "exam": {
+        "prompt": "“We doubled the number of tills.（　）, lines are now shorter.” 인과관계를 잇는 표현은?",
+        "answer": "As a result",
+        "alternatives": [
+          "For instance",
+          "Nevertheless"
+        ],
+        "why": "계산대 증가로 대기열이 줄었다는 결과다."
+      },
+      "examB": {
+        "prompt": "Please save your work. (　) The system will be unavailable for an hour afterward. 가장 자연스러운 연결은?",
+        "answer": "A restart is scheduled for noon.",
+        "alternatives": [
+          "A new editor joined us in June.",
+          "The user guide is now online."
+        ],
+        "why": "저장 요청과 이후 접속 중단의 원인을 모두 설명하는 것은 재시작 일정이다."
+      }
+    },
+    {
+      "id": 10,
+      "title": "이메일 독해 · 요청과 기한",
+      "lesson": "Part 7 이메일에서는 보낸 사람, 요청받은 사람, 제출물, 기한을 추린다. 첨부 파일이 ‘검토할 자료’인지 ‘제출할 자료’인지 동사를 기준으로 구분한다.",
+      "tip": "by Thursday와 on Thursday는 다르다. 전자는 목요일까지, 후자는 목요일 당일이다. 회신을 요구하는지 단순 알림인지도 확인한다.",
+      "examples": [
+        {
+          "marked": "Please [review] the attached proof.",
+          "ko": "첨부한 교정본을 검토해 주세요."
+        },
+        {
+          "marked": "[Confirm receipt] by Thursday.",
+          "ko": "목요일까지 수신을 확인해 주세요."
+        },
+        {
+          "marked": "I have [attached] the floor plan.",
+          "ko": "평면도를 첨부했습니다."
+        },
+        {
+          "marked": "Please [forward] this to your team.",
+          "ko": "이 내용을 팀에 전달하세요."
+        },
+        {
+          "marked": "We will [cover] the shipping cost.",
+          "ko": "배송비는 저희가 부담합니다."
+        },
+        {
+          "marked": "[No action] is required today.",
+          "ko": "오늘은 조치가 필요 없습니다."
+        },
+        {
+          "marked": "Let me know [whether] you can attend.",
+          "ko": "참석할 수 있는지 알려 주세요."
+        },
+        {
+          "marked": "The quote is [valid through] Friday.",
+          "ko": "견적은 금요일까지 유효합니다."
+        }
+      ],
+      "transfer": {
+        "prompt": "“Attached is the menu. Send only your guest count by noon.” 정오까지 보낼 것은?",
+        "answer": "Number of guests.",
+        "alternatives": [
+          "A revised dinner menu.",
+          "Payment information."
+        ],
+        "why": "메뉴는 받은 자료이고 send의 목적어는 인원수다."
+      },
+      "production": {
+        "prompt": "메뉴를 첨부했다고 전하고 수요일까지 선택 결과를 요청하는 이메일 두 줄을 쓰자.",
+        "model": "I've attached the menu. Please send your selection by Wednesday.",
+        "criteria": "첨부한 자료를 명시했다 / 회신 내용과 기한을 썼다."
+      },
+      "exam": {
+        "prompt": "“Your badge is ready. Collect it on Monday; no reply is needed.” 필요한 행동은?",
+        "answer": "Pick up the badge on Monday.",
+        "alternatives": [
+          "Reply to the sender by Sunday.",
+          "Send another photo on Monday."
+        ],
+        "why": "수령만 요청했고 no reply로 회신 의무를 제외했다."
+      },
+      "examB": {
+        "prompt": "“Send the signed contract today. We can wait until Friday for the deposit.” What cannot wait?",
+        "answer": "The signed agreement.",
+        "alternatives": [
+          "The deposit payment.",
+          "The bank confirmation."
+        ],
+        "why": "contract와 agreement는 여기서 같은 서류다. 유예되는 것은 보증금이다."
+      }
+    },
+    {
+      "id": 11,
+      "title": "광고와 요금표",
+      "lesson": "가격표의 단가·최소 수량·할인 적용 범위를 읽는다. per person은 인당, per group은 단체당이다. 포함 항목과 별도 비용을 합산한다.",
+      "tip": "at least는 경계를 포함하지만 more than은 포함하지 않는다. 10명부터인지 11명부터인지 실제 숫자로 대입해 확인한다.",
+      "examples": [
+        {
+          "marked": "Rates are [per person].",
+          "ko": "요금은 1인당입니다."
+        },
+        {
+          "marked": "Shipping is [included].",
+          "ko": "배송비는 포함돼 있습니다."
+        },
+        {
+          "marked": "A deposit is [required].",
+          "ko": "예약금이 필요합니다."
+        },
+        {
+          "marked": "Orders of [at least] ten qualify.",
+          "ko": "10개 이상 주문하면 대상이 됩니다."
+        },
+        {
+          "marked": "The offer is [limited to] members.",
+          "ko": "이 혜택은 회원에게 한정됩니다."
+        },
+        {
+          "marked": "Tickets are [nonrefundable].",
+          "ko": "표는 환불되지 않습니다."
+        },
+        {
+          "marked": "Children enter [free of charge].",
+          "ko": "어린이는 무료로 입장합니다."
+        },
+        {
+          "marked": "Rentals cost five dollars [per hour].",
+          "ko": "대여료는 시간당 5달러입니다."
+        }
+      ],
+      "transfer": {
+        "prompt": "광고에 “$12 per person, $9 each for groups of at least six.” 여섯 명의 총액은?",
+        "answer": "$54",
+        "alternatives": [
+          "$72",
+          "$63"
+        ],
+        "why": "여섯 명도 at least six를 충족하므로 6×9달러다."
+      },
+      "production": {
+        "prompt": "세 명 이상이면 1인당 8달러, 그 미만은 10달러라는 안내를 쓰자.",
+        "model": "Admission is $10 per person, or $8 each for groups of three or more.",
+        "criteria": "기본 단가를 밝혔다 / 할인 경계와 할인 단가를 함께 썼다."
+      },
+      "exam": {
+        "prompt": "“Free delivery on orders over $50. Otherwise $4.” 상품 합계가 정확히 $50면 결제 총액은?",
+        "answer": "$54",
+        "alternatives": [
+          "$50",
+          "$46"
+        ],
+        "why": "over는 초과이므로 정확히 50달러에는 배송료 4달러가 붙는다."
+      },
+      "examB": {
+        "prompt": "“Workshop $60. Early registration saves $12. Members get another $5 off.” 조기 등록 회원 2명의 합계는?",
+        "answer": "$86",
+        "alternatives": [
+          "$96",
+          "$106"
+        ],
+        "why": "another는 중복 할인이다. 1인당 60에서 12와 5를 빼고 두 배로 계산한다."
+      }
+    },
+    {
+      "id": 12,
+      "title": "복수 문서 · 변경 후 추론",
+      "lesson": "서로 다른 문서에서 예약 번호나 이름으로 같은 건을 먼저 찾는다. 이전 확인서와 새 이메일을 대조해 바뀐 항목만 수정한다.",
+      "tip": "연결 정보 하나가 빠지면 단순 복사가 된다. ‘누가 어떤 조건으로 예약했고, 후속 메시지가 어느 조건을 바꿨나’를 문장으로 적어 보자.",
+      "examples": [
+        {
+          "marked": "The booking is [under] Lee.",
+          "ko": "예약은 이 씨 이름으로 되어 있습니다."
+        },
+        {
+          "marked": "Please [refer to] order 82.",
+          "ko": "주문 82번을 참조하세요."
+        },
+        {
+          "marked": "The date [stays the same].",
+          "ko": "날짜는 그대로입니다."
+        },
+        {
+          "marked": "We [upgraded] your room.",
+          "ko": "객실을 상향 변경해 드렸습니다."
+        },
+        {
+          "marked": "The change [applies only to] lunch.",
+          "ko": "변경은 점심에만 적용됩니다."
+        },
+        {
+          "marked": "We can [waive] the extra fee.",
+          "ko": "추가 요금을 면제할 수 있습니다."
+        },
+        {
+          "marked": "Both messages [mention] the same client.",
+          "ko": "두 메시지는 같은 고객을 언급합니다."
+        },
+        {
+          "marked": "Please [retain] the original receipt.",
+          "ko": "원본 영수증을 보관하세요."
+        }
+      ],
+      "transfer": {
+        "prompt": "확인서 “Order 16: 8 blue cups, pickup Wed.” 후속 메일 “For 16, make them green. Same pickup.” 최종 주문은?",
+        "answer": "8 green cups on Wednesday.",
+        "alternatives": [
+          "16 green cups on Wednesday.",
+          "8 blue cups on Thursday."
+        ],
+        "why": "16은 주문 번호다. 색만 바뀌고 수량 8과 수요일 수령은 유지된다."
+      },
+      "production": {
+        "prompt": "금요일 3인 예약에 한 명을 추가하되 날짜를 유지한다고 답장하자.",
+        "model": "Please add one guest to our booking for three. We'll still come on Friday.",
+        "criteria": "기존 인원에서 한 명 추가했다 / 금요일을 유지했다."
+      },
+      "exam": {
+        "prompt": "예약표 “Nara: Hall A, 9 am. Luis: Hall B, 11 am.” 메일 “Luis, your room is now Hall C.” Luis의 최종 일정은?",
+        "answer": "Hall C at 11 am.",
+        "alternatives": [
+          "Hall A at 9 am.",
+          "Hall B at 9 am."
+        ],
+        "why": "수신인이 Luis이므로 그의 원래 11시를 유지하고 방만 C로 바꾼다."
+      },
+      "examB": {
+        "prompt": "“Pickup: Monday at the port.” → “Move pickup back two days.” → “Use the warehouse instead. Keep the new date.” 최종 수령 조건은?",
+        "answer": "Wednesday at the warehouse.",
+        "alternatives": [
+          "Monday at the warehouse.",
+          "Wednesday at the port."
+        ],
+        "why": "월요일에서 이틀 미룬 날짜를 유지하고 마지막 지시로 장소만 바꾼다."
+      }
+    }
+  ]
+}

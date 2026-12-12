@@ -38,3 +38,13 @@ pre { margin: 0; }
 .explanation { margin-top: 16px; background: #eef5fa; border-radius: 11px; padding: 13px; }
 #answer { margin-block: 4px 8px; font-weight: 650; }
 @media (max-width: 360px) { .fields { grid-template-columns: 1fr; } }
+:root[data-theme=dark] { background: #151d1b; color: #e2ece8; }
+[data-theme=dark] .panel { background: #202c29; border-color: #40524b; }
+[data-theme=dark] :is(button, select) { background: #293934; border-color: #546b61; }
+[data-theme=dark] button:not(:disabled):not([aria-disabled="true"]):hover { background: #354b43; border-color: #82bfa9; }
+[data-theme=dark] button.primary { background: #245e50; border-color: #6ba591; color: #fff; }
+[data-theme=dark] :is(#scope,#progress,#topic,#source,#status,.choice .number) { color: #b8cfc4; }
+[data-theme=dark] .study-head { border-color: #40524b; }
+[data-theme=dark] .choice[data-mark=correct] { color: #c5f2cf; background: #204535; border-color: #74b690; }
+[data-theme=dark] .choice[data-mark=wrong] { color: #ffd4cd; background: #502e32; border-color: #c28380; }
+[data-theme=dark] .explanation { background: #2c3936; }
