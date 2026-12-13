@@ -1,3 +1,6 @@
+<!-- s-mile:app-icon v1 -->
+<img src="./smile-app-icon.png" alt="앱 아이콘" width="72" height="72" />
+
 # 러닝베이스
 
 공무원 기출, 정보처리기사 실기, 코딩 문제와 어학책을 한 서재에서 공부하는 개인 학습 앱입니다.
